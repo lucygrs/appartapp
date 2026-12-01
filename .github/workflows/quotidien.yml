@@ -1,0 +1,67 @@
+name: Annonces du jour
+
+on:
+  schedule:
+    # GitHub utilise l'heure UTC. 6h UTC = 8h à Paris en été, 7h UTC = 8h en hiver.
+    # Le programme ne tourne qu'une fois par jour, à partir de 8h (heure de Paris).
+    - cron: "0 6 * * *"
+    - cron: "0 7 * * *"
+  workflow_dispatch:
+    inputs:
+      debug_emails:
+        description: "Enregistrer les e-mails lus (pour ajuster les parseurs)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: annonces
+  cancel-in-progress: false
+
+jobs:
+  annonces:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Installer les dépendances
+        run: pip install -r requirements.txt
+
+      - name: Chercher et envoyer les annonces
+        env:
+          PYTHONPATH: src
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          GMAIL_ADRESSE: ${{ secrets.GMAIL_ADRESSE }}
+          GMAIL_MOT_DE_PASSE_APP: ${{ secrets.GMAIL_MOT_DE_PASSE_APP }}
+        run: |
+          ARGS=""
+          if [ "${{ github.event_name }}" = "schedule" ]; then ARGS="--planifie"; fi
+          if [ "${{ inputs.debug_emails }}" = "true" ]; then ARGS="$ARGS --debug-emails debug_emails"; fi
+          python -m appartapp.main $ARGS
+
+      - name: Joindre les e-mails lus (mode debug)
+        if: ${{ inputs.debug_emails }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: emails-debug
+          path: debug_emails/
+          retention-days: 7
+          if-no-files-found: ignore
+
+      - name: Sauvegarder l'historique
+        run: |
+          if [ -n "$(git status --porcelain data/historique.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/historique.json
+            git commit -m "Historique des annonces du $(TZ=Europe/Paris date +%F)"
+            git push
+          fi

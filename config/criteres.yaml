@@ -1,0 +1,59 @@
+# Critères de recherche d'AppartAPP.
+# Modifie ce fichier pour changer les critères, sans toucher au code.
+# Les montants sont en euros, les surfaces en m², les distances en mètres.
+
+recherches:
+  - nom: T3
+    couleur: "#3498DB"          # bleu dans Discord
+    loyer_max_cc: 1800
+    chambres_min: 2
+    # Si l'annonce ne donne pas le nombre de chambres, on accepte ce nombre de pièces :
+    pieces_min_si_chambres_inconnues: 3
+    surface_min: null
+    pieces_max: null
+
+  - nom: Studio
+    couleur: "#2ECC71"          # vert dans Discord
+    loyer_max_cc: 850
+    surface_min: 16
+    chambres_min: null
+    pieces_min_si_chambres_inconnues: null
+    pieces_max: 2               # studio, T1 ou T2
+
+localisation:
+  marche_max_m: 400             # ≈ 5 min à pied
+  facteur_detour: 1.3           # distance de marche ≈ vol d'oiseau × 1,3
+  temps_max_chatelet_min: 30    # banlieue uniquement, métro uniquement
+  rayon_commune_km: 2.5         # ville sans adresse : station éligible à moins de X km du centre ?
+
+# Mots qui font écarter une annonce (insensible à la casse et aux accents).
+exclusions:
+  - colocation
+  - coloc
+  - sous-location
+  - sous location
+  - courte duree
+  - saisonniere
+  - saisonnier
+  - bail mobilite
+
+doublons:
+  tolerance_loyer_pct: 3
+  tolerance_surface_m2: 2
+
+historique:
+  conservation_jours: 120
+
+gmail:
+  serveur: imap.gmail.com
+  dossier: INBOX
+  jours_recherche: 3            # on relit les e-mails des N derniers jours
+
+# Active ou désactive chaque source (true / false).
+sources:
+  leboncoin: true
+  seloger: true
+  logicimmo: true
+  bienici: true
+  pap: true
+  jinka: true
