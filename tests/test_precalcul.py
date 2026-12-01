@@ -45,6 +45,6 @@ def test_calcul(tmp_path: Path):
     stations = {s["nom"]: s for s in precalcul.calculer(gtfs, correspondance_min=4, max_min=None)}
     assert stations["Châtelet"]["temps_chatelet_min"] == 0
     assert stations["Châtelet"]["lignes"] == ["1", "7"]  # deux arrêts regroupés
-    assert stations["Bastille"]["temps_chatelet_min"] == 5
+    assert stations["Bastille"]["temps_chatelet_min"] == 6  # départ à départ, arrêt compris
     assert stations["Villejuif"]["temps_chatelet_min"] == 22
     assert "Nation" not in stations  # RER ignoré

@@ -88,8 +88,10 @@ def calculer(gtfs: Path, correspondance_min: float, max_min: float | None) -> li
     for trip, pts in passages.items():
         ligne = lignes[trajets[trip]]
         pts.sort()
-        for (_, s1, _, dep), (_, s2, arr, _) in zip(pts, pts[1:]):
+        # Départ à départ : inclut l'arrêt en station (arrival_time < departure_time dans le GTFS IDFM).
+        for (_, s1, _, dep1), (_, s2, _, dep2) in zip(pts, pts[1:]):
             a, b = station_de(s1), station_de(s2)
+            arr, dep = dep2, dep1
             if a != b and arr >= dep:
                 cumul = durees[(a, b, ligne)]
                 cumul[0] += (arr - dep) / 60
