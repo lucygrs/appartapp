@@ -6,8 +6,8 @@ l'application quotidienne n'a donc pas à le recalculer.
 
 Méthode :
   1. on garde les lignes de métro (route_type = 1) ;
-  2. pour un échantillon de trajets de chaque ligne, on mesure le temps entre deux arrêts
-     consécutifs (médiane) ;
+  2. pour tous les trajets de chaque ligne (toutes les branches), on mesure le temps entre
+     deux arrêts consécutifs (moyenne : les horaires sont arrondis à la minute) ;
   3. les arrêts de même nom à moins de 500 m sont regroupés en une « station » ;
   4. on calcule le plus court chemin jusqu'à Châtelet / Les Halles (Dijkstra) en ajoutant
      un temps fixe pour chaque correspondance.
@@ -42,7 +42,6 @@ from appartapp.parsing import normaliser  # noqa: E402
 URL_GTFS = "https://eu.ftp.opendatasoft.com/stif/GTFS/IDFM-gtfs.zip"
 DESTINATIONS = {"chatelet", "les halles"}
 LIGNE_METRO = re.compile(r"^\d{1,2}(?:bis|b)?$", re.IGNORECASE)
-TRAJETS_PAR_LIGNE = 80
 DISTANCE_REGROUPEMENT_M = 500
 
 
@@ -76,31 +75,26 @@ def calculer(gtfs: Path, correspondance_min: float, max_min: float | None) -> li
         parent = arrets.get(stop_id, {}).get("parent_station") or ""
         return parent if parent in arrets else stop_id
 
-    # Échantillon de trajets par ligne pour limiter la mémoire.
-    choisis: dict[str, set[str]] = defaultdict(set)
     passages: dict[str, list[tuple[int, str, int, int]]] = defaultdict(list)
     for r in _lire(zf, "stop_times.txt"):
         trip = r["trip_id"]
-        route = trajets.get(trip)
-        if route is None:
+        if trip not in trajets:
             continue
-        sel = choisis[route]
-        if trip not in sel:
-            if len(sel) >= TRAJETS_PAR_LIGNE:
-                continue
-            sel.add(trip)
         passages[trip].append(
             (int(r["stop_sequence"]), r["stop_id"], _secondes(r["arrival_time"]), _secondes(r["departure_time"]))
         )
 
-    durees: dict[tuple[str, str, str], list[float]] = defaultdict(list)
+    durees: dict[tuple[str, str, str], list[float]] = defaultdict(lambda: [0.0, 0])
     for trip, pts in passages.items():
         ligne = lignes[trajets[trip]]
         pts.sort()
         for (_, s1, _, dep), (_, s2, arr, _) in zip(pts, pts[1:]):
             a, b = station_de(s1), station_de(s2)
             if a != b and arr >= dep:
-                durees[(a, b, ligne)].append((arr - dep) / 60)
+                cumul = durees[(a, b, ligne)]
+                cumul[0] += (arr - dep) / 60
+                cumul[1] += 1
+    del passages
 
     # Coordonnées : moyenne des arrêts physiques utilisés.
     utilises = {k for (a, b, _) in durees for k in (a, b)}
@@ -140,7 +134,7 @@ def calculer(gtfs: Path, correspondance_min: float, max_min: float | None) -> li
         poles[pa]["lignes"].add(ligne)
         poles[pb]["lignes"].add(ligne)
         if pa != pb:
-            inverse[(pb, ligne)].append(((pa, ligne), statistics.median(ds)))
+            inverse[(pb, ligne)].append(((pa, ligne), ds[0] / ds[1]))
     for i, p in enumerate(poles):
         for l1 in p["lignes"]:
             for l2 in p["lignes"]:
