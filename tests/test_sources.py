@@ -87,3 +87,8 @@ def test_budget_ignore_texte_complet():
     texte = ("Votre alerte : Location · appartement · Paris 19e · 1 pièces · budget 761 € "
              "Location appartement · Paris 19e 761 € / mois 1 pièces · 18 m²")
     assert parsing.extraire_prix(texte)[0] == 761
+
+
+def test_titre_pap_sans_bouton():
+    a = SOURCES["pap"](None).analyser_email(Email("users-alertes@pap.fr", "Alerte", HTML_PAP, "", "1"))[0]
+    assert a.titre == "3 pièces · 60 m² · Paris 18e"

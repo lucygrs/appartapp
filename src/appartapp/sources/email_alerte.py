@@ -24,6 +24,8 @@ from appartapp.sources.gmail import ClientGmail, Email
 log = logging.getLogger(__name__)
 
 TEXTE_BLOC_MAX = 700
+# Textes de boutons (« Voir l'annonce », « Contacter »…) qui ne font pas un bon titre.
+RE_BOUTON = re.compile(r"\b(voir|contacter|d[ée]couvrir|consulter|en savoir plus|cliquez)\b", re.IGNORECASE)
 MOTS_IMAGES_IGNOREES = ("logo", "pixel", "icon", "spacer", "tracking", "open.", "facebook", "twitter", "instagram", "appstore", "googleplay")
 
 
@@ -56,6 +58,10 @@ class SourceEmail(Source):
             for a in trouvees:
                 annonces.setdefault(a.uid, a)
         log.info("%s : %d e-mail(s), %d annonce(s)", self.nom, len(emails), len(annonces))
+        if emails and not annonces and any("€" in (m.html or m.texte) for m in emails):
+            raise RuntimeError(
+                f"{len(emails)} e-mail(s) lus mais aucune annonce reconnue : le format des e-mails a peut-être changé."
+            )
         return list(annonces.values())
 
     def _journal_debug(self, mail: Email) -> None:
@@ -103,7 +109,8 @@ class SourceEmail(Source):
         for ident, (url, ancres) in liens.items():
             bloc = self._bloc(ancres[0], ident)
             texte = bloc.get_text(" ", strip=True)
-            titre = max((a.get_text(" ", strip=True) for a in ancres), key=len, default="") or texte[:80]
+            textes_liens = [t for a in ancres if (t := a.get_text(" ", strip=True)) and not RE_BOUTON.search(t)]
+            titre = max(textes_liens, key=len, default="")
             annonces.append(self.construire(ident, url, titre, texte, self._photo(bloc)))
         return annonces
 
@@ -144,6 +151,12 @@ class SourceEmail(Source):
         complet = f"{titre} {texte}"
         loyer, charges, cc = parsing.extraire_prix(complet)
         cp, ville = parsing.extraire_localisation(complet)
+        pieces = parsing.extraire_pieces(complet)
+        surface = parsing.extraire_surface(complet)
+        if not titre.strip():
+            morceaux = [f"{pieces} pièce{'s' if pieces > 1 else ''}" if pieces else "Appartement",
+                        f"{surface:g} m²" if surface else "", ville or ""]
+            titre = " · ".join(m for m in morceaux if m)
         return Annonce(
             source=self.libelle,
             id_source=ident,
@@ -153,8 +166,8 @@ class SourceEmail(Source):
             loyer=loyer,
             charges=charges,
             charges_comprises=cc,
-            surface=parsing.extraire_surface(complet),
-            pieces=parsing.extraire_pieces(complet),
+            surface=surface,
+            pieces=pieces,
             chambres=parsing.extraire_chambres(complet),
             meuble=parsing.extraire_meuble(complet),
             code_postal=cp,
