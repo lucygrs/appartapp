@@ -49,6 +49,7 @@ class SourceEmail(Source):
             if self.dossier_debug is not None:
                 self.dossier_debug.mkdir(parents=True, exist_ok=True)
                 (self.dossier_debug / f"{self.nom}_{i:02d}.html").write_text(mail.html or mail.texte, encoding="utf-8")
+                self._journal_debug(mail)
             trouvees = self.analyser_email(mail)
             if not trouvees and ("€" in mail.html or "€" in mail.texte):
                 log.warning("%s : aucun lien d'annonce reconnu dans « %s »", self.nom, mail.sujet)
@@ -56,6 +57,17 @@ class SourceEmail(Source):
                 annonces.setdefault(a.uid, a)
         log.info("%s : %d e-mail(s), %d annonce(s)", self.nom, len(emails), len(annonces))
         return list(annonces.values())
+
+    def _journal_debug(self, mail: Email) -> None:
+        """Affiche dans le log le sujet et les liens de l'e-mail (pour ajuster les motifs d'URL)."""
+        log.info("DEBUG %s | de : %s | sujet : %s | html : %d car. | texte : %d car.",
+                 self.nom, mail.expediteur, mail.sujet, len(mail.html), len(mail.texte))
+        soupe = BeautifulSoup(mail.html, "html.parser") if mail.html else None
+        liens = [unquote(str(a["href"]))[:180] for a in soupe.find_all("a", href=True)] if soupe else []
+        for lien in list(dict.fromkeys(liens))[:25]:
+            log.info("DEBUG   lien : %s", lien)
+        if soupe:
+            log.info("DEBUG   texte : %s", soupe.get_text(" ", strip=True)[:600])
 
     # --- analyse -----------------------------------------------------------
 
