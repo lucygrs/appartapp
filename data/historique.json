@@ -1,4 +1,77 @@
 {
- "annonces": {},
+ "annonces": {
+  "PAP:190809196": {
+   "code_postal": "75015",
+   "date": "2026-12-03",
+   "loyer": 850.0,
+   "source": "PAP",
+   "surface": 20.0,
+   "url": "https://www.pap.fr/annonces/-r190809196"
+  },
+  "PAP:197111490": {
+   "code_postal": "75019",
+   "date": "2026-12-03",
+   "loyer": 1550.0,
+   "source": "PAP",
+   "surface": 58.0,
+   "url": "https://www.pap.fr/annonces/-r197111490"
+  },
+  "PAP:439200325": {
+   "code_postal": "75018",
+   "date": "2026-12-03",
+   "loyer": 1800.0,
+   "source": "PAP",
+   "surface": 60.0,
+   "url": "https://www.pap.fr/annonces/-r439200325"
+  },
+  "PAP:443501253": {
+   "code_postal": "75009",
+   "date": "2026-12-03",
+   "loyer": 790.0,
+   "source": "PAP",
+   "surface": 17.0,
+   "url": "https://www.pap.fr/annonces/-r443501253"
+  },
+  "PAP:459002500": {
+   "code_postal": "75018",
+   "date": "2026-12-03",
+   "loyer": 700.0,
+   "source": "PAP",
+   "surface": 17.0,
+   "url": "https://www.pap.fr/annonces/-r459002500"
+  },
+  "PAP:466100918": {
+   "code_postal": "75011",
+   "date": "2026-12-03",
+   "loyer": 767.0,
+   "source": "PAP",
+   "surface": 19.0,
+   "url": "https://www.pap.fr/annonces/-r466100918"
+  },
+  "PAP:466302503": {
+   "code_postal": "75018",
+   "date": "2026-12-03",
+   "loyer": 1600.0,
+   "source": "PAP",
+   "surface": 48.0,
+   "url": "https://www.pap.fr/annonces/-r466302503"
+  },
+  "PAP:466400329": {
+   "code_postal": "75019",
+   "date": "2026-12-03",
+   "loyer": 761.0,
+   "source": "PAP",
+   "surface": 18.0,
+   "url": "https://www.pap.fr/annonces/-r466400329"
+  },
+  "PAP:466400468": {
+   "code_postal": "75017",
+   "date": "2026-12-03",
+   "loyer": 820.0,
+   "source": "PAP",
+   "surface": 19.0,
+   "url": "https://www.pap.fr/annonces/-r466400468"
+  }
+ },
  "derniere_execution": "2026-12-03"
 }
