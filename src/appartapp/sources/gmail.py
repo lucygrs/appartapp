@@ -67,7 +67,11 @@ class ClientGmail:
         """E-mails reçus depuis `jours` jours dont l'expéditeur contient `domaine_expediteur`."""
         imap = self._connexion()
         depuis = date.today() - timedelta(days=jours)
-        critere = f'(SINCE "{depuis.day:02d}-{MOIS_IMAP[depuis.month - 1]}-{depuis.year}" FROM "{domaine_expediteur}")'
+        # FROM : alerte reçue directement ; TEXT : alerte transférée depuis une autre boîte.
+        critere = (
+            f'(SINCE "{depuis.day:02d}-{MOIS_IMAP[depuis.month - 1]}-{depuis.year}" '
+            f'OR FROM "{domaine_expediteur}" TEXT "{domaine_expediteur}")'
+        )
         statut, donnees = imap.search(None, critere)
         if statut != "OK":
             raise RuntimeError(f"Recherche IMAP échouée : {statut}")

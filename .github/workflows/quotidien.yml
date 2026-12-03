@@ -12,6 +12,10 @@ on:
         description: "Enregistrer les e-mails lus (pour ajuster les parseurs)"
         type: boolean
         default: false
+      test:
+        description: "Mode test : n'envoie rien sur Discord et ne modifie pas l'historique"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -45,6 +49,7 @@ jobs:
           ARGS=""
           if [ "${{ github.event_name }}" = "schedule" ]; then ARGS="--planifie"; fi
           if [ "${{ inputs.debug_emails }}" = "true" ]; then ARGS="$ARGS --debug-emails debug_emails"; fi
+          if [ "${{ inputs.test }}" = "true" ]; then ARGS="$ARGS --test"; fi
           python -m appartapp.main $ARGS
 
       - name: Joindre les e-mails lus (mode debug)
