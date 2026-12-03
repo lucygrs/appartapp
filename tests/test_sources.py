@@ -51,3 +51,39 @@ def test_motifs_url():
     for nom, url in cas.items():
         assert SOURCES[nom](None).identifier(url) is not None, nom
     assert LeBonCoin(None).identifier("https://www.leboncoin.fr/mes-alertes") is None
+
+
+HTML_PAP = """
+<html><body>
+<p>Votre recherche sur pap&zwnj;.fr</p>
+<h1>Un 3 pièces de 60 m² se libère à Paris 18e</h1>
+<p>Votre alerte : Location · appartement · Paris 18e · 3 pièces · budget 1.900 €</p>
+<table><tr><td>
+  <a href="https://www.pap.fr/annonces/-r439200325?a=63791219&utm_source=alerte_location"><img src="https://cdn.pap.fr/photos/pap/abc.jpg" width="560"></a>
+  <p>Location appartement · Paris 18e</p><p>1.800 € / mois</p><p>3 pièces · 60 m²</p>
+  <a href="https://www.pap.fr/annonces/-r439200325?a=63791219&utm_source=alerte_location">Voir l'annonce et contacter le propriétaire</a>
+</td></tr></table>
+<p>Accès Prioritaire</p><a href="https://www.pap.fr/pass-prioritaire">Je prends mon Pass Prioritaire</a><p>39 € pour un mois</p>
+<a href="https://www.pap.fr/utilisateur/alertes">Gérer mes alertes</a>
+</body></html>
+"""
+
+
+def test_analyse_email_pap():
+    src = SOURCES["pap"](None)
+    annonces = src.analyser_email(Email("users-alertes@pap.fr", "Alerte email : Appartement 3 pièces Paris 18e", HTML_PAP, "", "1"))
+    assert len(annonces) == 1
+    a = annonces[0]
+    assert a.id_source == "439200325"
+    assert a.loyer == 1800  # et pas le budget de l'alerte
+    assert a.surface == 60 and a.pieces == 3
+    assert a.code_postal == "75018"
+    assert a.photo == "https://cdn.pap.fr/photos/pap/abc.jpg"
+
+
+def test_budget_ignore_texte_complet():
+    from appartapp import parsing
+
+    texte = ("Votre alerte : Location · appartement · Paris 19e · 1 pièces · budget 761 € "
+             "Location appartement · Paris 19e 761 € / mois 1 pièces · 18 m²")
+    assert parsing.extraire_prix(texte)[0] == 761

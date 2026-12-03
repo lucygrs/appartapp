@@ -41,7 +41,7 @@ class Pap(SourceEmail):
     nom = "pap"
     libelle = "PAP"
     domaine_expediteur = "pap.fr"
-    motif_url = re.compile(r"(?:https?://)?(?:www\.)?pap\.fr/annonces/[\w-]+-r(\d{6,})")
+    motif_url = re.compile(r"(?:https?://)?(?:www\.)?pap\.fr/annonces/[\w-]*?-?r(\d{6,})")
 
 
 class Jinka(SourceEmail):

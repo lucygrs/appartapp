@@ -53,6 +53,9 @@ def extraire_prix(texte: str) -> tuple[float | None, float | None, bool | None]:
         debut, fin = m.span()
         if any(d <= debut < f for d, f in positions_charges):
             continue
+        avant = normaliser(texte[max(0, debut - 12) : debut])
+        if re.search(r"(budget|max(imum)?|jusqu'a|pass)\W*$", avant):  # critère de l'alerte, pas le loyer
+            continue
         suite = texte[fin : fin + 6].lower()
         if re.match(r"/\s*m(?:²|2|\u00b2)", suite.replace(" ", "")):  # prix au m²
             continue
