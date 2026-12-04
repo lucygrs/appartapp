@@ -92,3 +92,53 @@ def test_budget_ignore_texte_complet():
 def test_titre_pap_sans_bouton():
     a = SOURCES["pap"](None).analyser_email(Email("users-alertes@pap.fr", "Alerte", HTML_PAP, "", "1"))[0]
     assert a.titre == "3 pièces · 60 m² · Paris 18e"
+
+
+def _carte_seloger(n: int, prix: str, titre: str, details: str, lieu: str) -> str:
+    lien = f"https://click.by.seloger.com/?qs=TOKEN{n}"
+    return f"""
+<table><tr><td>
+  <a href="{lien}a"><img src="https://image.by.seloger.com/lib/photo{n}.jpg" alt="IMG-{n}.jpg"></a>
+  <a href="{lien}b">{prix}</a><br><a href="{lien}c">{titre}</a><br>
+  <a href="{lien}d">{details}</a><br><a href="{lien}e">{lieu}</a><br>
+  <a href="{lien}f">Voir l'annonce</a>
+</td></tr></table>"""
+
+
+HTML_SELOGER = f"""
+<html><body>
+<a href="https://click.by.seloger.com/?qs=LOGO"><img src="https://image.by.seloger.com/lib/logo.png" alt="seloger_logo"></a>
+<p>2 nouvelles annonces pourraient vous intéresser</p>
+{_carte_seloger(1, "1 650 €/mois charges comprises", "Appartement T3 Montreuil", "3 pièces · 60 m²", "Croix de Chavaux, Montreuil (93100)")}
+{_carte_seloger(2, "820 €/mois charges comprises", "Studio meublé Paris 11", "1 pièce · 18 m²", "Roquette, Paris 11ème (75011)")}
+<a href="https://click.by.seloger.com/?qs=DESABO">Se désabonner des offres alternatives →</a>
+<a href="https://click.by.seloger.com/?qs=GERER">Gérer mes alertes et abonnements</a>
+</body></html>
+"""
+
+
+def test_analyse_email_seloger_liens_opaques(monkeypatch):
+    src = SeLoger(None)
+    monkeypatch.setattr(src, "_suivre", lambda lien: None)  # pas de réseau dans les tests
+    annonces = src.analyser_email(Email("annonces@alertes.seloger.com", "2 nouvelles annonces", HTML_SELOGER, "", "1"))
+    assert len(annonces) == 2
+    t3, studio = annonces
+    assert t3.titre == "Appartement T3 Montreuil"
+    assert (t3.loyer, t3.charges_comprises, t3.surface, t3.pieces) == (1650, True, 60, 3)
+    assert t3.code_postal == "93100" and t3.ville == "Montreuil"
+    assert t3.url == "https://click.by.seloger.com/?qs=TOKEN1f"
+    assert t3.photo == "https://image.by.seloger.com/lib/photo1.jpg"
+    assert studio.code_postal == "75011" and studio.surface == 18 and studio.meuble is True
+    # identifiant stable : le même logement dans un autre e-mail donne le même id
+    encore = src.analyser_email(Email("x", "y", HTML_SELOGER.replace("TOKEN", "AUTRE"), "", "2"))
+    assert [a.id_source for a in encore] == [t3.id_source, studio.id_source]
+
+
+def test_seloger_redirection_resolue(monkeypatch):
+    src = SeLoger(None)
+    monkeypatch.setattr(
+        src, "_suivre",
+        lambda lien: ("212345678", "https://www.seloger.com/annonces/locations/appartement/montreuil-93/212345678.htm"),
+    )
+    a = src.analyser_email(Email("x", "y", HTML_SELOGER, "", "1"))[0]
+    assert a.id_source == "212345678" and a.url.endswith("212345678.htm")

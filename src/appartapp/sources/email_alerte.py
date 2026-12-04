@@ -14,6 +14,7 @@ import re
 from pathlib import Path
 from urllib.parse import unquote
 
+import requests
 from bs4 import BeautifulSoup, Tag
 
 from appartapp import parsing
@@ -25,6 +26,8 @@ log = logging.getLogger(__name__)
 
 TEXTE_BLOC_MAX = 700
 # Textes de boutons (« Voir l'annonce », « Contacter »…) qui ne font pas un bon titre.
+RE_NAVIGATION = re.compile(r"d[ée]sabonn|alerte|g[ée]rer|politique|conditions|confidentialit|cliquez|t[ée]l[ée]charg", re.IGNORECASE)
+RE_PRIX = re.compile(r"\d\s*(?:€|euros?\b)", re.IGNORECASE)
 RE_BOUTON = re.compile(r"\b(voir|contacter|d[ée]couvrir|consulter|en savoir plus|cliquez)\b", re.IGNORECASE)
 MOTS_IMAGES_IGNOREES = ("logo", "pixel", "icon", "spacer", "tracking", "open.", "facebook", "twitter", "instagram", "appstore", "googleplay")
 
@@ -36,6 +39,8 @@ class SourceEmail(Source):
     domaine_expediteur: str = ""
     #: regex sur l'URL (décodée) d'une annonce ; le groupe 1 est l'identifiant
     motif_url: re.Pattern[str] = re.compile(r"$^")
+    #: domaine des liens de suivi opaques (ex. « click.by.seloger.com ») ; active le mode « cartes »
+    domaine_suivi: str | None = None
 
     def __init__(self, client: ClientGmail | None, jours: int = 3, dossier_debug: Path | None = None) -> None:
         self.client = client
@@ -119,7 +124,63 @@ class SourceEmail(Source):
             textes_liens = [t for a in ancres if (t := a.get_text(" ", strip=True)) and not RE_BOUTON.search(t)]
             titre = max(textes_liens, key=len, default="")
             annonces.append(self.construire(ident, url, titre, texte, self._photo(bloc)))
+        if not annonces and self.domaine_suivi:
+            annonces = self._analyser_cartes(soupe)
         return annonces
+
+    # --- liens de suivi opaques (SeLoger…) -------------------------------------
+
+    def _ancres_prix(self, noeud: Tag) -> list[Tag]:
+        return [
+            a for a in noeud.find_all("a", href=True)
+            if self.domaine_suivi in str(a["href"]) and RE_PRIX.search(a.get_text(" ", strip=True))
+        ]
+
+    def _analyser_cartes(self, soupe: BeautifulSoup) -> list[Annonce]:
+        """Les liens ne contiennent pas l'identifiant : on repère chaque « carte » d'annonce par son prix."""
+        annonces = []
+        for prix in self._ancres_prix(soupe):
+            carte: Tag = prix
+            while isinstance(carte.parent, Tag) and carte.parent.name not in ("body", "html", "[document]"):
+                parent = carte.parent
+                if len(self._ancres_prix(parent)) > 1 or len(parent.get_text(" ", strip=True)) > TEXTE_BLOC_MAX:
+                    break
+                carte = parent
+            ancres = [a for a in carte.find_all("a", href=True) if self.domaine_suivi in str(a["href"])]
+            bouton = next((a for a in ancres if RE_BOUTON.search(a.get_text(" ", strip=True))), prix)
+            lien = str(bouton["href"])
+            texte = carte.get_text(" ", strip=True)
+            textes = [
+                t for a in ancres
+                if (t := a.get_text(" ", strip=True)) and not RE_BOUTON.search(t) and not RE_PRIX.search(t)
+                and not RE_NAVIGATION.search(t) and not re.search(r"\(\d{5}\)|\bm²|pi[eè]ces?\b", t)
+            ]
+            titre = max(textes, key=len, default="")
+            res = self._suivre(lien)
+            annonce = self.construire(res[0] if res else "", res[1] if res else lien, titre, texte, self._photo(carte))
+            if not res:  # identifiant stable d'un e-mail à l'autre, tiré des caractéristiques
+                a = annonce
+                annonce.id_source = "h" + identifiant_texte(f"{a.loyer}|{a.surface}|{a.pieces}|{a.code_postal}|{parsing.normaliser(titre)}")
+            annonces.append(annonce)
+        return annonces
+
+    def _suivre(self, lien: str) -> tuple[str, str] | None:
+        """Suit les redirections du lien de suivi (sans ouvrir la page de l'annonce) pour retrouver son URL."""
+        url = lien
+        try:
+            for _ in range(4):
+                r = requests.head(url, allow_redirects=False, timeout=10,
+                                  headers={"User-Agent": "AppartAPP/0.1 (alerte personnelle)"})
+                cible = r.headers.get("Location")
+                if not cible:
+                    return None
+                res = self.identifier(cible)
+                if res:
+                    return res
+                url = requests.compat.urljoin(url, cible)
+        except requests.RequestException as e:
+            log.info("%s : redirection non suivie (%s)", self.nom, e)
+        return None
 
     def _ids_dans(self, noeud: Tag) -> set[str]:
         ids = set()
@@ -146,7 +207,8 @@ class SourceEmail(Source):
     def _photo(bloc: Tag) -> str | None:
         for img in bloc.find_all("img", src=True):
             src = str(img["src"])
-            if not src.startswith("http") or any(m in src.lower() for m in MOTS_IMAGES_IGNOREES):
+            alt = str(img.get("alt", "")).lower()
+            if not src.startswith("http") or any(m in src.lower() or m in alt for m in MOTS_IMAGES_IGNOREES):
                 continue
             largeur = str(img.get("width", "")).rstrip("px")
             if largeur.isdigit() and int(largeur) < 60:

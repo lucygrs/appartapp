@@ -19,6 +19,7 @@ class SeLoger(SourceEmail):
     libelle = "SeLoger"
     domaine_expediteur = "seloger.com"
     motif_url = re.compile(r"(?:https?://)?(?:www\.)?seloger\.com/annonces/locations/[^\s\"'?#]*?(\d{6,})\.htm")
+    domaine_suivi = "click.by.seloger.com"
 
 
 class LogicImmo(SourceEmail):
