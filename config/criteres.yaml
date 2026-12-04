@@ -53,8 +53,8 @@ gmail:
 # Sans le secret DISCORD_BOT_TOKEN, l'app poste via le webhook comme avant.
 # Identifiants des salons : clic droit sur le salon ▸ « Copier l'identifiant du salon ».
 discord:
-  salon_annonces_id: ""
-  salon_favoris_id: ""
+  salon_annonces_id: "1577393582577553592"
+  salon_favoris_id: "1578295713668931614"
   suppression_annonce_h: 48     # annonce sans réaction supprimée après 48 h
   suppression_systeme_h: 24     # récaps et erreurs supprimés après 24 h
 

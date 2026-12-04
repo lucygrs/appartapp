@@ -111,8 +111,10 @@ def creer_discord(config: Config) -> Discord:
     """Bot si DISCORD_BOT_TOKEN et les salons sont configurés, sinon webhook."""
     token = secret("DISCORD_BOT_TOKEN", False)
     if token and config.salon_annonces_id and config.salon_favoris_id:
+        log.info("Discord : envoi par le bot (tri par réaction actif)")
         return DiscordBot(token, config.salon_annonces_id, config.salon_favoris_id,
                           config.suppression_annonce_h, config.suppression_systeme_h)
+    log.info("Discord : envoi par le webhook (bot non configuré : jeton %s)", "présent" if token else "absent")
     return Discord(secret("DISCORD_WEBHOOK_URL") or "")
 
 
