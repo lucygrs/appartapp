@@ -47,6 +47,8 @@ class SourceEmail(Source):
         self.client = client
         self.jours = jours
         self.dossier_debug = dossier_debug
+        #: uid (« Source:id ») déjà traités : on ne suit pas leurs liens de suivi
+        self.connus: set[str] = set()
 
     def recuperer(self) -> list[Annonce]:
         if self.client is None:
@@ -71,22 +73,10 @@ class SourceEmail(Source):
         return list(annonces.values())
 
     def _journal_debug(self, mail: Email) -> None:
-        """Affiche dans le log le sujet et les liens de l'e-mail (pour ajuster les motifs d'URL)."""
-        log.info("DEBUG %s | de : %s | sujet : %s | html : %d car. | texte : %d car.",
-                 self.nom, mail.expediteur, mail.sujet, len(mail.html), len(mail.texte))
-        soupe = BeautifulSoup(mail.html, "html.parser") if mail.html else None
-        liens = [unquote(str(a["href"]))[:180] for a in soupe.find_all("a", href=True)] if soupe else []
-        for lien in list(dict.fromkeys(liens))[:25]:
-            log.info("DEBUG   lien : %s", lien)
-        if soupe:
-            log.info("DEBUG   texte : %s", soupe.get_text(" ", strip=True)[:600])
-            if not getattr(self, "_html_journalise", False):  # HTML complet du premier e-mail seulement
-                self._html_journalise = True
-                for balise in soupe(["style", "head"]):
-                    balise.decompose()
-                brut = re.sub(r"\s+", " ", str(soupe))
-                for i in range(0, len(brut), 3000):
-                    log.info("DEBUG   html[%d] : %s", i // 3000, brut[i : i + 3000])
+        """Résumé de l'e-mail dans le log. Le repo est public : ni sujet, ni contenu, ni liens (jetons personnels)."""
+        nb_liens = mail.html.count("<a ") if mail.html else 0
+        nb_annonces = len(self.analyser_email(mail))
+        log.info("DEBUG %s | html : %d car. | %d liens | %d annonce(s) reconnue(s)", self.nom, len(mail.html), nb_liens, nb_annonces)
 
     # --- analyse -----------------------------------------------------------
 
@@ -161,11 +151,17 @@ class SourceEmail(Source):
                 and not RE_NAVIGATION.search(t) and not re.search(r"\(\d{5}\)|\bm²|pi[eè]ces?\b", t)
             ]
             titre = max(textes, key=len, default="")
+            annonce = self.construire("", lien, titre, texte, self._photo(carte))
+            a = annonce
+            # identifiant stable d'un e-mail à l'autre, tiré des caractéristiques
+            empreinte = "h" + identifiant_texte(f"{a.loyer}|{a.surface}|{a.pieces}|{a.code_postal}|{parsing.normaliser(titre)}")
+            annonce.id_source = empreinte
+            if annonce.uid in self.connus:
+                continue  # déjà traitée lors d'un lancement précédent
             res = self._suivre(lien)
-            annonce = self.construire(res[0] if res else "", res[1] if res else lien, titre, texte, self._photo(carte))
-            if not res:  # identifiant stable d'un e-mail à l'autre, tiré des caractéristiques
-                a = annonce
-                annonce.id_source = "h" + identifiant_texte(f"{a.loyer}|{a.surface}|{a.pieces}|{a.code_postal}|{parsing.normaliser(titre)}")
+            if res:
+                annonce.id_source, annonce.url = res
+                annonce.alias = empreinte
             annonces.append(annonce)
         return annonces
 

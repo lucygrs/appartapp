@@ -35,6 +35,8 @@ class Annonce:
     photo: str | None = None
     lat: float | None = None
     lon: float | None = None
+    #: second identifiant (empreinte) quand l'identifiant du site vient d'une redirection
+    alias: str | None = None
 
     @property
     def uid(self) -> str:

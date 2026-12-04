@@ -2,7 +2,7 @@
 
 Usage :
     python -m appartapp.main              # exécution normale
-    python -m appartapp.main --planifie   # depuis le cron : ne tourne qu'une fois par jour, à partir de 8h (Paris)
+    python -m appartapp.main --planifie   # depuis le cron : silencieux s'il n'y a rien de nouveau
     python -m appartapp.main --test       # affiche les résultats sans rien envoyer ni sauvegarder
 """
 
@@ -29,14 +29,20 @@ from appartapp.sources.gmail import ClientGmail
 
 log = logging.getLogger("appartapp")
 
+#: en automatique, heure (Paris) à partir de laquelle on signale une journée sans annonce
+HEURE_BILAN_VIDE = 20
 
-def collecter(config: Config, client: ClientGmail | None, dossier_debug: Path | None) -> tuple[list[Annonce], list[str]]:
+
+def collecter(
+    config: Config, client: ClientGmail | None, dossier_debug: Path | None, connus: set[str] | None = None
+) -> tuple[list[Annonce], list[str]]:
     annonces: list[Annonce] = []
     erreurs: list[str] = []
     for nom, cls in SOURCES.items():
         if not config.sources.get(nom, False):
             continue
         source = cls(client, jours=config.gmail_jours, dossier_debug=dossier_debug)
+        source.connus = connus or set()
         try:
             annonces.extend(source.recuperer())
         except Exception as e:  # une source en panne ne doit pas bloquer les autres
@@ -104,13 +110,6 @@ def executer(args: argparse.Namespace) -> int:
     config = charger_config(args.config)
     historique = Historique(args.historique)
 
-    if args.planifie:
-        heure = maintenant().hour
-        if heure < 8 or historique.deja_execute_aujourdhui():
-            log.info("Rien à faire maintenant (heure de Paris : %dh, déjà exécuté aujourd'hui : %s).",
-                     heure, historique.deja_execute_aujourdhui())
-            return 0
-
     erreurs: list[str] = []
     stations: Stations | None = None
     try:
@@ -121,7 +120,7 @@ def executer(args: argparse.Namespace) -> int:
     adresse, mdp = secret("GMAIL_ADRESSE", False), secret("GMAIL_MOT_DE_PASSE_APP", False)
     client = ClientGmail(adresse, mdp, config.gmail_serveur, config.gmail_dossier) if adresse and mdp else None
     try:
-        annonces, erreurs_sources = collecter(config, client, args.debug_emails)
+        annonces, erreurs_sources = collecter(config, client, args.debug_emails, set(historique.annonces))
     finally:
         if client:
             client.fermer()
@@ -135,7 +134,7 @@ def executer(args: argparse.Namespace) -> int:
             continue
         vues.add(annonce.uid)
         if historique.doublon_de(annonce, config.tolerance_loyer_pct, config.tolerance_surface_m2):
-            historique.ajouter(annonce)  # même logement déjà envoyé depuis un autre site
+            historique.ajouter(annonce, "doublon")  # même logement déjà envoyé depuis un autre site
             continue
         try:
             res = analyser(annonce, config, stations, geocodeur)
@@ -145,6 +144,8 @@ def executer(args: argparse.Namespace) -> int:
             continue
         if res:
             resultats.append(res)
+        else:
+            historique.ajouter(annonce, "ecartee")  # pas réanalysée aux prochains lancements
 
     a_envoyer, doublons = dedupliquer(resultats, config)
     ordre = {r.nom: i for i, r in enumerate(config.recherches)}
@@ -165,18 +166,25 @@ def executer(args: argparse.Namespace) -> int:
         return 0
 
     discord = Discord(secret("DISCORD_WEBHOOK_URL") or "")
-    discord.recap(len(a_envoyer), par_recherche, nb_a_verifier)
+    aujourdhui = maintenant().date().isoformat()
+    if a_envoyer or not args.planifie:
+        discord.recap(len(a_envoyer), par_recherche, nb_a_verifier)
+    elif (maintenant().hour >= HEURE_BILAN_VIDE and historique.dernier_envoi != aujourdhui
+          and historique.message_vide != aujourdhui):
+        discord.recap(0, par_recherche, 0)  # au plus une fois par jour, le soir
+        historique.message_vide = aujourdhui
     for res in a_envoyer:
         try:
             discord.annonce(res, couleurs.get(res.recherche, 0))
         except Exception as e:
             log.exception("Envoi Discord échoué")
             erreurs.append(f"Envoi de {res.annonce.url} : {e}")
-            continue  # pas ajoutée à l'historique : elle sera retentée demain
+            continue  # pas ajoutée à l'historique : elle sera retentée au prochain lancement
         historique.ajouter(res.annonce)
     for res in doublons:
-        historique.ajouter(res.annonce)
-    discord.erreurs(erreurs)
+        historique.ajouter(res.annonce, "doublon")
+    # En automatique, une même erreur n'est signalée qu'une fois par jour.
+    discord.erreurs(historique.erreurs_nouvelles(erreurs) if args.planifie else erreurs)
 
     historique.purger(config.conservation_jours)
     historique.sauvegarder()
@@ -185,7 +193,7 @@ def executer(args: argparse.Namespace) -> int:
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Alerte d'annonces de location vers Discord")
-    parser.add_argument("--planifie", action="store_true", help="exécution par le cron (une fois par jour à partir de 8h)")
+    parser.add_argument("--planifie", action="store_true", help="exécution par le cron : rien n'est posté s'il n'y a rien de nouveau")
     parser.add_argument("--test", action="store_true", help="n'envoie rien et ne sauvegarde pas l'historique")
     parser.add_argument("--debug-emails", type=Path, default=None, help="enregistre le HTML des e-mails lus dans ce dossier")
     parser.add_argument("--config", type=Path, default=CONFIG_DEFAUT)

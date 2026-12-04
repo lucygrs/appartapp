@@ -4,6 +4,8 @@ from __future__ import annotations
 
 import logging
 import time
+from datetime import datetime
+from zoneinfo import ZoneInfo
 from typing import Any
 
 import requests
@@ -102,7 +104,8 @@ class Discord:
             self._poster({"content": "🏠 Aucune nouvelle annonce aujourd'hui."})
             return
         detail = ", ".join(f"{nom} : {n}" for nom, n in par_recherche.items())
-        texte = f"🏠 **{total} nouvelle{'s' if total > 1 else ''} annonce{'s' if total > 1 else ''} aujourd'hui** ({detail})"
+        heure = datetime.now(ZoneInfo("Europe/Paris")).strftime("%Hh%M")
+        texte = f"🏠 **{total} nouvelle{'s' if total > 1 else ''} annonce{'s' if total > 1 else ''}** · {heure} ({detail})"
         if a_verifier:
             texte += f"\n⚠️ dont {a_verifier} à vérifier (adresse imprécise ou info manquante)"
         self._poster({"content": texte})

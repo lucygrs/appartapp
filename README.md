@@ -1,6 +1,6 @@
 # AppartAPP
 
-Chaque matin vers 8h (heure de Paris), AppartAPP récupère les nouvelles annonces de location
+Toutes les 10 minutes, AppartAPP récupère les nouvelles annonces de location
 qui correspondent à tes deux recherches, les filtre (loyer charges comprises, surface, pièces,
 proximité du métro), retire les doublons et les envoie dans le salon Discord **#annonces**.
 Tout tourne gratuitement sur GitHub Actions.
@@ -39,7 +39,9 @@ Pour chaque annonce :
    annonce publiée sur plusieurs sites (même code postal, loyer à ±3 %, surface à ±2 m²)
    n'est envoyée qu'une fois, avec un lien vers les autres sites.
 6. **Discord** : un récap, puis un message par annonce. Si une source plante, les autres
-   continuent et l'erreur apparaît dans Discord.
+   continuent et l'erreur apparaît dans Discord (une seule fois par jour pour une même source).
+   S'il n'y a rien de nouveau, rien n'est posté ; un message « Aucune nouvelle annonce
+   aujourd'hui » est envoyé au plus une fois, le soir, si la journée a été vide.
 
 ---
 
@@ -128,12 +130,15 @@ dans `#annonces` (au minimum « Aucune nouvelle annonce aujourd'hui »).
 
 ## Utilisation au quotidien
 
-- Le workflow est programmé à 6h et 7h UTC ; le programme ne s'exécute qu'une fois par jour,
-  à partir de 8h heure de Paris (heure d'été et d'hiver gérées). GitHub peut avoir 5 à 30 min de retard.
+- Le workflow tourne toutes les 10 minutes. GitHub peut retarder ou sauter des lancements
+  aux heures chargées. Le repo est **public** pour que les minutes GitHub Actions soient
+  illimitées : les secrets restent protégés, mais le code, l'historique des annonces et les
+  logs des lancements sont visibles. Les logs n'affichent donc jamais le contenu des e-mails.
 - **Lancement manuel** : Actions ▸ Annonces du jour ▸ Run workflow.
-- **Mode debug** : cocher « Enregistrer les e-mails lus » au lancement manuel. Les e-mails sont
-  joints au run (onglet Summary ▸ Artifacts, gardés 7 jours). Utile si un site a changé le
-  format de ses e-mails.
+- **Mode test** : cocher « Mode test » au lancement manuel : rien n'est envoyé ni sauvegardé.
+- **Mode debug** : cocher « Résumer les e-mails lus » : le log indique, pour chaque e-mail, le
+  nombre de liens et d'annonces reconnues. Pour analyser le contenu d'un e-mail (site qui a changé
+  de format), lance l'app en local avec `--debug-emails dossier/` : le HTML y est enregistré.
 - Les annonces **⚠️ à vérifier** ont l'adresse imprécise ou une info manquante : la station
   indiquée est probable, pas certaine.
 

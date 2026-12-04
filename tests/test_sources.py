@@ -150,3 +150,17 @@ def test_seloger_nouveau_format_url():
         "26WYQ5WW93IZ",
         "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/la-garenne-colombes-92250/26WYQ5WW93IZ",
     )
+
+
+def test_seloger_cartes_connues_sans_redirection(monkeypatch):
+    src = SeLoger(None)
+    monkeypatch.setattr(src, "_suivre", lambda lien: None)
+    premiere = src.analyser_email(Email("x", "y", HTML_SELOGER, "", "1"))
+    src.connus = {premiere[0].uid}
+
+    def interdit(lien):
+        raise AssertionError("ne doit pas suivre le lien d'une annonce déjà connue")
+
+    monkeypatch.setattr(src, "_suivre", lambda lien: interdit(lien) if "TOKEN1" in lien else None)
+    restantes = src.analyser_email(Email("x", "y", HTML_SELOGER, "", "2"))
+    assert [a.uid for a in restantes] == [premiere[1].uid]
