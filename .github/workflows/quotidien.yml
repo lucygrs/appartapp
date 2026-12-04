@@ -11,6 +11,10 @@ on:
         description: "Résumer les e-mails lus dans le log (sujets seulement)"
         type: boolean
         default: false
+      automatique:
+        description: "Lancement automatique (déclencheur externe toutes les 10 min) : silencieux s'il n'y a rien de nouveau"
+        type: boolean
+        default: false
       test:
         description: "Mode test : n'envoie rien sur Discord et ne modifie pas l'historique"
         type: boolean
@@ -47,7 +51,7 @@ jobs:
           GMAIL_MOT_DE_PASSE_APP: ${{ secrets.GMAIL_MOT_DE_PASSE_APP }}
         run: |
           ARGS=""
-          if [ "${{ github.event_name }}" = "schedule" ]; then ARGS="--planifie"; fi
+          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.automatique }}" = "true" ]; then ARGS="--planifie"; fi
           if [ "${{ inputs.debug_emails }}" = "true" ]; then ARGS="$ARGS --debug-emails /tmp/debug_emails"; fi
           if [ "${{ inputs.test }}" = "true" ]; then ARGS="$ARGS --test"; fi
           python -m appartapp.main $ARGS
