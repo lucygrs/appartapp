@@ -74,6 +74,13 @@ class SourceEmail(Source):
             log.info("DEBUG   lien : %s", lien)
         if soupe:
             log.info("DEBUG   texte : %s", soupe.get_text(" ", strip=True)[:600])
+            if not getattr(self, "_html_journalise", False):  # HTML complet du premier e-mail seulement
+                self._html_journalise = True
+                for balise in soupe(["style", "head"]):
+                    balise.decompose()
+                brut = re.sub(r"\s+", " ", str(soupe))
+                for i in range(0, len(brut), 3000):
+                    log.info("DEBUG   html[%d] : %s", i // 3000, brut[i : i + 3000])
 
     # --- analyse -----------------------------------------------------------
 
