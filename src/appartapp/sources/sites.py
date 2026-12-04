@@ -18,7 +18,10 @@ class SeLoger(SourceEmail):
     nom = "seloger"
     libelle = "SeLoger"
     domaine_expediteur = "seloger.com"
-    motif_url = re.compile(r"(?:https?://)?(?:www\.)?seloger\.com/annonces/locations/[^\s\"'?#]*?(\d{6,})\.htm")
+    motif_url = re.compile(
+        r"(?:https?://)?(?:www\.)?seloger\.com/(?:annonces/locations/[^\s\"'?#]*?(\d{6,})\.htm"
+        r"|annonce/location/[^\s\"'?#]+/([A-Z0-9]{8,})(?=[?#\"'\s]|$))"
+    )
     domaine_suivi = "click.by.seloger.com"
 
 

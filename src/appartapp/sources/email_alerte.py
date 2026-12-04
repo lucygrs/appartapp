@@ -26,7 +26,7 @@ log = logging.getLogger(__name__)
 
 TEXTE_BLOC_MAX = 700
 # Textes de boutons (« Voir l'annonce », « Contacter »…) qui ne font pas un bon titre.
-RE_NAVIGATION = re.compile(r"d[ée]sabonn|alerte|g[ée]rer|estimez|d[ée]m[ée]nag|un mail|pause|politique|conditions|confidentialit|cliquez|t[ée]l[ée]charg", re.IGNORECASE)
+RE_NAVIGATION = re.compile(r"fr[ée]quence|d[ée]sabonn|alerte|g[ée]rer|estimez|d[ée]m[ée]nag|un mail|pause|politique|conditions|confidentialit|cliquez|t[ée]l[ée]charg", re.IGNORECASE)
 RE_LOYER = re.compile(r"€\s*(?:/|par)\s*mois|€.{0,15}charges", re.IGNORECASE)
 RE_PRIX = re.compile(r"\d\s*(?:€|euros?\b)", re.IGNORECASE)
 RE_BOUTON = re.compile(r"\b(voir|contacter|d[ée]couvrir|consulter|en savoir plus|cliquez)\b", re.IGNORECASE)
@@ -96,7 +96,8 @@ class SourceEmail(Source):
         for _ in range(3):  # liens de suivi : l'URL réelle est souvent encodée dans l'URL
             m = self.motif_url.search(candidat)
             if m:
-                return m.group(1), self.url_propre(m)
+                ident = next(g for g in m.groups() if g)
+                return ident, self.url_propre(m)
             decode = unquote(candidat)
             if decode == candidat:
                 break
@@ -158,29 +159,12 @@ class SourceEmail(Source):
             ]
             titre = max(textes, key=len, default="")
             res = self._suivre(lien)
-            if not res and not getattr(self, "_redirection_journalisee", False):
-                self._redirection_journalisee = True
-                self._journal_redirections(lien)
             annonce = self.construire(res[0] if res else "", res[1] if res else lien, titre, texte, self._photo(carte))
             if not res:  # identifiant stable d'un e-mail à l'autre, tiré des caractéristiques
                 a = annonce
                 annonce.id_source = "h" + identifiant_texte(f"{a.loyer}|{a.surface}|{a.pieces}|{a.code_postal}|{parsing.normaliser(titre)}")
             annonces.append(annonce)
         return annonces
-
-    def _journal_redirections(self, lien: str) -> None:
-        url = lien
-        try:
-            for _ in range(4):
-                r = requests.head(url, allow_redirects=False, timeout=10,
-                                  headers={"User-Agent": "AppartAPP/0.1 (alerte personnelle)"})
-                cible = r.headers.get("Location", "")
-                log.info("%s : HEAD %s -> HTTP %s, Location : %s", self.nom, url[:60], r.status_code, cible[:200])
-                if not cible:
-                    return
-                url = requests.compat.urljoin(url, cible)
-        except requests.RequestException as e:
-            log.info("%s : erreur %s", self.nom, e)
 
     def _suivre(self, lien: str) -> tuple[str, str] | None:
         """Suit les redirections du lien de suivi (sans ouvrir la page de l'annonce) pour retrouver son URL."""

@@ -142,3 +142,11 @@ def test_seloger_redirection_resolue(monkeypatch):
     )
     a = src.analyser_email(Email("x", "y", HTML_SELOGER, "", "1"))[0]
     assert a.id_source == "212345678" and a.url.endswith("212345678.htm")
+
+
+def test_seloger_nouveau_format_url():
+    url = "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/la-garenne-colombes-92250/26WYQ5WW93IZ?utm_source=x"
+    assert SeLoger(None).identifier(url) == (
+        "26WYQ5WW93IZ",
+        "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/la-garenne-colombes-92250/26WYQ5WW93IZ",
+    )
