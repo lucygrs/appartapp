@@ -1,10 +1,10 @@
-name: Annonces du jour
+name: Annonces
 
 on:
   schedule:
     # Toutes les 10 minutes (GitHub peut retarder ou sauter des lancements aux heures chargées).
     # Rien n'est posté sur Discord s'il n'y a rien de nouveau.
-    - cron: "*/10 * * * *"
+    - cron: "*/10 * * * *"   # réenregistré le 04/12 après le passage en public
   workflow_dispatch:
     inputs:
       debug_emails:

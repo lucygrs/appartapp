@@ -123,7 +123,7 @@ qui affinera) :
 
 ### 6. Tester
 
-Onglet **Actions** ▸ **Annonces du jour** ▸ **Run workflow**. Un message doit arriver
+Onglet **Actions** ▸ **Annonces** ▸ **Run workflow**. Un message doit arriver
 dans `#annonces` (au minimum « Aucune nouvelle annonce aujourd'hui »).
 
 ---
@@ -168,7 +168,7 @@ Les délais (48 h / 24 h) se changent dans la même section `discord`.
   aux heures chargées. Le repo est **public** pour que les minutes GitHub Actions soient
   illimitées : les secrets restent protégés, mais le code, l'historique des annonces et les
   logs des lancements sont visibles. Les logs n'affichent donc jamais le contenu des e-mails.
-- **Lancement manuel** : Actions ▸ Annonces du jour ▸ Run workflow.
+- **Lancement manuel** : Actions ▸ Annonces ▸ Run workflow.
 - **Mode test** : cocher « Mode test » au lancement manuel : rien n'est envoyé ni sauvegardé.
 - **Mode debug** : cocher « Résumer les e-mails lus » : le log indique, pour chaque e-mail, le
   nombre de liens et d'annonces reconnues. Pour analyser le contenu d'un e-mail (site qui a changé
