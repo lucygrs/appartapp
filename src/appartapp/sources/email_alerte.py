@@ -149,7 +149,10 @@ class SourceEmail(Source):
                     break
                 carte = parent
             ancres = [a for a in carte.find_all("a", href=True) if self.domaine_suivi in str(a["href"])]
-            bouton = next((a for a in ancres if RE_BOUTON.search(a.get_text(" ", strip=True))), prix)
+            bouton = next(
+                (a for a in ancres if re.search(r"voir l.annonce", a.get_text(" ", strip=True), re.IGNORECASE)),
+                prix,  # le lien du prix mène aussi à l'annonce
+            )
             lien = str(bouton["href"])
             texte = carte.get_text(" ", strip=True)
             textes = [
