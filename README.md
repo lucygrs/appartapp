@@ -128,6 +128,40 @@ dans `#annonces` (au minimum « Aucune nouvelle annonce aujourd'hui »).
 
 ---
 
+## Trier les annonces par réaction (bot Discord, optionnel)
+
+Avec un bot, chaque annonce arrive avec un ❤️ déjà proposé :
+
+- **une réaction (n'importe laquelle)** sur une annonce de `#annonces` ▸ elle est déplacée dans `#favoris` ;
+- **pas de réaction** ▸ l'annonce est supprimée au bout de **48 h** ;
+- les récaps et messages d'erreur sont supprimés au bout de **24 h**.
+
+Le tri se fait au lancement suivant (10 min au plus). Le bot ne touche jamais à tes propres
+messages. Une annonce supprimée ne revient pas : elle reste dans l'historique.
+
+Mise en place :
+
+1. Dans Discord, crée le salon `favoris` dans la catégorie « Recherche appartement ».
+2. Ouvre <https://discord.com/developers/applications> ▸ **New Application** ▸ nom `AppartAPP` ▸ **Create**.
+3. Menu **Bot** :
+   - **Reset Token** ▸ copie le jeton (il ne s'affiche qu'une fois) ;
+   - active **Message Content Intent** puis **Save Changes**
+     (nécessaire pour déplacer les annonces postées avant l'arrivée du bot).
+4. Menu **OAuth2** ▸ **URL Generator** :
+   - Scopes : coche **bot** ;
+   - Bot Permissions : **View Channels**, **Send Messages**, **Embed Links**, **Read Message History**,
+     **Add Reactions**, **Manage Messages** ;
+   - copie l'URL générée en bas, ouvre-la, choisis **Serveur de Lucy** ▸ **Autoriser**.
+5. Sur GitHub ▸ Settings ▸ Secrets and variables ▸ Actions : crée le secret `DISCORD_BOT_TOKEN`
+   avec le jeton de l'étape 3.
+6. Dans Discord : Paramètres utilisateur ▸ **Avancés** ▸ active **Mode développeur**. Puis clic droit
+   sur `#annonces` ▸ **Copier l'identifiant du salon**, et pareil pour `#favoris`.
+7. Colle ces deux identifiants dans [`config/criteres.yaml`](config/criteres.yaml), section `discord`
+   (`salon_annonces_id` et `salon_favoris_id`, entre guillemets).
+
+Tant que le jeton ou les identifiants manquent, l'app continue de poster avec le webhook.
+Les délais (48 h / 24 h) se changent dans la même section `discord`.
+
 ## Utilisation au quotidien
 
 - Le workflow tourne toutes les 10 minutes. GitHub peut retarder ou sauter des lancements
@@ -199,7 +233,8 @@ src/appartapp/
   sources/                     une classe par site + lecture Gmail
   filtres/                     critères, règle métro, doublons
   geo/                         géocodage et stations
-  notifications/discord.py     messages Discord
+  notifications/discord.py     messages Discord (webhook)
+  notifications/discord_bot.py bot : envoi + tri par réaction
 tests/                         tests unitaires (pytest)
 ```
 

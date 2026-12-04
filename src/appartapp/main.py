@@ -24,6 +24,7 @@ from appartapp.geo.stations import Stations
 from appartapp.historique import Historique, maintenant
 from appartapp.models import Annonce, InfoMetro, Resultat, Statut
 from appartapp.notifications.discord import Discord, construire_embed
+from appartapp.notifications.discord_bot import DiscordBot
 from appartapp.sources import SOURCES
 from appartapp.sources.gmail import ClientGmail
 
@@ -106,6 +107,15 @@ def dedupliquer(resultats: list[Resultat], config: Config) -> tuple[list[Resulta
     return gardes, doublons
 
 
+def creer_discord(config: Config) -> Discord:
+    """Bot si DISCORD_BOT_TOKEN et les salons sont configurés, sinon webhook."""
+    token = secret("DISCORD_BOT_TOKEN", False)
+    if token and config.salon_annonces_id and config.salon_favoris_id:
+        return DiscordBot(token, config.salon_annonces_id, config.salon_favoris_id,
+                          config.suppression_annonce_h, config.suppression_systeme_h)
+    return Discord(secret("DISCORD_WEBHOOK_URL") or "")
+
+
 def executer(args: argparse.Namespace) -> int:
     config = charger_config(args.config)
     historique = Historique(args.historique)
@@ -165,7 +175,13 @@ def executer(args: argparse.Namespace) -> int:
         print(f"Récap : {len(a_envoyer)} annonce(s) {par_recherche}, erreurs : {erreurs}")
         return 0
 
-    discord = Discord(secret("DISCORD_WEBHOOK_URL") or "")
+    discord = creer_discord(config)
+    if isinstance(discord, DiscordBot):
+        try:
+            discord.menage()
+        except Exception as e:
+            log.exception("Ménage Discord échoué")
+            erreurs.append(f"Bot Discord : {type(e).__name__} : {e}")
     aujourdhui = maintenant().date().isoformat()
     if a_envoyer or not args.planifie:
         discord.recap(len(a_envoyer), par_recherche, nb_a_verifier)

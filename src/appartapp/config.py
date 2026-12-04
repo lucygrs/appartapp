@@ -46,6 +46,10 @@ class Config:
     gmail_dossier: str
     gmail_jours: int
     sources: dict[str, bool] = field(default_factory=dict)
+    salon_annonces_id: str = ""
+    salon_favoris_id: str = ""
+    suppression_annonce_h: float = 48
+    suppression_systeme_h: float = 24
 
 
 def _couleur(valeur: str | int) -> int:
@@ -73,6 +77,7 @@ def charger_config(chemin: Path = CONFIG_DEFAUT) -> Config:
     loc = brut.get("localisation", {})
     doublons = brut.get("doublons", {})
     gmail = brut.get("gmail", {})
+    discord = brut.get("discord") or {}
     return Config(
         recherches=recherches,
         localisation=Localisation(**loc),
@@ -84,6 +89,10 @@ def charger_config(chemin: Path = CONFIG_DEFAUT) -> Config:
         gmail_dossier=gmail.get("dossier", "INBOX"),
         gmail_jours=int(gmail.get("jours_recherche", 3)),
         sources={k: bool(v) for k, v in brut.get("sources", {}).items()},
+        salon_annonces_id=str(discord.get("salon_annonces_id") or ""),
+        salon_favoris_id=str(discord.get("salon_favoris_id") or ""),
+        suppression_annonce_h=float(discord.get("suppression_annonce_h", 48)),
+        suppression_systeme_h=float(discord.get("suppression_systeme_h", 24)),
     )
 
 

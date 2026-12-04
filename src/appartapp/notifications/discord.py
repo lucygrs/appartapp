@@ -87,17 +87,20 @@ class Discord:
         self.session = session or requests.Session()
         self.pause_s = pause_s
 
-    def _poster(self, charge: dict[str, Any]) -> None:
+    def _requete(self, methode: str, url: str, **kwargs: Any) -> requests.Response:
         for _ in range(5):
-            r = self.session.post(self.webhook, json=charge, timeout=20)
+            r = self.session.request(methode, url, timeout=20, **kwargs)
             if r.status_code == 429:  # limite de débit : on attend ce que Discord demande
                 attente = float(r.json().get("retry_after", 2))
                 time.sleep(attente)
                 continue
             r.raise_for_status()
             time.sleep(self.pause_s)
-            return
+            return r
         raise RuntimeError("Discord refuse les messages (trop de requêtes).")
+
+    def _poster(self, charge: dict[str, Any]) -> None:
+        self._requete("POST", self.webhook, json=charge)
 
     def recap(self, total: int, par_recherche: dict[str, int], a_verifier: int) -> None:
         if total == 0:
