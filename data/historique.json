@@ -1411,6 +1411,15 @@
    "surface": 58.48,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/2671ZZIKTS4E"
   },
+  "SeLoger:26767FC9I1EQ": {
+   "code_postal": "93380",
+   "date": "2026-12-09",
+   "loyer": 1411.0,
+   "source": "SeLoger",
+   "statut": "envoyee",
+   "surface": 81.5,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/seine-saint-denis-93/saint-denis-93200/26767FC9I1EQ"
+  },
   "SeLoger:2679AEWNJSTW": {
    "code_postal": "93210",
    "date": "2026-12-07",
@@ -5318,6 +5327,16 @@
    "surface": 23.32,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26KWP2ZFA46H"
   },
+  "SeLoger:h4409289517f4": {
+   "alias_de": "SeLoger:26767FC9I1EQ",
+   "code_postal": "93380",
+   "date": "2026-12-09",
+   "loyer": 1411.0,
+   "source": "SeLoger",
+   "statut": "envoyee",
+   "surface": 81.5,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/seine-saint-denis-93/saint-denis-93200/26767FC9I1EQ"
+  },
   "SeLoger:h4460e9255055": {
    "alias_de": "SeLoger:26W2NMBHAR5X",
    "code_postal": "75007",
@@ -8089,10 +8108,10 @@
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26A95PX4GUSY"
   }
  },
- "dernier_envoi": "2026-12-08",
- "derniere_execution": "2026-12-08",
+ "dernier_envoi": "2026-12-09",
+ "derniere_execution": "2026-12-09",
  "erreurs_signalees": {
-  "2026-12-08": []
+  "2026-12-09": []
  },
  "message_vide": null
 }
