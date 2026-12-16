@@ -491,6 +491,15 @@
    "surface": 16.0,
    "url": "https://www.pap.fr/annonces/-r452900671"
   },
+  "PAP:453902913": {
+   "code_postal": "75015",
+   "date": "2026-12-16",
+   "loyer": 700.0,
+   "source": "PAP",
+   "statut": "ecartee",
+   "surface": 10.0,
+   "url": "https://www.pap.fr/annonces/-r453902913"
+  },
   "PAP:455100458": {
    "code_postal": "75013",
    "date": "2026-12-11",
@@ -544,6 +553,15 @@
    "surface": 15.0,
    "url": "https://www.pap.fr/annonces/-r459602044"
   },
+  "PAP:459701107": {
+   "code_postal": "75016",
+   "date": "2026-12-16",
+   "loyer": 590.0,
+   "source": "PAP",
+   "statut": "ecartee",
+   "surface": 11.0,
+   "url": "https://www.pap.fr/annonces/-r459701107"
+  },
   "PAP:460600644": {
    "code_postal": "75010",
    "date": "2026-12-06",
@@ -561,6 +579,15 @@
    "statut": "envoyee",
    "surface": 43.0,
    "url": "https://www.pap.fr/annonces/-r461400005"
+  },
+  "PAP:462201678": {
+   "code_postal": "75013",
+   "date": "2026-12-16",
+   "loyer": 840.0,
+   "source": "PAP",
+   "statut": "doublon",
+   "surface": 19.0,
+   "url": "https://www.pap.fr/annonces/-r462201678"
   },
   "PAP:462400964": {
    "code_postal": "75012",
@@ -1116,6 +1143,15 @@
    "surface": 46.14,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/seine-saint-denis-93/aubervilliers-93300/25YR7D4ZLU8U"
   },
+  "SeLoger:2612FG4IWXZB": {
+   "code_postal": "75011",
+   "date": "2026-12-16",
+   "loyer": 828.0,
+   "source": "SeLoger",
+   "statut": "doublon",
+   "surface": 18.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/2612FG4IWXZB"
+  },
   "SeLoger:2612RIMB1D5Z": {
    "code_postal": "92400",
    "date": "2026-12-08",
@@ -1133,6 +1169,15 @@
    "statut": "envoyee",
    "surface": 17.3,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/2613R5UYG92H"
+  },
+  "SeLoger:2616A74D337U": {
+   "code_postal": "75015",
+   "date": "2026-12-16",
+   "loyer": 900.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 65.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/2616A74D337U"
   },
   "SeLoger:2616WZ9QWHAB": {
    "code_postal": "92000",
@@ -1296,6 +1341,15 @@
    "surface": 32.8,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/seine-saint-denis-93/bagnolet-93170/261U4IZ249X2"
   },
+  "SeLoger:261ULLPS9578": {
+   "code_postal": "93500",
+   "date": "2026-12-16",
+   "loyer": 740.0,
+   "source": "SeLoger",
+   "statut": "envoyee",
+   "surface": 22.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/seine-saint-denis-93/pantin-93500/261ULLPS9578"
+  },
   "SeLoger:261V5J4DBNNT": {
    "code_postal": "75014",
    "date": "2026-12-10",
@@ -1350,6 +1404,15 @@
    "surface": 64.88,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/villeneuve-la-garenne-92390/261ZJ6S1SJE6"
   },
+  "SeLoger:2621XWB3CNNL": {
+   "code_postal": "93400",
+   "date": "2026-12-16",
+   "loyer": 1765.0,
+   "source": "SeLoger",
+   "statut": "envoyee",
+   "surface": 63.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/seine-saint-denis-93/saint-ouen-sur-seine-93400/2621XWB3CNNL"
+  },
   "SeLoger:2621ZZS2KIT3": {
    "code_postal": "93800",
    "date": "2026-12-04",
@@ -1376,6 +1439,24 @@
    "statut": "ecartee",
    "surface": 9.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/courbevoie-92400/2622VV3G8PUQ"
+  },
+  "SeLoger:2624S216RGR2": {
+   "code_postal": "93400",
+   "date": "2026-12-16",
+   "loyer": 880.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 81.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/seine-saint-denis-93/saint-ouen-sur-seine-93400/2624S216RGR2"
+  },
+  "SeLoger:2625E4BREVMZ": {
+   "code_postal": "94200",
+   "date": "2026-12-16",
+   "loyer": 1701.0,
+   "source": "SeLoger",
+   "statut": "envoyee",
+   "surface": 79.4,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/val-de-marne-94/ivry-sur-seine-94200/2625E4BREVMZ"
   },
   "SeLoger:262788YTA9F8": {
    "code_postal": "92600",
@@ -1431,6 +1512,15 @@
    "surface": 13.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/clichy-92110/262CNQ76VC4S"
   },
+  "SeLoger:262DWMQAQGI1": {
+   "code_postal": "93700",
+   "date": "2026-12-16",
+   "loyer": 720.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 29.12,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/seine-saint-denis-93/drancy-93700/262DWMQAQGI1"
+  },
   "SeLoger:262EHZX3ZQN6": {
    "code_postal": "93170",
    "date": "2026-12-08",
@@ -1439,6 +1529,15 @@
    "statut": "envoyee",
    "surface": 65.2,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/seine-saint-denis-93/bagnolet-93170/262EHZX3ZQN6"
+  },
+  "SeLoger:262ESENPQDSF": {
+   "code_postal": "75015",
+   "date": "2026-12-16",
+   "loyer": 1950.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 54.69,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/262ESENPQDSF"
   },
   "SeLoger:262FEAEYSP51": {
    "code_postal": "93400",
@@ -1457,6 +1556,15 @@
    "statut": "envoyee",
    "surface": 26.35,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/seine-saint-denis-93/saint-ouen-sur-seine-93400/262FGXRVZSR7"
+  },
+  "SeLoger:262FKZ24X5HB": {
+   "code_postal": "94140",
+   "date": "2026-12-16",
+   "loyer": 1195.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 58.15,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/val-de-marne-94/alfortville-94140/262FKZ24X5HB"
   },
   "SeLoger:262II379L1AC": {
    "code_postal": "92150",
@@ -1520,6 +1628,15 @@
    "statut": "ecartee",
    "surface": 10.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/262LL1EF91W9"
+  },
+  "SeLoger:262LQMMND8AL": {
+   "code_postal": "92150",
+   "date": "2026-12-16",
+   "loyer": 1582.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 54.9,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/suresnes-92150/262LQMMND8AL"
   },
   "SeLoger:262M4845QPPG": {
    "code_postal": "75016",
@@ -1718,6 +1835,15 @@
    "statut": "envoyee",
    "surface": 50.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/263F5KUDQLGH"
+  },
+  "SeLoger:263FD5XRK3A8": {
+   "code_postal": "75009",
+   "date": "2026-12-16",
+   "loyer": 850.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 15.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/263FD5XRK3A8"
   },
   "SeLoger:263FFUE39I4U": {
    "code_postal": "92220",
@@ -2079,6 +2205,15 @@
    "surface": 10.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/264HR7GMUMET"
   },
+  "SeLoger:264J42YE35EZ": {
+   "code_postal": "75005",
+   "date": "2026-12-16",
+   "loyer": 1882.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 58.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/264J42YE35EZ"
+  },
   "SeLoger:264JSRMZBU31": {
    "code_postal": "93240",
    "date": "2026-12-05",
@@ -2158,6 +2293,15 @@
    "statut": "envoyee",
    "surface": 18.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/val-de-marne-94/maisons-alfort-94700/264VN66WEMK1"
+  },
+  "SeLoger:264XMVEYX6TK": {
+   "code_postal": "94200",
+   "date": "2026-12-16",
+   "loyer": 1656.0,
+   "source": "SeLoger",
+   "statut": "envoyee",
+   "surface": 96.2,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/val-de-marne-94/ivry-sur-seine-94200/264XMVEYX6TK"
   },
   "SeLoger:264ZJZ2LXFG7": {
    "code_postal": "92400",
@@ -2356,6 +2500,15 @@
    "surface": 18.77,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/val-de-marne-94/maisons-alfort-94700/265FU3GJ3MVA"
   },
+  "SeLoger:265HIJ7DV8DI": {
+   "code_postal": "75020",
+   "date": "2026-12-16",
+   "loyer": 1009.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 92.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/265HIJ7DV8DI"
+  },
   "SeLoger:265KIAZ2ZXE5": {
    "code_postal": "94110",
    "date": "2026-12-09",
@@ -2481,6 +2634,15 @@
    "statut": "ecartee",
    "surface": 12.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/seine-saint-denis-93/saint-ouen-sur-seine-93400/265YAJ9UC1L5"
+  },
+  "SeLoger:265YDLPK5QTR": {
+   "code_postal": "93200",
+   "date": "2026-12-16",
+   "loyer": 1623.0,
+   "source": "SeLoger",
+   "statut": "envoyee",
+   "surface": 96.04,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/seine-saint-denis-93/saint-denis-93200/265YDLPK5QTR"
   },
   "SeLoger:265ZGAN8UBV6": {
    "code_postal": "75011",
@@ -2734,6 +2896,15 @@
    "surface": 57.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/nanterre-92000/266PUHL7GKE8"
   },
+  "SeLoger:266QB82YAZAL": {
+   "code_postal": "92400",
+   "date": "2026-12-16",
+   "loyer": 830.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 21.36,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/courbevoie-92400/266QB82YAZAL"
+  },
   "SeLoger:266QGTR2596X": {
    "code_postal": "94170",
    "date": "2026-12-14",
@@ -2824,6 +2995,15 @@
    "surface": 15.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/nanterre-92000/267242HJZUCK"
   },
+  "SeLoger:2672G7RFUUVK": {
+   "code_postal": "92000",
+   "date": "2026-12-16",
+   "loyer": 1350.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 57.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/nanterre-92000/2672G7RFUUVK"
+  },
   "SeLoger:2672PUCJ3RXN": {
    "code_postal": "75014",
    "date": "2026-12-14",
@@ -2841,6 +3021,15 @@
    "statut": "ecartee",
    "surface": 68.23,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/seine-saint-denis-93/noisy-le-sec-93130/267459LXUSMY"
+  },
+  "SeLoger:267573N7EQKE": {
+   "code_postal": "93300",
+   "date": "2026-12-16",
+   "loyer": 985.0,
+   "source": "SeLoger",
+   "statut": "envoyee",
+   "surface": 70.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/seine-saint-denis-93/aubervilliers-93300/267573N7EQKE"
   },
   "SeLoger:26767FC9I1EQ": {
    "code_postal": "93380",
@@ -3030,6 +3219,15 @@
    "statut": "envoyee",
    "surface": 44.59,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/267SMIR7MG6J"
+  },
+  "SeLoger:267TW7HN1SUY": {
+   "code_postal": "92220",
+   "date": "2026-12-16",
+   "loyer": 1068.0,
+   "source": "SeLoger",
+   "statut": "envoyee",
+   "surface": 54.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/bagneux-92220/267TW7HN1SUY"
   },
   "SeLoger:267V6I1Y136L": {
    "code_postal": "94170",
@@ -3256,6 +3454,15 @@
    "surface": 130.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/268U835S83D5"
   },
+  "SeLoger:268UHMW2BRIB": {
+   "code_postal": "75015",
+   "date": "2026-12-16",
+   "loyer": 925.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 20.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/268UHMW2BRIB"
+  },
   "SeLoger:268WF4FKNGV5": {
    "code_postal": "75011",
    "date": "2026-12-11",
@@ -3481,6 +3688,15 @@
    "surface": 20.82,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/269S3VUTU1C8"
   },
+  "SeLoger:269SLR9L2LQQ": {
+   "code_postal": "92000",
+   "date": "2026-12-16",
+   "loyer": 790.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 11.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/nanterre-92000/269SLR9L2LQQ"
+  },
   "SeLoger:269TV6DUIB5W": {
    "code_postal": "94110",
    "date": "2026-12-09",
@@ -3507,6 +3723,15 @@
    "statut": "ecartee",
    "surface": 11.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/269XDEF9QZ2U"
+  },
+  "SeLoger:269XJX7Q4SDA": {
+   "code_postal": "93130",
+   "date": "2026-12-16",
+   "loyer": 747.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 171.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/seine-saint-denis-93/noisy-le-sec-93130/269XJX7Q4SDA"
   },
   "SeLoger:269YM1NB6F37": {
    "code_postal": "92110",
@@ -3625,6 +3850,15 @@
    "surface": 73.15,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/val-de-marne-94/villejuif-94800/26AG6JR2WGTT"
   },
+  "SeLoger:26AG9LHD8VT8": {
+   "code_postal": "75019",
+   "date": "2026-12-16",
+   "loyer": 1030.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 106.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26AG9LHD8VT8"
+  },
   "SeLoger:26AGI7UJSSAU": {
    "code_postal": "75015",
    "date": "2026-12-11",
@@ -3714,6 +3948,15 @@
    "statut": "envoyee",
    "surface": 72.59,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/val-de-marne-94/ivry-sur-seine-94200/26ANSGWNB23X"
+  },
+  "SeLoger:26AP1TRYRXM8": {
+   "code_postal": "75013",
+   "date": "2026-12-16",
+   "loyer": 800.0,
+   "source": "SeLoger",
+   "statut": "envoyee",
+   "surface": 19.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26AP1TRYRXM8"
   },
   "SeLoger:26AQ2UCMPMN2": {
    "code_postal": "93500",
@@ -3931,6 +4174,15 @@
    "surface": 10.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/rueil-malmaison-92500/26BLHMUT5KDK"
   },
+  "SeLoger:26BLVEQ326P9": {
+   "code_postal": "92220",
+   "date": "2026-12-16",
+   "loyer": 1750.0,
+   "source": "SeLoger",
+   "statut": "envoyee",
+   "surface": 84.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/bagneux-92220/26BLVEQ326P9"
+  },
   "SeLoger:26BMHAG79FU5": {
    "code_postal": "75020",
    "date": "2026-12-11",
@@ -3993,6 +4245,15 @@
    "statut": "ecartee",
    "surface": 10.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/nanterre-92000/26BVCYC4PY5N"
+  },
+  "SeLoger:26BWHXFF5AEZ": {
+   "code_postal": "92000",
+   "date": "2026-12-16",
+   "loyer": 2911.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 97.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/nanterre-92000/26BWHXFF5AEZ"
   },
   "SeLoger:26BWPUPKA9E1": {
    "code_postal": "94130",
@@ -4190,6 +4451,15 @@
    "statut": "ecartee",
    "surface": 12.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/seine-saint-denis-93/saint-ouen-sur-seine-93400/26CJJ2BQMPAU"
+  },
+  "SeLoger:26CK7WWH7HLH": {
+   "code_postal": "93200",
+   "date": "2026-12-16",
+   "loyer": 738.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 105.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/seine-saint-denis-93/saint-denis-93200/26CK7WWH7HLH"
   },
   "SeLoger:26CK8M9IH26E": {
    "code_postal": "92110",
@@ -4476,6 +4746,15 @@
    "surface": 62.47,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/bagneux-92220/26DCF2ERJCMY"
   },
+  "SeLoger:26DCZXMETGI4": {
+   "code_postal": "75017",
+   "date": "2026-12-16",
+   "loyer": 1690.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 108.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26DCZXMETGI4"
+  },
   "SeLoger:26DD55CZTIS6": {
    "code_postal": "94170",
    "date": "2026-12-09",
@@ -4538,6 +4817,15 @@
    "statut": "envoyee",
    "surface": 60.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26DMEX3UUPPV"
+  },
+  "SeLoger:26DNMZR2797W": {
+   "code_postal": "75011",
+   "date": "2026-12-16",
+   "loyer": 770.0,
+   "source": "SeLoger",
+   "statut": "doublon",
+   "surface": 15.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26DNMZR2797W"
   },
   "SeLoger:26DPNFKHP91Z": {
    "code_postal": "94160",
@@ -4842,6 +5130,15 @@
    "statut": "envoyee",
    "surface": 100.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/garches-92380/26EB6MSWUMLU"
+  },
+  "SeLoger:26EDFYI313FV": {
+   "code_postal": "93130",
+   "date": "2026-12-16",
+   "loyer": 1350.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 76.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/seine-saint-denis-93/noisy-le-sec-93130/26EDFYI313FV"
   },
   "SeLoger:26EDS9DPD73C": {
    "code_postal": "94200",
@@ -5554,6 +5851,15 @@
    "surface": 23.47,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26H749EBPNX5"
   },
+  "SeLoger:26HAFPAV1L39": {
+   "code_postal": "92220",
+   "date": "2026-12-16",
+   "loyer": 730.0,
+   "source": "SeLoger",
+   "statut": "envoyee",
+   "surface": 12.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/bagneux-92220/26HAFPAV1L39"
+  },
   "SeLoger:26HARVEMTRNZ": {
    "code_postal": "75018",
    "date": "2026-12-14",
@@ -5562,6 +5868,15 @@
    "statut": "envoyee",
    "surface": 34.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26HARVEMTRNZ"
+  },
+  "SeLoger:26HCBQ9CQRFW": {
+   "code_postal": "92000",
+   "date": "2026-12-16",
+   "loyer": 790.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 12.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/nanterre-92000/26HCBQ9CQRFW"
   },
   "SeLoger:26HEPM138S97": {
    "code_postal": "93300",
@@ -5742,6 +6057,15 @@
    "surface": 70.14,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/val-de-marne-94/joinville-le-pont-94340/26HXR726VF3A"
   },
+  "SeLoger:26HYBT2AJUHR": {
+   "code_postal": "75020",
+   "date": "2026-12-16",
+   "loyer": 728.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 19.33,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26HYBT2AJUHR"
+  },
   "SeLoger:26HYIFLDU3Q2": {
    "code_postal": "94230",
    "date": "2026-12-13",
@@ -5841,6 +6165,15 @@
    "surface": 49.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/val-de-marne-94/vincennes-94300/26ILQTT1G4GS"
   },
+  "SeLoger:26ILS11F4PTE": {
+   "code_postal": "92800",
+   "date": "2026-12-16",
+   "loyer": 720.0,
+   "source": "SeLoger",
+   "statut": "envoyee",
+   "surface": 19.11,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/puteaux-92800/26ILS11F4PTE"
+  },
   "SeLoger:26IM8SUK6EYW": {
    "code_postal": "75015",
    "date": "2026-12-13",
@@ -5912,6 +6245,15 @@
    "statut": "ecartee",
    "surface": 20.56,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26J357NTBSZL"
+  },
+  "SeLoger:26J3ZBNQ66XH": {
+   "code_postal": "75018",
+   "date": "2026-12-16",
+   "loyer": 1900.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 65.22,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26J3ZBNQ66XH"
   },
   "SeLoger:26J5H6UC3GAD": {
    "code_postal": "93800",
@@ -6018,6 +6360,15 @@
    "source": "SeLoger",
    "surface": 16.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26JQLU4PV15P"
+  },
+  "SeLoger:26JW2K51VCGE": {
+   "code_postal": "92110",
+   "date": "2026-12-16",
+   "loyer": 1678.0,
+   "source": "SeLoger",
+   "statut": "envoyee",
+   "surface": 59.01,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/clichy-92110/26JW2K51VCGE"
   },
   "SeLoger:26JW9ESHWTXU": {
    "code_postal": "92400",
@@ -6189,6 +6540,15 @@
    "statut": "doublon",
    "surface": 20.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26KIZAT69XS9"
+  },
+  "SeLoger:26KJ2L5TNEN6": {
+   "code_postal": "75020",
+   "date": "2026-12-16",
+   "loyer": 1228.0,
+   "source": "SeLoger",
+   "statut": "envoyee",
+   "surface": 40.63,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26KJ2L5TNEN6"
   },
   "SeLoger:26KJ8GWFJC27": {
    "code_postal": "75018",
@@ -6368,6 +6728,15 @@
    "source": "SeLoger",
    "surface": 60.6,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26L353L4FTGN"
+  },
+  "SeLoger:26L3LEFXYP8X": {
+   "code_postal": "92000",
+   "date": "2026-12-16",
+   "loyer": 1800.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 63.3,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/nanterre-92000/26L3LEFXYP8X"
   },
   "SeLoger:26L4KGMPU8HD": {
    "code_postal": "92500",
@@ -6575,6 +6944,15 @@
    "statut": "envoyee",
    "surface": 56.8,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/val-de-marne-94/ivry-sur-seine-94200/26M8NHKPYYTC"
+  },
+  "SeLoger:26M8Q5MDPMNR": {
+   "code_postal": "94300",
+   "date": "2026-12-16",
+   "loyer": 850.0,
+   "source": "SeLoger",
+   "statut": "envoyee",
+   "surface": 16.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/val-de-marne-94/vincennes-94300/26M8Q5MDPMNR"
   },
   "SeLoger:26M9LMIPXZHK": {
    "code_postal": "75017",
@@ -7087,6 +7465,15 @@
    "surface": 56.67,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/yvelines-78/houilles-78800/26PG9TPHX9AJ"
   },
+  "SeLoger:26PGNAAKAGCM": {
+   "code_postal": "75018",
+   "date": "2026-12-16",
+   "loyer": 920.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 24.45,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26PGNAAKAGCM"
+  },
   "SeLoger:26PGSRIRLVFE": {
    "code_postal": "92110",
    "date": "2026-12-08",
@@ -7249,6 +7636,15 @@
    "surface": 40.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26QDCDTIPVJJ"
   },
+  "SeLoger:26QE5EIN3B2S": {
+   "code_postal": "94120",
+   "date": "2026-12-16",
+   "loyer": 1392.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 70.1,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/val-de-marne-94/fontenay-sous-bois-94120/26QE5EIN3B2S"
+  },
   "SeLoger:26QFEM5RE2JF": {
    "code_postal": "94230",
    "date": "2026-12-09",
@@ -7364,6 +7760,15 @@
    "statut": "ecartee",
    "surface": 10.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/seine-saint-denis-93/stains-93240/26QTNMQQQVDX"
+  },
+  "SeLoger:26QXH44ZGEJ2": {
+   "code_postal": "93700",
+   "date": "2026-12-16",
+   "loyer": 850.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 34.34,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/seine-saint-denis-93/drancy-93700/26QXH44ZGEJ2"
   },
   "SeLoger:26QY8MPT7PNE": {
    "code_postal": "75014",
@@ -7597,6 +8002,15 @@
    "statut": "envoyee",
    "surface": 58.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/val-de-marne-94/ivry-sur-seine-94200/26S62U4R4UBR"
+  },
+  "SeLoger:26S9NNAEKA37": {
+   "code_postal": "94110",
+   "date": "2026-12-16",
+   "loyer": 920.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 25.55,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/val-de-marne-94/arcueil-94110/26S9NNAEKA37"
   },
   "SeLoger:26SA893IKVK8": {
    "code_postal": "75015",
@@ -8190,6 +8604,15 @@
    "surface": 22.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/val-de-marne-94/ivry-sur-seine-94200/26ULZBBT2872"
   },
+  "SeLoger:26UPABTW17K8": {
+   "code_postal": "94110",
+   "date": "2026-12-16",
+   "loyer": 1450.0,
+   "source": "SeLoger",
+   "statut": "envoyee",
+   "surface": 59.73,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/val-de-marne-94/arcueil-94110/26UPABTW17K8"
+  },
   "SeLoger:26UPEQ5S7S7C": {
    "code_postal": "94230",
    "date": "2026-12-06",
@@ -8451,6 +8874,15 @@
    "surface": 15.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/nanterre-92000/26VX4CT4ILIM"
   },
+  "SeLoger:26VYG51KM7U5": {
+   "code_postal": "93700",
+   "date": "2026-12-16",
+   "loyer": 800.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 30.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/seine-saint-denis-93/drancy-93700/26VYG51KM7U5"
+  },
   "SeLoger:26VYPMRBSUE2": {
    "code_postal": "94300",
    "date": "2026-12-06",
@@ -8495,6 +8927,15 @@
    "statut": "envoyee",
    "surface": 110.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26W316HFCKZL"
+  },
+  "SeLoger:26W3CNTPLKB3": {
+   "code_postal": "75019",
+   "date": "2026-12-16",
+   "loyer": 1236.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 233.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26W3CNTPLKB3"
   },
   "SeLoger:26W9C2V42FHF": {
    "code_postal": "93400",
@@ -8558,6 +8999,15 @@
    "statut": "ecartee",
    "surface": 10.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/rueil-malmaison-92500/26WKT2YTDZQ1"
+  },
+  "SeLoger:26WRIXM5LPVU": {
+   "code_postal": "94300",
+   "date": "2026-12-16",
+   "loyer": 577.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 15.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/val-de-marne-94/vincennes-94300/26WRIXM5LPVU"
   },
   "SeLoger:26WT5XBIG8GN": {
    "code_postal": "92600",
@@ -9197,6 +9647,15 @@
    "surface": 68.24,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/montrouge-92120/26Z97LA39SGE"
   },
+  "SeLoger:26ZAA3HNGV1Y": {
+   "code_postal": "92600",
+   "date": "2026-12-16",
+   "loyer": 1453.0,
+   "source": "SeLoger",
+   "statut": "envoyee",
+   "surface": 57.77,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/asnieres-sur-seine-92600/26ZAA3HNGV1Y"
+  },
   "SeLoger:26ZC1BGJ2SGL": {
    "code_postal": "93430",
    "date": "2026-12-08",
@@ -9205,6 +9664,15 @@
    "statut": "ecartee",
    "surface": 65.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/seine-saint-denis-93/villetaneuse-93430/26ZC1BGJ2SGL"
+  },
+  "SeLoger:26ZCD3ND7XCV": {
+   "code_postal": "93170",
+   "date": "2026-12-16",
+   "loyer": 780.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 15.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/seine-saint-denis-93/bagnolet-93170/26ZCD3ND7XCV"
   },
   "SeLoger:26ZCW6GW6R6Z": {
    "code_postal": "75013",
@@ -9215,6 +9683,15 @@
    "surface": 17.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26ZCW6GW6R6Z"
   },
+  "SeLoger:26ZJAKRN2NGI": {
+   "code_postal": "75012",
+   "date": "2026-12-16",
+   "loyer": 1462.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 370.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26ZJAKRN2NGI"
+  },
   "SeLoger:26ZJH5XFPJJV": {
    "code_postal": "94250",
    "date": "2026-12-15",
@@ -9223,6 +9700,15 @@
    "statut": "envoyee",
    "surface": 49.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/val-de-marne-94/gentilly-94250/26ZJH5XFPJJV"
+  },
+  "SeLoger:26ZP614ZYIXL": {
+   "code_postal": "75014",
+   "date": "2026-12-16",
+   "loyer": 1150.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 17.06,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26ZP614ZYIXL"
   },
   "SeLoger:26ZQQ71ZD6VM": {
    "code_postal": "92000",
@@ -10065,6 +10551,16 @@
    "surface": 70.14,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/val-de-marne-94/joinville-le-pont-94340/26HXR726VF3A"
   },
+  "SeLoger:h13b699b7c978": {
+   "alias_de": "SeLoger:267TW7HN1SUY",
+   "code_postal": "92220",
+   "date": "2026-12-16",
+   "loyer": 1068.0,
+   "source": "SeLoger",
+   "statut": "envoyee",
+   "surface": 54.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/bagneux-92220/267TW7HN1SUY"
+  },
   "SeLoger:h13d0a41e2f2d": {
    "alias_de": "SeLoger:26NIJMMY4UQX",
    "code_postal": "75020",
@@ -10405,6 +10901,16 @@
    "surface": 20.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26KIZAT69XS9"
   },
+  "SeLoger:h1a087a2990cc": {
+   "alias_de": "SeLoger:264XMVEYX6TK",
+   "code_postal": "94200",
+   "date": "2026-12-16",
+   "loyer": 1656.0,
+   "source": "SeLoger",
+   "statut": "envoyee",
+   "surface": 96.2,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/val-de-marne-94/ivry-sur-seine-94200/264XMVEYX6TK"
+  },
   "SeLoger:h1a2950311769": {
    "alias_de": "SeLoger:26L4KGMPU8HD",
    "code_postal": "92500",
@@ -10523,6 +11029,16 @@
    "statut": "envoyee",
    "surface": 85.77,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/bagneux-92220/2651PVPKKQKK"
+  },
+  "SeLoger:h1e95f362a4ed": {
+   "alias_de": "SeLoger:262ESENPQDSF",
+   "code_postal": "75015",
+   "date": "2026-12-16",
+   "loyer": 1950.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 54.69,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/262ESENPQDSF"
   },
   "SeLoger:h1ea2cacba221": {
    "alias_de": "SeLoger:26TKUYDFF6A3",
@@ -10683,6 +11199,16 @@
    "surface": 16.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/bagneux-92220/263FFUE39I4U"
   },
+  "SeLoger:h24692a9fdb8b": {
+   "alias_de": "SeLoger:26AP1TRYRXM8",
+   "code_postal": "75013",
+   "date": "2026-12-16",
+   "loyer": 800.0,
+   "source": "SeLoger",
+   "statut": "envoyee",
+   "surface": 19.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26AP1TRYRXM8"
+  },
   "SeLoger:h24b0cc7dc397": {
    "alias_de": "SeLoger:26BQQYS86N1I",
    "code_postal": "94230",
@@ -10812,6 +11338,16 @@
    "statut": "envoyee",
    "surface": 16.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26XEVTVVJP4R"
+  },
+  "SeLoger:h271ea1bb3a75": {
+   "alias_de": "SeLoger:26ZP614ZYIXL",
+   "code_postal": "75014",
+   "date": "2026-12-16",
+   "loyer": 1150.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 17.06,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26ZP614ZYIXL"
   },
   "SeLoger:h272b6c2266a5": {
    "alias_de": "SeLoger:26NX26LANAMZ",
@@ -11043,6 +11579,16 @@
    "surface": 13.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26KJ8GWFJC27"
   },
+  "SeLoger:h2d7bb97cbfb8": {
+   "alias_de": "SeLoger:26HCBQ9CQRFW",
+   "code_postal": "92000",
+   "date": "2026-12-16",
+   "loyer": 790.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 12.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/nanterre-92000/26HCBQ9CQRFW"
+  },
   "SeLoger:h2d8a5a3de52f": {
    "alias_de": "SeLoger:26RNJ9U4RA2X",
    "code_postal": "94230",
@@ -11162,6 +11708,16 @@
    "statut": "ecartee",
    "surface": 60.91,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/nanterre-92000/26UG5QZPLY5Y"
+  },
+  "SeLoger:h312ba4c96f9a": {
+   "alias_de": "SeLoger:26BWHXFF5AEZ",
+   "code_postal": "92000",
+   "date": "2026-12-16",
+   "loyer": 2911.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 97.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/nanterre-92000/26BWHXFF5AEZ"
   },
   "SeLoger:h31707260b4f8": {
    "alias_de": "SeLoger:265WZ9H7IJQR",
@@ -11433,6 +11989,16 @@
    "surface": 66.4,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/courbevoie-92400/26X7AVHMRZJV"
   },
+  "SeLoger:h3a4685168714": {
+   "alias_de": "SeLoger:2672G7RFUUVK",
+   "code_postal": "92000",
+   "date": "2026-12-16",
+   "loyer": 1350.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 57.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/nanterre-92000/2672G7RFUUVK"
+  },
   "SeLoger:h3a4c91d4f4d1": {
    "alias_de": "SeLoger:26YFU27KAHBZ",
    "code_postal": "75004",
@@ -11622,6 +12188,16 @@
    "statut": "envoyee",
    "surface": 82.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/seine-saint-denis-93/saint-ouen-sur-seine-93400/26PGUXFKUI5K"
+  },
+  "SeLoger:h3ed5f6387e54": {
+   "alias_de": "SeLoger:266QB82YAZAL",
+   "code_postal": "92400",
+   "date": "2026-12-16",
+   "loyer": 830.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 21.36,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/courbevoie-92400/266QB82YAZAL"
   },
   "SeLoger:h3f072ae61ec9": {
    "alias_de": "SeLoger:26SP3GDJXQ8C",
@@ -11833,6 +12409,16 @@
    "surface": 280.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/garches-92380/261XSBGJXLYP"
   },
+  "SeLoger:h449ef60bb499": {
+   "alias_de": "SeLoger:26AG9LHD8VT8",
+   "code_postal": "75019",
+   "date": "2026-12-16",
+   "loyer": 1030.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 106.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26AG9LHD8VT8"
+  },
   "SeLoger:h44d67e608cca": {
    "alias_de": "SeLoger:261ZJ6S1SJE6",
    "code_postal": "92390",
@@ -11923,6 +12509,16 @@
    "surface": 74.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/yvelines-78/houilles-78800/263197J9NPXF"
   },
+  "SeLoger:h45d0abbb788a": {
+   "alias_de": "SeLoger:26CK7WWH7HLH",
+   "code_postal": "93200",
+   "date": "2026-12-16",
+   "loyer": 738.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 105.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/seine-saint-denis-93/saint-denis-93200/26CK7WWH7HLH"
+  },
   "SeLoger:h45fb111cf58e": {
    "alias_de": "SeLoger:26MT38MRXRZJ",
    "code_postal": "94300",
@@ -11942,6 +12538,16 @@
    "statut": "ecartee",
    "surface": 55.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/bourg-la-reine-92340/26AR8FRPDMKD"
+  },
+  "SeLoger:h46de71b6e6f0": {
+   "alias_de": "SeLoger:26EDFYI313FV",
+   "code_postal": "93130",
+   "date": "2026-12-16",
+   "loyer": 1350.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 76.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/seine-saint-denis-93/noisy-le-sec-93130/26EDFYI313FV"
   },
   "SeLoger:h46ffa6f97ff6": {
    "alias_de": "SeLoger:244CUP6ZBENF",
@@ -12033,6 +12639,16 @@
    "surface": 27.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/suresnes-92150/263T53FHPYLP"
   },
+  "SeLoger:h495092811d93": {
+   "alias_de": "SeLoger:269SLR9L2LQQ",
+   "code_postal": "92000",
+   "date": "2026-12-16",
+   "loyer": 790.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 11.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/nanterre-92000/269SLR9L2LQQ"
+  },
   "SeLoger:h498053115916": {
    "alias_de": "SeLoger:262M4845QPPG",
    "code_postal": "75016",
@@ -12092,6 +12708,16 @@
    "statut": "envoyee",
    "surface": 65.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/montrouge-92120/2666PIXSIYBK"
+  },
+  "SeLoger:h4b73079f89dc": {
+   "alias_de": "SeLoger:26W3CNTPLKB3",
+   "code_postal": "75019",
+   "date": "2026-12-16",
+   "loyer": 1236.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 233.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26W3CNTPLKB3"
   },
   "SeLoger:h4beea558d284": {
    "alias_de": "SeLoger:26NNEAP9C4XG",
@@ -12352,6 +12978,16 @@
    "surface": 68.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/val-de-marne-94/ivry-sur-seine-94200/26HQLEN8B893"
   },
+  "SeLoger:h52029bd8bd06": {
+   "alias_de": "SeLoger:26VYG51KM7U5",
+   "code_postal": "93700",
+   "date": "2026-12-16",
+   "loyer": 800.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 30.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/seine-saint-denis-93/drancy-93700/26VYG51KM7U5"
+  },
   "SeLoger:h521991864b70": {
    "alias_de": "SeLoger:26Q84IZBZQ64",
    "code_postal": "92340",
@@ -12562,6 +13198,16 @@
    "surface": 44.0,
    "url": "https://www.seloger.com/annonces/locations/appartement/villejuif-94/esselieres/54950235.htm"
   },
+  "SeLoger:h57a5855b2c69": {
+   "alias_de": "SeLoger:268UHMW2BRIB",
+   "code_postal": "75015",
+   "date": "2026-12-16",
+   "loyer": 925.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 20.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/268UHMW2BRIB"
+  },
   "SeLoger:h57cbc03a85ea": {
    "alias_de": "SeLoger:26GG8LYCBQVH",
    "code_postal": "94140",
@@ -12581,6 +13227,16 @@
    "statut": "envoyee",
    "surface": 65.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/puteaux-92800/265CQJZ2719X"
+  },
+  "SeLoger:h589a043649b3": {
+   "alias_de": "SeLoger:26ZCD3ND7XCV",
+   "code_postal": "93170",
+   "date": "2026-12-16",
+   "loyer": 780.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 15.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/seine-saint-denis-93/bagnolet-93170/26ZCD3ND7XCV"
   },
   "SeLoger:h589b8ba5323d": {
    "alias_de": "SeLoger:26FBLU1MH5NS",
@@ -12662,6 +13318,16 @@
    "surface": 26.43,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26HQ9VBYWTFY"
   },
+  "SeLoger:h5af86303dd58": {
+   "alias_de": "SeLoger:267573N7EQKE",
+   "code_postal": "93300",
+   "date": "2026-12-16",
+   "loyer": 985.0,
+   "source": "SeLoger",
+   "statut": "envoyee",
+   "surface": 70.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/seine-saint-denis-93/aubervilliers-93300/267573N7EQKE"
+  },
   "SeLoger:h5b1b0aaaa594": {
    "alias_de": "SeLoger:26C4S59JQP44",
    "code_postal": "92300",
@@ -12691,6 +13357,16 @@
    "statut": "envoyee",
    "surface": 45.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/266K87RZ9B6K"
+  },
+  "SeLoger:h5b8dba582a62": {
+   "alias_de": "SeLoger:26S9NNAEKA37",
+   "code_postal": "94110",
+   "date": "2026-12-16",
+   "loyer": 920.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 25.55,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/val-de-marne-94/arcueil-94110/26S9NNAEKA37"
   },
   "SeLoger:h5c1dd0cc6202": {
    "alias_de": "SeLoger:26AIHIGGICUD",
@@ -12731,6 +13407,16 @@
    "statut": "envoyee",
    "surface": 28.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/val-de-marne-94/le-kremlin-bicetre-94270/26A7AF7IMR3U"
+  },
+  "SeLoger:h5cac1a6ba7b0": {
+   "alias_de": "SeLoger:26DCZXMETGI4",
+   "code_postal": "75017",
+   "date": "2026-12-16",
+   "loyer": 1690.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 108.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26DCZXMETGI4"
   },
   "SeLoger:h5cb532ce4198": {
    "alias_de": "SeLoger:26ANSGWNB23X",
@@ -12932,6 +13618,16 @@
    "surface": 84.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/seine-saint-denis-93/aubervilliers-93300/26D4WV7WMC26"
   },
+  "SeLoger:h642994b1e44c": {
+   "alias_de": "SeLoger:263FD5XRK3A8",
+   "code_postal": "75009",
+   "date": "2026-12-16",
+   "loyer": 850.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 15.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/263FD5XRK3A8"
+  },
   "SeLoger:h6445c9c8cc55": {
    "alias_de": "SeLoger:2698P3C77GYZ",
    "code_postal": "75016",
@@ -13092,6 +13788,16 @@
    "surface": 26.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26MKHRC2SC8K"
   },
+  "SeLoger:h66fa94c157a2": {
+   "alias_de": "SeLoger:2624S216RGR2",
+   "code_postal": "93400",
+   "date": "2026-12-16",
+   "loyer": 880.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 81.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/seine-saint-denis-93/saint-ouen-sur-seine-93400/2624S216RGR2"
+  },
   "SeLoger:h66fb6f039808": {
    "alias_de": "SeLoger:267I3VHBHCW9",
    "code_postal": "94410",
@@ -13151,6 +13857,16 @@
    "statut": "ecartee",
    "surface": 14.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26CLQENQ9M4X"
+  },
+  "SeLoger:h68b028f69b31": {
+   "alias_de": "SeLoger:26J3ZBNQ66XH",
+   "code_postal": "75018",
+   "date": "2026-12-16",
+   "loyer": 1900.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 65.22,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26J3ZBNQ66XH"
   },
   "SeLoger:h68dee1821bfa": {
    "alias_de": "SeLoger:261SICNGT4GI",
@@ -13261,6 +13977,16 @@
    "statut": "ecartee",
    "surface": 68.23,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/seine-saint-denis-93/noisy-le-sec-93130/267459LXUSMY"
+  },
+  "SeLoger:h6d2a97fbc66b": {
+   "alias_de": "SeLoger:26HYBT2AJUHR",
+   "code_postal": "75020",
+   "date": "2026-12-16",
+   "loyer": 728.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 19.33,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26HYBT2AJUHR"
   },
   "SeLoger:h6d4ec76f877b": {
    "alias_de": "SeLoger:26G4GQVJLF59",
@@ -13422,6 +14148,16 @@
    "surface": 61.15,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/asnieres-sur-seine-92600/268TBVIMP5PQ"
   },
+  "SeLoger:h729aa64df814": {
+   "alias_de": "SeLoger:26ZJAKRN2NGI",
+   "code_postal": "75012",
+   "date": "2026-12-16",
+   "loyer": 1462.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 370.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26ZJAKRN2NGI"
+  },
   "SeLoger:h731ea85bcb99": {
    "alias_de": "SeLoger:268CPULPQYPS",
    "code_postal": "92000",
@@ -13541,6 +14277,16 @@
    "statut": "ecartee",
    "surface": 11.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26AUHN8ICM78"
+  },
+  "SeLoger:h75493b0085d5": {
+   "alias_de": "SeLoger:26UPABTW17K8",
+   "code_postal": "94110",
+   "date": "2026-12-16",
+   "loyer": 1450.0,
+   "source": "SeLoger",
+   "statut": "envoyee",
+   "surface": 59.73,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/val-de-marne-94/arcueil-94110/26UPABTW17K8"
   },
   "SeLoger:h7594c2ecb63a": {
    "alias_de": "SeLoger:26I3T29JPMQX",
@@ -13791,6 +14537,16 @@
    "statut": "envoyee",
    "surface": 63.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/seine-saint-denis-93/aubervilliers-93300/268S9P9CWV1A"
+  },
+  "SeLoger:h7c913ed63df2": {
+   "alias_de": "SeLoger:265YDLPK5QTR",
+   "code_postal": "93200",
+   "date": "2026-12-16",
+   "loyer": 1623.0,
+   "source": "SeLoger",
+   "statut": "envoyee",
+   "surface": 96.04,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/seine-saint-denis-93/saint-denis-93200/265YDLPK5QTR"
   },
   "SeLoger:h7ca2f9e31304": {
    "alias_de": "SeLoger:26E7BPCN7A66",
@@ -14142,6 +14898,16 @@
    "surface": null,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26C5JT95KR2J"
   },
+  "SeLoger:h8551b7a03409": {
+   "alias_de": "SeLoger:26DNMZR2797W",
+   "code_postal": "75011",
+   "date": "2026-12-16",
+   "loyer": 770.0,
+   "source": "SeLoger",
+   "statut": "doublon",
+   "surface": 15.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26DNMZR2797W"
+  },
   "SeLoger:h8596864769dd": {
    "alias_de": "SeLoger:2612RIMB1D5Z",
    "code_postal": "92400",
@@ -14151,6 +14917,16 @@
    "statut": "ecartee",
    "surface": 12.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/courbevoie-92400/2612RIMB1D5Z"
+  },
+  "SeLoger:h85b16decc4ba": {
+   "alias_de": "SeLoger:2612FG4IWXZB",
+   "code_postal": "75011",
+   "date": "2026-12-16",
+   "loyer": 828.0,
+   "source": "SeLoger",
+   "statut": "doublon",
+   "surface": 18.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/2612FG4IWXZB"
   },
   "SeLoger:h85c8176e34b1": {
    "alias_de": "SeLoger:26LRMMF7X6L7",
@@ -14282,6 +15058,16 @@
    "surface": 18.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26C5BU8U91RA"
   },
+  "SeLoger:h890a9a9f89f8": {
+   "alias_de": "SeLoger:2621XWB3CNNL",
+   "code_postal": "93400",
+   "date": "2026-12-16",
+   "loyer": 1765.0,
+   "source": "SeLoger",
+   "statut": "envoyee",
+   "surface": 63.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/seine-saint-denis-93/saint-ouen-sur-seine-93400/2621XWB3CNNL"
+  },
   "SeLoger:h89144ae60db1": {
    "alias_de": "SeLoger:262ASZNQHSLW",
    "code_postal": "94230",
@@ -14341,6 +15127,16 @@
    "statut": "ecartee",
    "surface": 73.91,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/la-garenne-colombes-92250/263LVC97KSK4"
+  },
+  "SeLoger:h89ee91f5e2a0": {
+   "alias_de": "SeLoger:26QXH44ZGEJ2",
+   "code_postal": "93700",
+   "date": "2026-12-16",
+   "loyer": 850.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 34.34,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/seine-saint-denis-93/drancy-93700/26QXH44ZGEJ2"
   },
   "SeLoger:h89fad4ad7f9b": {
    "alias_de": "SeLoger:26V9DKVB1UE6",
@@ -14431,6 +15227,16 @@
    "statut": "ecartee",
    "surface": 31.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26DHNMVCJEG6"
+  },
+  "SeLoger:h8bd86876163b": {
+   "alias_de": "SeLoger:26WRIXM5LPVU",
+   "code_postal": "94300",
+   "date": "2026-12-16",
+   "loyer": 577.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 15.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/val-de-marne-94/vincennes-94300/26WRIXM5LPVU"
   },
   "SeLoger:h8be21c6b41ea": {
    "alias_de": "SeLoger:26XM1M9WPB78",
@@ -14821,6 +15627,16 @@
    "surface": 21.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26FJB13Z6IBX"
   },
+  "SeLoger:h99ebcc0df0fd": {
+   "alias_de": "SeLoger:269XJX7Q4SDA",
+   "code_postal": "93130",
+   "date": "2026-12-16",
+   "loyer": 747.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 171.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/seine-saint-denis-93/noisy-le-sec-93130/269XJX7Q4SDA"
+  },
   "SeLoger:h9a32f7782285": {
    "alias_de": "SeLoger:26D8ZAIWX584",
    "code_postal": "75015",
@@ -15021,6 +15837,16 @@
    "surface": 62.3,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/val-de-marne-94/le-perreux-sur-marne-94170/26RZZYFX4PZV"
   },
+  "SeLoger:ha0c03e7cea60": {
+   "alias_de": "SeLoger:262DWMQAQGI1",
+   "code_postal": "93700",
+   "date": "2026-12-16",
+   "loyer": 720.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 29.12,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/seine-saint-denis-93/drancy-93700/262DWMQAQGI1"
+  },
   "SeLoger:ha18c64526771": {
    "alias_de": "SeLoger:262LL1EF91W9",
    "code_postal": "75019",
@@ -15130,6 +15956,16 @@
    "statut": "envoyee",
    "surface": 59.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/asnieres-sur-seine-92600/26DZEVEEU96Z"
+  },
+  "SeLoger:ha495d8c05bc4": {
+   "alias_de": "SeLoger:262FKZ24X5HB",
+   "code_postal": "94140",
+   "date": "2026-12-16",
+   "loyer": 1195.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 58.15,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/val-de-marne-94/alfortville-94140/262FKZ24X5HB"
   },
   "SeLoger:ha535afc44863": {
    "alias_de": "SeLoger:26HSI6UHHU36",
@@ -15591,6 +16427,16 @@
    "surface": 18.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/269J2FSXTY9N"
   },
+  "SeLoger:hb199a79348de": {
+   "alias_de": "SeLoger:26QE5EIN3B2S",
+   "code_postal": "94120",
+   "date": "2026-12-16",
+   "loyer": 1392.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 70.1,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/val-de-marne-94/fontenay-sous-bois-94120/26QE5EIN3B2S"
+  },
   "SeLoger:hb1e2ee98805f": {
    "alias_de": "SeLoger:26C994DPCUJH",
    "code_postal": "93300",
@@ -15760,6 +16606,16 @@
    "statut": "ecartee",
    "surface": 10.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/rueil-malmaison-92500/268NZDMRJ2S2"
+  },
+  "SeLoger:hb5e3ad08ecc3": {
+   "alias_de": "SeLoger:264J42YE35EZ",
+   "code_postal": "75005",
+   "date": "2026-12-16",
+   "loyer": 1882.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 58.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/264J42YE35EZ"
   },
   "SeLoger:hb616cee1591d": {
    "alias_de": "SeLoger:265BDXLBYW13",
@@ -16011,6 +16867,16 @@
    "surface": 26.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26F5FUCPZTAW"
   },
+  "SeLoger:hbd2d57f75fde": {
+   "alias_de": "SeLoger:262LQMMND8AL",
+   "code_postal": "92150",
+   "date": "2026-12-16",
+   "loyer": 1582.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 54.9,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/suresnes-92150/262LQMMND8AL"
+  },
   "SeLoger:hbd647a04089a": {
    "alias_de": "SeLoger:26EB6MSWUMLU",
    "code_postal": "92300",
@@ -16041,6 +16907,16 @@
    "surface": 22.92,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/val-de-marne-94/arcueil-94110/26E6CJQZ525L"
   },
+  "SeLoger:hbe13f17f04c1": {
+   "alias_de": "SeLoger:2625E4BREVMZ",
+   "code_postal": "94200",
+   "date": "2026-12-16",
+   "loyer": 1701.0,
+   "source": "SeLoger",
+   "statut": "envoyee",
+   "surface": 79.4,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/val-de-marne-94/ivry-sur-seine-94200/2625E4BREVMZ"
+  },
   "SeLoger:hbe8c792bc4cb": {
    "alias_de": "SeLoger:26GGYPVQGSYH",
    "code_postal": "92150",
@@ -16070,6 +16946,16 @@
    "statut": "envoyee",
    "surface": 43.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26Z6VK17VUZ7"
+  },
+  "SeLoger:hbfbe9f1176f0": {
+   "alias_de": "SeLoger:26ZAA3HNGV1Y",
+   "code_postal": "92600",
+   "date": "2026-12-16",
+   "loyer": 1453.0,
+   "source": "SeLoger",
+   "statut": "envoyee",
+   "surface": 57.77,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/asnieres-sur-seine-92600/26ZAA3HNGV1Y"
   },
   "SeLoger:hc083e7387760": {
    "alias_de": "SeLoger:26DT18JD5GH5",
@@ -16241,6 +17127,16 @@
    "surface": 21.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26EIF7233WRL"
   },
+  "SeLoger:hc512608ba3b5": {
+   "alias_de": "SeLoger:261ULLPS9578",
+   "code_postal": "93500",
+   "date": "2026-12-16",
+   "loyer": 740.0,
+   "source": "SeLoger",
+   "statut": "envoyee",
+   "surface": 22.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/seine-saint-denis-93/pantin-93500/261ULLPS9578"
+  },
   "SeLoger:hc5348756e103": {
    "alias_de": "SeLoger:26EDS9DPD73C",
    "code_postal": "94200",
@@ -16310,6 +17206,16 @@
    "statut": "ecartee",
    "surface": 130.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26K75YMBU1AR"
+  },
+  "SeLoger:hc7be02be4b9f": {
+   "alias_de": "SeLoger:26KJ2L5TNEN6",
+   "code_postal": "75020",
+   "date": "2026-12-16",
+   "loyer": 1228.0,
+   "source": "SeLoger",
+   "statut": "envoyee",
+   "surface": 40.63,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26KJ2L5TNEN6"
   },
   "SeLoger:hc83831aa1676": {
    "alias_de": "SeLoger:26GAH48MIPT2",
@@ -16481,6 +17387,26 @@
    "surface": 32.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26CUKB3FQ8XR"
   },
+  "SeLoger:hcd2256e94ae3": {
+   "alias_de": "SeLoger:26M8Q5MDPMNR",
+   "code_postal": "94300",
+   "date": "2026-12-16",
+   "loyer": 850.0,
+   "source": "SeLoger",
+   "statut": "envoyee",
+   "surface": 16.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/val-de-marne-94/vincennes-94300/26M8Q5MDPMNR"
+  },
+  "SeLoger:hcd2a2e03103b": {
+   "alias_de": "SeLoger:26HAFPAV1L39",
+   "code_postal": "92220",
+   "date": "2026-12-16",
+   "loyer": 730.0,
+   "source": "SeLoger",
+   "statut": "envoyee",
+   "surface": 12.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/bagneux-92220/26HAFPAV1L39"
+  },
   "SeLoger:hcd52ce661e17": {
    "alias_de": "SeLoger:261865H4FXWP",
    "code_postal": "94120",
@@ -16540,6 +17466,16 @@
    "statut": "ecartee",
    "surface": 31.92,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/seine-saint-denis-93/saint-ouen-sur-seine-93400/266YB2HAD89U"
+  },
+  "SeLoger:hcedc5e0a60bd": {
+   "alias_de": "SeLoger:26ILS11F4PTE",
+   "code_postal": "92800",
+   "date": "2026-12-16",
+   "loyer": 720.0,
+   "source": "SeLoger",
+   "statut": "envoyee",
+   "surface": 19.11,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/puteaux-92800/26ILS11F4PTE"
   },
   "SeLoger:hcf41ce7e8a21": {
    "alias_de": "SeLoger:26M1F8RJHHQ4",
@@ -16791,6 +17727,16 @@
    "surface": 104.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/val-de-marne-94/creteil-94000/269CY8W389FJ"
   },
+  "SeLoger:hd5f770ab4996": {
+   "alias_de": "SeLoger:26L3LEFXYP8X",
+   "code_postal": "92000",
+   "date": "2026-12-16",
+   "loyer": 1800.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 63.3,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/nanterre-92000/26L3LEFXYP8X"
+  },
   "SeLoger:hd6047bd53944": {
    "alias_de": "SeLoger:2663GEME2RXL",
    "code_postal": "92400",
@@ -16900,6 +17846,16 @@
    "statut": "envoyee",
    "surface": 80.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26SA893IKVK8"
+  },
+  "SeLoger:hd8159d2f438d": {
+   "alias_de": "SeLoger:265HIJ7DV8DI",
+   "code_postal": "75020",
+   "date": "2026-12-16",
+   "loyer": 1009.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 92.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/265HIJ7DV8DI"
   },
   "SeLoger:hd87a21ecfa3d": {
    "alias_de": "SeLoger:26B3AGRVG3CE",
@@ -17331,6 +18287,16 @@
    "surface": 45.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/val-de-marne-94/arcueil-94110/269TV6DUIB5W"
   },
+  "SeLoger:he0391378dfb3": {
+   "alias_de": "SeLoger:26JW2K51VCGE",
+   "code_postal": "92110",
+   "date": "2026-12-16",
+   "loyer": 1678.0,
+   "source": "SeLoger",
+   "statut": "envoyee",
+   "surface": 59.01,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/clichy-92110/26JW2K51VCGE"
+  },
   "SeLoger:he0473c019096": {
    "alias_de": "SeLoger:267FTYB51T8I",
    "code_postal": "92500",
@@ -17460,6 +18426,16 @@
    "statut": "ecartee",
    "surface": null,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/nanterre-92000/26NFPADGL436"
+  },
+  "SeLoger:he2ef61cd2be6": {
+   "alias_de": "SeLoger:26BLVEQ326P9",
+   "code_postal": "92220",
+   "date": "2026-12-16",
+   "loyer": 1750.0,
+   "source": "SeLoger",
+   "statut": "envoyee",
+   "surface": 84.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/bagneux-92220/26BLVEQ326P9"
   },
   "SeLoger:he4223108f9dc": {
    "alias_de": "SeLoger:26IZJYC9D7XZ",
@@ -17631,6 +18607,16 @@
    "surface": 23.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/seine-saint-denis-93/aubervilliers-93300/26QB3JUZ2NMP"
   },
+  "SeLoger:he80388be3097": {
+   "alias_de": "SeLoger:26PGNAAKAGCM",
+   "code_postal": "75018",
+   "date": "2026-12-16",
+   "loyer": 920.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 24.45,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26PGNAAKAGCM"
+  },
   "SeLoger:he8aab9bc95ce": {
    "alias_de": "SeLoger:268EWV4PV231",
    "code_postal": "75014",
@@ -17770,6 +18756,16 @@
    "statut": "ecartee",
    "surface": 64.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/val-de-marne-94/cachan-94230/26HYIFLDU3Q2"
+  },
+  "SeLoger:hec083654a2e2": {
+   "alias_de": "SeLoger:2616A74D337U",
+   "code_postal": "75015",
+   "date": "2026-12-16",
+   "loyer": 900.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 65.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/2616A74D337U"
   },
   "SeLoger:heca0af1ba0b1": {
    "alias_de": "SeLoger:25PF2EQZRLUT",
@@ -18441,10 +19437,10 @@
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26A95PX4GUSY"
   }
  },
- "dernier_envoi": "2026-12-15",
- "derniere_execution": "2026-12-15",
+ "dernier_envoi": "2026-12-16",
+ "derniere_execution": "2026-12-16",
  "erreurs_signalees": {
-  "2026-12-15": []
+  "2026-12-16": []
  },
  "message_vide": null
 }
