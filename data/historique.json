@@ -8205,6 +8205,15 @@
    "surface": 17.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26LUTDSFTJYJ"
   },
+  "SeLoger:26LVTBK6YRSL": {
+   "code_postal": "93500",
+   "date": "2026-12-19",
+   "loyer": 1490.0,
+   "source": "SeLoger",
+   "statut": "envoyee",
+   "surface": 64.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/seine-saint-denis-93/pantin-93500/26LVTBK6YRSL"
+  },
   "SeLoger:26LWRGQP89CE": {
    "code_postal": "92110",
    "date": "2026-12-18",
@@ -10755,6 +10764,15 @@
    "surface": 120.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26VRM1RHC74V"
   },
+  "SeLoger:26VTHP7JB6SW": {
+   "code_postal": "94250",
+   "date": "2026-12-19",
+   "loyer": 1453.0,
+   "source": "SeLoger",
+   "statut": "envoyee",
+   "surface": 65.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/val-de-marne-94/gentilly-94250/26VTHP7JB6SW"
+  },
   "SeLoger:26VTZJ5EUTX8": {
    "code_postal": "75015",
    "date": "2026-12-09",
@@ -12092,6 +12110,16 @@
    "statut": "envoyee",
    "surface": 21.88,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26KKLHF9TFUC"
+  },
+  "SeLoger:h01ac6c42ee23": {
+   "alias_de": "SeLoger:26LVTBK6YRSL",
+   "code_postal": "93500",
+   "date": "2026-12-19",
+   "loyer": 1490.0,
+   "source": "SeLoger",
+   "statut": "envoyee",
+   "surface": 64.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/seine-saint-denis-93/pantin-93500/26LVTBK6YRSL"
   },
   "SeLoger:h01f438deb4aa": {
    "alias_de": "SeLoger:26DR2WK4CJMV",
@@ -20727,6 +20755,16 @@
    "surface": 66.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/rueil-malmaison-92500/268EAJVAJZQC"
   },
+  "SeLoger:hb99474f81f12": {
+   "alias_de": "SeLoger:26VTHP7JB6SW",
+   "code_postal": "94250",
+   "date": "2026-12-19",
+   "loyer": 1453.0,
+   "source": "SeLoger",
+   "statut": "envoyee",
+   "surface": 65.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/val-de-marne-94/gentilly-94250/26VTHP7JB6SW"
+  },
   "SeLoger:hbac81b79c1f3": {
    "alias_de": "SeLoger:265JZB7BE77L",
    "code_postal": "94250",
@@ -24037,7 +24075,7 @@
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26D1HYAXHT6Z"
   }
  },
- "dernier_envoi": "2026-12-18",
+ "dernier_envoi": "2026-12-19",
  "derniere_execution": "2026-12-19",
  "erreurs_signalees": {
   "2026-12-19": []
