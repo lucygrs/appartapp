@@ -3823,6 +3823,15 @@
    "surface": 64.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/val-de-marne-94/alfortville-94140/267CIN3NDDCR"
   },
+  "SeLoger:267CPJNMWX4I": {
+   "code_postal": "92400",
+   "date": "2026-12-21",
+   "loyer": 800.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 13.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/courbevoie-92400/267CPJNMWX4I"
+  },
   "SeLoger:267D3JDXXN16": {
    "code_postal": "92150",
    "date": "2026-12-15",
@@ -13757,6 +13766,16 @@
    "statut": "envoyee",
    "surface": 28.48,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/seine-saint-denis-93/saint-denis-93200/26JXKXYYJ1VI"
+  },
+  "SeLoger:h0c40e7a97b64": {
+   "alias_de": "SeLoger:267CPJNMWX4I",
+   "code_postal": "92400",
+   "date": "2026-12-21",
+   "loyer": 800.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 13.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/courbevoie-92400/267CPJNMWX4I"
   },
   "SeLoger:h0c4831025181": {
    "alias_de": "SeLoger:26T8D7STJJUA",
@@ -26373,9 +26392,9 @@
   }
  },
  "dernier_envoi": "2026-12-20",
- "derniere_execution": "2026-12-20",
+ "derniere_execution": "2026-12-21",
  "erreurs_signalees": {
-  "2026-12-20": []
+  "2026-12-21": []
  },
  "message_vide": null
 }
