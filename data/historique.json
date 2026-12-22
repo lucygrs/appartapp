@@ -12321,6 +12321,15 @@
    "surface": 60.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/seine-saint-denis-93/aubervilliers-93300/26V9QLVKKYZL"
   },
+  "SeLoger:26V9S1UMF7LV": {
+   "code_postal": "75017",
+   "date": "2026-12-22",
+   "loyer": 1927.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 56.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26V9S1UMF7LV"
+  },
   "SeLoger:26VAFZGMYTX9": {
    "code_postal": "94230",
    "date": "2026-12-07",
@@ -25169,6 +25178,16 @@
    "surface": 10.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26K9L6NJDIJQ"
   },
+  "SeLoger:hce7afcfde25e": {
+   "alias_de": "SeLoger:26V9S1UMF7LV",
+   "code_postal": "75017",
+   "date": "2026-12-22",
+   "loyer": 1927.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 56.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26V9S1UMF7LV"
+  },
   "SeLoger:hce7c1538c62b": {
    "alias_de": "SeLoger:26NNX7PSUWTK",
    "code_postal": "92000",
@@ -27870,9 +27889,9 @@
   }
  },
  "dernier_envoi": "2026-12-21",
- "derniere_execution": "2026-12-21",
+ "derniere_execution": "2026-12-22",
  "erreurs_signalees": {
-  "2026-12-21": []
+  "2026-12-22": []
  },
  "message_vide": null
 }
