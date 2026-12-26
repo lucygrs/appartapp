@@ -6810,6 +6810,15 @@
    "surface": 34.85,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/val-de-marne-94/alfortville-94140/26C1FRW9VXBC"
   },
+  "SeLoger:26C1GANR6F1G": {
+   "code_postal": "95170",
+   "date": "2026-12-26",
+   "loyer": 1270.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 54.66,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/val-d-oise-95/deuil-la-barre-95170/26C1GANR6F1G"
+  },
   "SeLoger:26C26DR7H15K": {
    "code_postal": "93380",
    "date": "2026-12-25",
@@ -11139,6 +11148,15 @@
    "surface": 18.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26L8YSNIVDP3"
   },
+  "SeLoger:26LAX71EFSXB": {
+   "code_postal": "94300",
+   "date": "2026-12-26",
+   "loyer": 900.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 24.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/val-de-marne-94/vincennes-94300/26LAX71EFSXB"
+  },
   "SeLoger:26LBUKN4L2CI": {
    "code_postal": "75019",
    "date": "2026-12-24",
@@ -14489,6 +14507,15 @@
    "statut": "ecartee",
    "surface": 10.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26UMDFB63XJ8"
+  },
+  "SeLoger:26UP7SPPSALF": {
+   "code_postal": "94120",
+   "date": "2026-12-26",
+   "loyer": 795.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 28.05,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/val-de-marne-94/fontenay-sous-bois-94120/26UP7SPPSALF"
   },
   "SeLoger:26UPABTW17K8": {
    "code_postal": "94110",
@@ -21707,6 +21734,16 @@
    "surface": 65.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/montrouge-92120/2666PIXSIYBK"
   },
+  "SeLoger:h4b60ced96fbf": {
+   "alias_de": "SeLoger:26UP7SPPSALF",
+   "code_postal": "94120",
+   "date": "2026-12-26",
+   "loyer": 795.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 28.05,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/val-de-marne-94/fontenay-sous-bois-94120/26UP7SPPSALF"
+  },
   "SeLoger:h4b73079f89dc": {
    "alias_de": "SeLoger:26W3CNTPLKB3",
    "code_postal": "75019",
@@ -22745,6 +22782,16 @@
    "statut": "envoyee",
    "surface": 70.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/seine-saint-denis-93/aubervilliers-93300/267573N7EQKE"
+  },
+  "SeLoger:h5b16734a5e09": {
+   "alias_de": "SeLoger:26C1GANR6F1G",
+   "code_postal": "95170",
+   "date": "2026-12-26",
+   "loyer": 1270.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 54.66,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/val-d-oise-95/deuil-la-barre-95170/26C1GANR6F1G"
   },
   "SeLoger:h5b1b0aaaa594": {
    "alias_de": "SeLoger:26C4S59JQP44",
@@ -29040,6 +29087,16 @@
    "statut": "ecartee",
    "surface": 88.8,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/clichy-92110/25HTS8IWUAVN"
+  },
+  "SeLoger:hbcfd8dbd3f6c": {
+   "alias_de": "SeLoger:26LAX71EFSXB",
+   "code_postal": "94300",
+   "date": "2026-12-26",
+   "loyer": 900.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 24.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/val-de-marne-94/vincennes-94300/26LAX71EFSXB"
   },
   "SeLoger:hbd07bd1b379f": {
    "alias_de": "SeLoger:26XGWABA1NCN",
