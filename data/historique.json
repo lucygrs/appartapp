@@ -3150,6 +3150,15 @@
    "surface": 10.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/seine-saint-denis-93/saint-denis-93200/263XPA6N9PBD"
   },
+  "SeLoger:263XRJBCZ34R": {
+   "code_postal": "75019",
+   "date": "2026-12-30",
+   "loyer": 900.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 20.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/263XRJBCZ34R"
+  },
   "SeLoger:263XRPRQ5FET": {
    "code_postal": "92600",
    "date": "2026-12-17",
@@ -8454,6 +8463,15 @@
    "surface": 63.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26DPT4DZHGMP"
   },
+  "SeLoger:26DPU3J7GPF3": {
+   "code_postal": "93300",
+   "date": "2026-12-30",
+   "loyer": 840.0,
+   "source": "SeLoger",
+   "statut": "envoyee",
+   "surface": 32.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/seine-saint-denis-93/aubervilliers-93300/26DPU3J7GPF3"
+  },
   "SeLoger:26DPZ3895PSR": {
    "code_postal": "94700",
    "date": "2026-12-04",
@@ -11607,6 +11625,15 @@
    "statut": "envoyee",
    "surface": 28.48,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/seine-saint-denis-93/saint-denis-93200/26JXKXYYJ1VI"
+  },
+  "SeLoger:26JZ2AEJLI3Q": {
+   "code_postal": "93310",
+   "date": "2026-12-30",
+   "loyer": 1655.0,
+   "source": "SeLoger",
+   "statut": "envoyee",
+   "surface": 90.28,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/seine-saint-denis-93/le-pre-saint-gervais-93310/26JZ2AEJLI3Q"
   },
   "SeLoger:26JZKNCPAXUX": {
    "code_postal": "75009",
@@ -19020,6 +19047,15 @@
    "surface": 10.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/seine-saint-denis-93/saint-denis-93200/26LV9XAUA3W6"
   },
+  "SeLoger:h07b900e2bdc4": {
+   "code_postal": "94700",
+   "date": "2026-12-30",
+   "loyer": 1350.0,
+   "source": "SeLoger",
+   "statut": "envoyee",
+   "surface": 50.0,
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGZ05U9_CLzuB-FZfEvNIBdIG3ENa4zPdG79Q-JGzpTWdmH984nSc9e0iu2Wk1HXwu5L6d619WD2CE6glcalW_pnPw2Pq2iH07OBmB6cJYxDgBd"
+  },
   "SeLoger:h07dd57ac252b": {
    "alias_de": "SeLoger:26WVITBHIQIN",
    "code_postal": "93380",
@@ -24355,6 +24391,16 @@
    "surface": 233.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26W3CNTPLKB3"
   },
+  "SeLoger:h4b82b73e525e": {
+   "alias_de": "SeLoger:26DPU3J7GPF3",
+   "code_postal": "93300",
+   "date": "2026-12-30",
+   "loyer": 840.0,
+   "source": "SeLoger",
+   "statut": "envoyee",
+   "surface": 32.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/seine-saint-denis-93/aubervilliers-93300/26DPU3J7GPF3"
+  },
   "SeLoger:h4beea558d284": {
    "alias_de": "SeLoger:26NNEAP9C4XG",
    "code_postal": "92330",
@@ -26223,6 +26269,16 @@
    "statut": "envoyee",
    "surface": 52.05,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26QY8MPT7PNE"
+  },
+  "SeLoger:h64fa77da2631": {
+   "alias_de": "SeLoger:26JZ2AEJLI3Q",
+   "code_postal": "93310",
+   "date": "2026-12-30",
+   "loyer": 1655.0,
+   "source": "SeLoger",
+   "statut": "envoyee",
+   "surface": 90.28,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/seine-saint-denis-93/le-pre-saint-gervais-93310/26JZ2AEJLI3Q"
   },
   "SeLoger:h653471b26442": {
    "alias_de": "SeLoger:26K8KBWERW5K",
@@ -31819,6 +31875,16 @@
    "surface": 55.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/val-de-marne-94/choisy-le-roi-94600/26UWZWYZ8AZP"
   },
+  "SeLoger:hb0b8c113a85f": {
+   "alias_de": "SeLoger:263XRJBCZ34R",
+   "code_postal": "75019",
+   "date": "2026-12-30",
+   "loyer": 900.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 20.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/263XRJBCZ34R"
+  },
   "SeLoger:hb0c20f60f6b8": {
    "alias_de": "SeLoger:26VJVNPP3SAX",
    "code_postal": "75013",
@@ -37367,10 +37433,10 @@
    "url": "https://www.seloger.com/annonce/location/ile-de-france/seine-saint-denis-93/saint-denis-93200/266XLUEA7F1B"
   }
  },
- "dernier_envoi": "2026-12-29",
- "derniere_execution": "2026-12-29",
+ "dernier_envoi": "2026-12-30",
+ "derniere_execution": "2026-12-30",
  "erreurs_signalees": {
-  "2026-12-29": []
+  "2026-12-30": []
  },
  "message_vide": null
 }
