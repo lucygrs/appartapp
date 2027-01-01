@@ -10927,6 +10927,15 @@
    "surface": 48.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/val-de-marne-94/gentilly-94250/26H8A2PA3DX3"
   },
+  "SeLoger:26H8L9LXEBD4": {
+   "code_postal": "75011",
+   "date": "2027-01-02",
+   "loyer": 1140.0,
+   "source": "SeLoger",
+   "statut": "envoyee",
+   "surface": 13.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26H8L9LXEBD4"
+  },
   "SeLoger:26H9P2PZW56S": {
    "code_postal": "75011",
    "date": "2026-12-30",
@@ -19007,6 +19016,15 @@
    "surface": 25.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26YTPPQ518QY"
   },
+  "SeLoger:26YTYQTFU819": {
+   "code_postal": "92220",
+   "date": "2027-01-02",
+   "loyer": 1600.0,
+   "source": "SeLoger",
+   "statut": "envoyee",
+   "surface": 66.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/bagneux-92220/26YTYQTFU819"
+  },
   "SeLoger:26YU3FM2CD8G": {
    "code_postal": "92000",
    "date": "2026-12-15",
@@ -19601,6 +19619,15 @@
    "surface": 18.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/279LN7UFT1HF"
   },
+  "SeLoger:27ACC2QBAQN2": {
+   "code_postal": "92270",
+   "date": "2027-01-02",
+   "loyer": 1662.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 56.46,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/bois-colombes-92270/27ACC2QBAQN2"
+  },
   "SeLoger:27DBLRMIUBFL": {
    "code_postal": "93120",
    "date": "2027-01-01",
@@ -19618,6 +19645,24 @@
    "statut": "ecartee",
    "surface": 23.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/27HTY1EW83GM"
+  },
+  "SeLoger:27IVIUCEJRTB": {
+   "code_postal": "94120",
+   "date": "2027-01-02",
+   "loyer": 1750.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 68.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/val-de-marne-94/fontenay-sous-bois-94120/27IVIUCEJRTB"
+  },
+  "SeLoger:27KEQ4DE7FHZ": {
+   "code_postal": "94270",
+   "date": "2027-01-02",
+   "loyer": 700.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 30.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/val-de-marne-94/le-kremlin-bicetre-94270/27KEQ4DE7FHZ"
   },
   "SeLoger:27N4K678V5IW": {
    "code_postal": "94110",
@@ -25602,6 +25647,16 @@
    "surface": 55.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/bourg-la-reine-92340/26AR8FRPDMKD"
   },
+  "SeLoger:h46b6fea2195f": {
+   "alias_de": "SeLoger:26YTYQTFU819",
+   "code_postal": "92220",
+   "date": "2027-01-02",
+   "loyer": 1600.0,
+   "source": "SeLoger",
+   "statut": "envoyee",
+   "surface": 66.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/bagneux-92220/26YTYQTFU819"
+  },
   "SeLoger:h46de71b6e6f0": {
    "alias_de": "SeLoger:26EDFYI313FV",
    "code_postal": "93130",
@@ -28281,6 +28336,16 @@
    "surface": 65.22,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26J3ZBNQ66XH"
   },
+  "SeLoger:h68badf4056dc": {
+   "alias_de": "SeLoger:27ACC2QBAQN2",
+   "code_postal": "92270",
+   "date": "2027-01-02",
+   "loyer": 1662.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 56.46,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/bois-colombes-92270/27ACC2QBAQN2"
+  },
   "SeLoger:h68dee1821bfa": {
    "alias_de": "SeLoger:261SICNGT4GI",
    "code_postal": "75013",
@@ -30208,6 +30273,16 @@
    "statut": "ecartee",
    "surface": 11.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/269KQUC3N3JS"
+  },
+  "SeLoger:h81ea9a132246": {
+   "alias_de": "SeLoger:27IVIUCEJRTB",
+   "code_postal": "94120",
+   "date": "2027-01-02",
+   "loyer": 1750.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 68.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/val-de-marne-94/fontenay-sous-bois-94120/27IVIUCEJRTB"
   },
   "SeLoger:h81fadf5f89a3": {
    "alias_de": "SeLoger:26ZF7PTQBKBL",
@@ -33595,6 +33670,16 @@
    "statut": "envoyee",
    "surface": 68.0,
    "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGL4qoJ5E5h4Y0YeofsHo4BBaIs-ex2ZOOM3Pnw-gwH_LP4znUkL5CYq5cb7EbXV0k_bZGfw_yYsl_DJXtrPEXDZJKemLqeWPd7vsDwACxDTLRD"
+  },
+  "SeLoger:habd32e53ebe1": {
+   "alias_de": "SeLoger:27KEQ4DE7FHZ",
+   "code_postal": "94270",
+   "date": "2027-01-02",
+   "loyer": 700.0,
+   "source": "SeLoger",
+   "statut": "ecartee",
+   "surface": 30.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/val-de-marne-94/le-kremlin-bicetre-94270/27KEQ4DE7FHZ"
   },
   "SeLoger:hac0ceb5640ae": {
    "alias_de": "SeLoger:263HD4I9JNSW",
@@ -39073,6 +39158,16 @@
    "surface": 66.55,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/hauts-de-seine-92/clichy-92110/26LWRGQP89CE"
   },
+  "SeLoger:hf40c3dc253ae": {
+   "alias_de": "SeLoger:26H8L9LXEBD4",
+   "code_postal": "75011",
+   "date": "2027-01-02",
+   "loyer": 1140.0,
+   "source": "SeLoger",
+   "statut": "envoyee",
+   "surface": 13.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26H8L9LXEBD4"
+  },
   "SeLoger:hf428c2664aaa": {
    "alias_de": "SeLoger:2678F6NGEZGX",
    "code_postal": "92600",
@@ -39984,10 +40079,10 @@
    "url": "https://www.seloger.com/annonce/location/ile-de-france/seine-saint-denis-93/saint-denis-93200/266XLUEA7F1B"
   }
  },
- "dernier_envoi": "2027-01-01",
- "derniere_execution": "2027-01-01",
+ "dernier_envoi": "2027-01-02",
+ "derniere_execution": "2027-01-02",
  "erreurs_signalees": {
-  "2027-01-01": []
+  "2027-01-02": []
  },
  "message_vide": null
 }
