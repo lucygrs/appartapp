@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-01",
+ "genere_le": "2027-01-01",
  "source": "GTFS Île-de-France Mobilités (ODbL)",
  "temps_correspondance_min": 4.0,
  "stations": [
@@ -111,10 +111,21 @@
   },
   {
    "nom": "Saint-Michel Notre-Dame",
-   "lat": 48.853425,
-   "lon": 2.344334,
+   "lat": 48.853421,
+   "lon": 2.344331,
    "lignes": [
     "4"
+   ],
+   "temps_chatelet_min": 2
+  },
+  {
+   "nom": "Strasbourg - Saint-Denis",
+   "lat": 48.869464,
+   "lon": 2.353646,
+   "lignes": [
+    "4",
+    "8",
+    "9"
    ],
    "temps_chatelet_min": 2
   },
@@ -150,6 +161,16 @@
    "temps_chatelet_min": 3
   },
   {
+   "nom": "Odéon",
+   "lat": 48.852096,
+   "lon": 2.339833,
+   "lignes": [
+    "4",
+    "10"
+   ],
+   "temps_chatelet_min": 3
+  },
+  {
    "nom": "Réaumur - Sébastopol",
    "lat": 48.866334,
    "lon": 2.352105,
@@ -178,23 +199,44 @@
    "temps_chatelet_min": 3
   },
   {
-   "nom": "Odéon",
-   "lat": 48.852096,
-   "lon": 2.339833,
+   "nom": "Bastille",
+   "lat": 48.853029,
+   "lon": 2.369031,
    "lignes": [
-    "4",
-    "10"
+    "1",
+    "5",
+    "8"
    ],
    "temps_chatelet_min": 4
   },
   {
-   "nom": "Strasbourg - Saint-Denis",
-   "lat": 48.869464,
-   "lon": 2.353646,
+   "nom": "Château d'Eau",
+   "lat": 48.872426,
+   "lon": 2.356204,
+   "lignes": [
+    "4"
+   ],
+   "temps_chatelet_min": 4
+  },
+  {
+   "nom": "Concorde",
+   "lat": 48.86631,
+   "lon": 2.32246,
+   "lignes": [
+    "1",
+    "8",
+    "12"
+   ],
+   "temps_chatelet_min": 4
+  },
+  {
+   "nom": "Gare de l'Est",
+   "lat": 48.876488,
+   "lon": 2.358402,
    "lignes": [
     "4",
-    "8",
-    "9"
+    "5",
+    "7"
    ],
    "temps_chatelet_min": 4
   },
@@ -208,20 +250,9 @@
    "temps_chatelet_min": 4
   },
   {
-   "nom": "Bastille",
-   "lat": 48.853029,
-   "lon": 2.369031,
-   "lignes": [
-    "1",
-    "5",
-    "8"
-   ],
-   "temps_chatelet_min": 5
-  },
-  {
    "nom": "Bercy",
-   "lat": 48.83942,
-   "lon": 2.380506,
+   "lat": 48.839409,
+   "lon": 2.380619,
    "lignes": [
     "6",
     "14"
@@ -229,29 +260,9 @@
    "temps_chatelet_min": 5
   },
   {
-   "nom": "Château d'Eau",
-   "lat": 48.872426,
-   "lon": 2.356204,
-   "lignes": [
-    "4"
-   ],
-   "temps_chatelet_min": 5
-  },
-  {
-   "nom": "Concorde",
-   "lat": 48.86631,
-   "lon": 2.32246,
-   "lignes": [
-    "1",
-    "8",
-    "12"
-   ],
-   "temps_chatelet_min": 5
-  },
-  {
    "nom": "Gare Saint-Lazare",
-   "lat": 48.87577,
-   "lon": 2.325393,
+   "lat": 48.875866,
+   "lon": 2.325285,
    "lignes": [
     "3",
     "12",
@@ -303,13 +314,22 @@
    "temps_chatelet_min": 6
   },
   {
-   "nom": "Gare de l'Est",
-   "lat": 48.876427,
-   "lon": 2.358371,
+   "nom": "Franklin D. Roosevelt",
+   "lat": 48.86909,
+   "lon": 2.309121,
+   "lignes": [
+    "1",
+    "9"
+   ],
+   "temps_chatelet_min": 6
+  },
+  {
+   "nom": "Gare du Nord",
+   "lat": 48.880296,
+   "lon": 2.356528,
    "lignes": [
     "4",
-    "5",
-    "7"
+    "5"
    ],
    "temps_chatelet_min": 6
   },
@@ -390,9 +410,21 @@
    "temps_chatelet_min": 7
   },
   {
+   "nom": "Gare Montparnasse",
+   "lat": 48.842046,
+   "lon": 2.321221,
+   "lignes": [
+    "4",
+    "6",
+    "12",
+    "13"
+   ],
+   "temps_chatelet_min": 7
+  },
+  {
    "nom": "Pont Cardinet",
-   "lat": 48.888211,
-   "lon": 2.314516,
+   "lat": 48.888271,
+   "lon": 2.314111,
    "lignes": [
     "14"
    ],
@@ -408,31 +440,50 @@
    "temps_chatelet_min": 7
   },
   {
+   "nom": "Barbès - Rochechouart",
+   "lat": 48.8837,
+   "lon": 2.349784,
+   "lignes": [
+    "2",
+    "4"
+   ],
+   "temps_chatelet_min": 8
+  },
+  {
    "nom": "Bibliothèque François Mitterrand",
-   "lat": 48.829817,
-   "lon": 2.376973,
+   "lat": 48.829799,
+   "lon": 2.377216,
    "lignes": [
     "14"
    ],
    "temps_chatelet_min": 8
   },
   {
-   "nom": "Franklin D. Roosevelt",
-   "lat": 48.86909,
-   "lon": 2.309121,
+   "nom": "Bonne Nouvelle",
+   "lat": 48.870477,
+   "lon": 2.348754,
    "lignes": [
-    "1",
+    "8",
     "9"
    ],
    "temps_chatelet_min": 8
   },
   {
-   "nom": "Gare du Nord",
-   "lat": 48.880296,
-   "lon": 2.356528,
+   "nom": "George V",
+   "lat": 48.872011,
+   "lon": 2.30063,
    "lignes": [
-    "4",
-    "5"
+    "1"
+   ],
+   "temps_chatelet_min": 8
+  },
+  {
+   "nom": "Grands Boulevards",
+   "lat": 48.871295,
+   "lon": 2.343835,
+   "lignes": [
+    "8",
+    "9"
    ],
    "temps_chatelet_min": 8
   },
@@ -442,6 +493,16 @@
    "lon": 2.385002,
    "lignes": [
     "11"
+   ],
+   "temps_chatelet_min": 8
+  },
+  {
+   "nom": "Reuilly - Diderot",
+   "lat": 48.847182,
+   "lon": 2.386316,
+   "lignes": [
+    "1",
+    "8"
    ],
    "temps_chatelet_min": 8
   },
@@ -464,14 +525,13 @@
    "temps_chatelet_min": 8
   },
   {
-   "nom": "Bonne Nouvelle",
-   "lat": 48.870477,
-   "lon": 2.348754,
+   "nom": "Vavin",
+   "lat": 48.842059,
+   "lon": 2.329058,
    "lignes": [
-    "8",
-    "9"
+    "4"
    ],
-   "temps_chatelet_min": 9
+   "temps_chatelet_min": 8
   },
   {
    "nom": "Bourse",
@@ -479,6 +539,53 @@
    "lon": 2.340881,
    "lignes": [
     "3"
+   ],
+   "temps_chatelet_min": 9
+  },
+  {
+   "nom": "Bréguet-Sabin",
+   "lat": 48.856132,
+   "lon": 2.370199,
+   "lignes": [
+    "5"
+   ],
+   "temps_chatelet_min": 9
+  },
+  {
+   "nom": "Charles de Gaulle - Étoile",
+   "lat": 48.874193,
+   "lon": 2.295318,
+   "lignes": [
+    "1",
+    "2",
+    "6"
+   ],
+   "temps_chatelet_min": 9
+  },
+  {
+   "nom": "Chemin Vert",
+   "lat": 48.857302,
+   "lon": 2.368065,
+   "lignes": [
+    "8"
+   ],
+   "temps_chatelet_min": 9
+  },
+  {
+   "nom": "Château Landon",
+   "lat": 48.879008,
+   "lon": 2.362275,
+   "lignes": [
+    "7"
+   ],
+   "temps_chatelet_min": 9
+  },
+  {
+   "nom": "Château Rouge",
+   "lat": 48.887348,
+   "lon": 2.349548,
+   "lignes": [
+    "4"
    ],
    "temps_chatelet_min": 9
   },
@@ -492,23 +599,12 @@
    "temps_chatelet_min": 9
   },
   {
-   "nom": "Gare Montparnasse",
-   "lat": 48.842033,
-   "lon": 2.321181,
+   "nom": "Denfert-Rochereau",
+   "lat": 48.833898,
+   "lon": 2.332495,
    "lignes": [
     "4",
-    "6",
-    "12",
-    "13"
-   ],
-   "temps_chatelet_min": 9
-  },
-  {
-   "nom": "George V",
-   "lat": 48.872011,
-   "lon": 2.30063,
-   "lignes": [
-    "1"
+    "6"
    ],
    "temps_chatelet_min": 9
   },
@@ -531,6 +627,15 @@
    "temps_chatelet_min": 9
   },
   {
+   "nom": "Ledru-Rollin",
+   "lat": 48.851348,
+   "lon": 2.375796,
+   "lignes": [
+    "8"
+   ],
+   "temps_chatelet_min": 9
+  },
+  {
    "nom": "Les Gobelins",
    "lat": 48.836165,
    "lon": 2.352128,
@@ -549,6 +654,16 @@
    "temps_chatelet_min": 9
   },
   {
+   "nom": "Oberkampf",
+   "lat": 48.864486,
+   "lon": 2.368918,
+   "lignes": [
+    "5",
+    "9"
+   ],
+   "temps_chatelet_min": 9
+  },
+  {
    "nom": "Porte de Clichy",
    "lat": 48.894517,
    "lon": 2.31365,
@@ -559,40 +674,30 @@
    "temps_chatelet_min": 9
   },
   {
-   "nom": "Reuilly - Diderot",
-   "lat": 48.847182,
-   "lon": 2.386316,
+   "nom": "Raspail",
+   "lat": 48.838936,
+   "lon": 2.330698,
    "lignes": [
-    "1",
-    "8"
+    "4",
+    "6"
    ],
    "temps_chatelet_min": 9
   },
   {
+   "nom": "Argentine",
+   "lat": 48.875569,
+   "lon": 2.289359,
+   "lignes": [
+    "1"
+   ],
+   "temps_chatelet_min": 10
+  },
+  {
    "nom": "Assemblée Nationale",
-   "lat": 48.861229,
-   "lon": 2.320665,
+   "lat": 48.861227,
+   "lon": 2.320663,
    "lignes": [
     "12"
-   ],
-   "temps_chatelet_min": 10
-  },
-  {
-   "nom": "Barbès - Rochechouart",
-   "lat": 48.8837,
-   "lon": 2.349784,
-   "lignes": [
-    "2",
-    "4"
-   ],
-   "temps_chatelet_min": 10
-  },
-  {
-   "nom": "Bréguet-Sabin",
-   "lat": 48.856132,
-   "lon": 2.370199,
-   "lignes": [
-    "5"
    ],
    "temps_chatelet_min": 10
   },
@@ -611,15 +716,6 @@
    "lon": 2.351492,
    "lignes": [
     "10"
-   ],
-   "temps_chatelet_min": 10
-  },
-  {
-   "nom": "Chemin Vert",
-   "lat": 48.857302,
-   "lon": 2.368065,
-   "lignes": [
-    "8"
    ],
    "temps_chatelet_min": 10
   },
@@ -651,16 +747,6 @@
    "temps_chatelet_min": 10
   },
   {
-   "nom": "Grands Boulevards",
-   "lat": 48.871295,
-   "lon": 2.343835,
-   "lignes": [
-    "8",
-    "9"
-   ],
-   "temps_chatelet_min": 10
-  },
-  {
    "nom": "Havre - Caumartin",
    "lat": 48.873539,
    "lon": 2.327612,
@@ -672,8 +758,8 @@
   },
   {
    "nom": "Invalides",
-   "lat": 48.861639,
-   "lon": 2.314564,
+   "lat": 48.861647,
+   "lon": 2.314568,
    "lignes": [
     "8",
     "13"
@@ -690,11 +776,12 @@
    "temps_chatelet_min": 10
   },
   {
-   "nom": "Ledru-Rollin",
-   "lat": 48.851348,
-   "lon": 2.375796,
+   "nom": "Marcadet - Poissonniers",
+   "lat": 48.891148,
+   "lon": 2.350043,
    "lignes": [
-    "8"
+    "4",
+    "12"
    ],
    "temps_chatelet_min": 10
   },
@@ -708,11 +795,22 @@
    "temps_chatelet_min": 10
   },
   {
-   "nom": "Oberkampf",
-   "lat": 48.864486,
-   "lon": 2.368918,
+   "nom": "Mouton-Duvernet",
+   "lat": 48.831276,
+   "lon": 2.329737,
    "lignes": [
-    "5",
+    "4"
+   ],
+   "temps_chatelet_min": 10
+  },
+  {
+   "nom": "Nation",
+   "lat": 48.848438,
+   "lon": 2.395996,
+   "lignes": [
+    "1",
+    "2",
+    "6",
     "9"
    ],
    "temps_chatelet_min": 10
@@ -757,11 +855,29 @@
    "temps_chatelet_min": 10
   },
   {
+   "nom": "Poissonnière",
+   "lat": 48.877312,
+   "lon": 2.349006,
+   "lignes": [
+    "7"
+   ],
+   "temps_chatelet_min": 10
+  },
+  {
    "nom": "Quai de la Gare",
    "lat": 48.837044,
    "lon": 2.373131,
    "lignes": [
     "6"
+   ],
+   "temps_chatelet_min": 10
+  },
+  {
+   "nom": "Quai de la Rapée",
+   "lat": 48.845889,
+   "lon": 2.367526,
+   "lignes": [
+    "5"
    ],
    "temps_chatelet_min": 10
   },
@@ -785,6 +901,34 @@
    "temps_chatelet_min": 10
   },
   {
+   "nom": "Saint-Ambroise",
+   "lat": 48.861518,
+   "lon": 2.374586,
+   "lignes": [
+    "9"
+   ],
+   "temps_chatelet_min": 10
+  },
+  {
+   "nom": "Saint-Sébastien - Froissart",
+   "lat": 48.861064,
+   "lon": 2.367168,
+   "lignes": [
+    "8"
+   ],
+   "temps_chatelet_min": 10
+  },
+  {
+   "nom": "Sèvres - Babylone",
+   "lat": 48.851469,
+   "lon": 2.326635,
+   "lignes": [
+    "10",
+    "12"
+   ],
+   "temps_chatelet_min": 10
+  },
+  {
    "nom": "Trinité - d'Estienne d'Orves",
    "lat": 48.876408,
    "lon": 2.332379,
@@ -794,47 +938,9 @@
    "temps_chatelet_min": 10
   },
   {
-   "nom": "Vavin",
-   "lat": 48.842059,
-   "lon": 2.329058,
-   "lignes": [
-    "4"
-   ],
-   "temps_chatelet_min": 10
-  },
-  {
-   "nom": "Charles de Gaulle - Étoile",
-   "lat": 48.874193,
-   "lon": 2.295318,
-   "lignes": [
-    "1",
-    "2",
-    "6"
-   ],
-   "temps_chatelet_min": 11
-  },
-  {
-   "nom": "Chevaleret",
-   "lat": 48.834857,
-   "lon": 2.367774,
-   "lignes": [
-    "6"
-   ],
-   "temps_chatelet_min": 11
-  },
-  {
-   "nom": "Château Landon",
-   "lat": 48.879008,
-   "lon": 2.362275,
-   "lignes": [
-    "7"
-   ],
-   "temps_chatelet_min": 11
-  },
-  {
-   "nom": "Château Rouge",
-   "lat": 48.887348,
-   "lon": 2.349548,
+   "nom": "Alésia",
+   "lat": 48.828101,
+   "lon": 2.32685,
    "lignes": [
     "4"
    ],
@@ -861,11 +967,20 @@
   },
   {
    "nom": "Gare d'Austerlitz",
-   "lat": 48.842246,
-   "lon": 2.365884,
+   "lat": 48.84214,
+   "lon": 2.366139,
    "lignes": [
     "5",
     "10"
+   ],
+   "temps_chatelet_min": 11
+  },
+  {
+   "nom": "La Tour-Maubourg",
+   "lat": 48.85754,
+   "lon": 2.309936,
+   "lignes": [
+    "8"
    ],
    "temps_chatelet_min": 11
   },
@@ -875,6 +990,16 @@
    "lon": 2.32752,
    "lignes": [
     "13"
+   ],
+   "temps_chatelet_min": 11
+  },
+  {
+   "nom": "Louis Blanc",
+   "lat": 48.881389,
+   "lon": 2.365153,
+   "lignes": [
+    "7",
+    "7B"
    ],
    "temps_chatelet_min": 11
   },
@@ -889,18 +1014,6 @@
    "temps_chatelet_min": 11
   },
   {
-   "nom": "Nation",
-   "lat": 48.848438,
-   "lon": 2.395996,
-   "lignes": [
-    "1",
-    "2",
-    "6",
-    "9"
-   ],
-   "temps_chatelet_min": 11
-  },
-  {
    "nom": "Notre-Dame-de-Lorette",
    "lat": 48.876068,
    "lon": 2.33808,
@@ -910,30 +1023,20 @@
    "temps_chatelet_min": 11
   },
   {
-   "nom": "Poissonnière",
-   "lat": 48.877312,
-   "lon": 2.349006,
+   "nom": "Porte de Clignancourt",
+   "lat": 48.897791,
+   "lon": 2.344791,
    "lignes": [
-    "7"
+    "4"
    ],
    "temps_chatelet_min": 11
   },
   {
-   "nom": "Quai de la Rapée",
-   "lat": 48.845889,
-   "lon": 2.367526,
+   "nom": "Porte de Vincennes",
+   "lat": 48.847221,
+   "lon": 2.408897,
    "lignes": [
-    "5"
-   ],
-   "temps_chatelet_min": 11
-  },
-  {
-   "nom": "Raspail",
-   "lat": 48.838936,
-   "lon": 2.330698,
-   "lignes": [
-    "4",
-    "6"
+    "1"
    ],
    "temps_chatelet_min": 11
   },
@@ -956,15 +1059,6 @@
    "temps_chatelet_min": 11
   },
   {
-   "nom": "Saint-Ambroise",
-   "lat": 48.861518,
-   "lon": 2.374586,
-   "lignes": [
-    "9"
-   ],
-   "temps_chatelet_min": 11
-  },
-  {
    "nom": "Saint-Ouen",
    "lat": 48.904516,
    "lon": 2.321595,
@@ -974,30 +1068,47 @@
    "temps_chatelet_min": 11
   },
   {
-   "nom": "Saint-Sébastien - Froissart",
-   "lat": 48.861064,
-   "lon": 2.367168,
+   "nom": "Simplon",
+   "lat": 48.894658,
+   "lon": 2.347071,
    "lignes": [
-    "8"
+    "4"
    ],
    "temps_chatelet_min": 11
   },
   {
-   "nom": "Sèvres - Babylone",
-   "lat": 48.851469,
-   "lon": 2.326635,
+   "nom": "Solférino",
+   "lat": 48.858494,
+   "lon": 2.323158,
    "lignes": [
-    "10",
     "12"
    ],
    "temps_chatelet_min": 11
   },
   {
-   "nom": "Argentine",
-   "lat": 48.875569,
-   "lon": 2.289359,
+   "nom": "Alma - Marceau",
+   "lat": 48.864766,
+   "lon": 2.301384,
    "lignes": [
-    "1"
+    "9"
+   ],
+   "temps_chatelet_min": 12
+  },
+  {
+   "nom": "Bel-Air",
+   "lat": 48.841592,
+   "lon": 2.400969,
+   "lignes": [
+    "6"
+   ],
+   "temps_chatelet_min": 12
+  },
+  {
+   "nom": "Chevaleret",
+   "lat": 48.834857,
+   "lon": 2.367774,
+   "lignes": [
+    "6"
    ],
    "temps_chatelet_min": 12
   },
@@ -1020,21 +1131,39 @@
    "temps_chatelet_min": 12
   },
   {
-   "nom": "Denfert-Rochereau",
-   "lat": 48.833898,
-   "lon": 2.332495,
+   "nom": "Duroc",
+   "lat": 48.847066,
+   "lon": 2.316273,
    "lignes": [
-    "4",
+    "10",
+    "13"
+   ],
+   "temps_chatelet_min": 12
+  },
+  {
+   "nom": "Edgar Quinet",
+   "lat": 48.840989,
+   "lon": 2.325357,
+   "lignes": [
     "6"
    ],
    "temps_chatelet_min": 12
   },
   {
-   "nom": "La Tour-Maubourg",
-   "lat": 48.85754,
-   "lon": 2.309936,
+   "nom": "Falguière",
+   "lat": 48.844917,
+   "lon": 2.318238,
    "lignes": [
-    "8"
+    "12"
+   ],
+   "temps_chatelet_min": 12
+  },
+  {
+   "nom": "Gaîté",
+   "lat": 48.838375,
+   "lon": 2.322249,
+   "lignes": [
+    "13"
    ],
    "temps_chatelet_min": 12
   },
@@ -1049,11 +1178,29 @@
    "temps_chatelet_min": 12
   },
   {
-   "nom": "Marcadet - Poissonniers",
-   "lat": 48.891148,
-   "lon": 2.350043,
+   "nom": "Neuilly - Porte Maillot",
+   "lat": 48.877892,
+   "lon": 2.282726,
    "lignes": [
-    "4",
+    "1"
+   ],
+   "temps_chatelet_min": 12
+  },
+  {
+   "nom": "Notre-Dame-des-Champs",
+   "lat": 48.844855,
+   "lon": 2.328708,
+   "lignes": [
+    "12"
+   ],
+   "temps_chatelet_min": 12
+  },
+  {
+   "nom": "Pasteur",
+   "lat": 48.842648,
+   "lon": 2.312571,
+   "lignes": [
+    "6",
     "12"
    ],
    "temps_chatelet_min": 12
@@ -1069,20 +1216,49 @@
    "temps_chatelet_min": 12
   },
   {
-   "nom": "Porte de Vincennes",
-   "lat": 48.847221,
-   "lon": 2.408897,
+   "nom": "Porte d'Orléans",
+   "lat": 48.822679,
+   "lon": 2.325315,
    "lignes": [
-    "1"
+    "4"
    ],
    "temps_chatelet_min": 12
   },
   {
-   "nom": "Solférino",
-   "lat": 48.858494,
-   "lon": 2.323158,
+   "nom": "Rue du Bac",
+   "lat": 48.855978,
+   "lon": 2.325624,
    "lignes": [
     "12"
+   ],
+   "temps_chatelet_min": 12
+  },
+  {
+   "nom": "Saint-Augustin",
+   "lat": 48.874603,
+   "lon": 2.320444,
+   "lignes": [
+    "9"
+   ],
+   "temps_chatelet_min": 12
+  },
+  {
+   "nom": "Saint-Philippe-du-Roule",
+   "lat": 48.872582,
+   "lon": 2.31027,
+   "lignes": [
+    "9"
+   ],
+   "temps_chatelet_min": 12
+  },
+  {
+   "nom": "Stalingrad",
+   "lat": 48.884431,
+   "lon": 2.367775,
+   "lignes": [
+    "2",
+    "5",
+    "7"
    ],
    "temps_chatelet_min": 12
   },
@@ -1124,38 +1300,74 @@
    "temps_chatelet_min": 12
   },
   {
-   "nom": "Bel-Air",
-   "lat": 48.841592,
-   "lon": 2.400969,
+   "nom": "Voltaire",
+   "lat": 48.857985,
+   "lon": 2.38,
    "lignes": [
-    "6"
+    "9"
+   ],
+   "temps_chatelet_min": 12
+  },
+  {
+   "nom": "École Militaire",
+   "lat": 48.854584,
+   "lon": 2.306073,
+   "lignes": [
+    "8"
+   ],
+   "temps_chatelet_min": 12
+  },
+  {
+   "nom": "Anvers",
+   "lat": 48.882867,
+   "lon": 2.344109,
+   "lignes": [
+    "2"
    ],
    "temps_chatelet_min": 13
   },
   {
-   "nom": "Duroc",
-   "lat": 48.847066,
-   "lon": 2.316273,
+   "nom": "Charonne",
+   "lat": 48.854768,
+   "lon": 2.385184,
    "lignes": [
-    "10",
-    "13"
+    "9"
    ],
    "temps_chatelet_min": 13
   },
   {
-   "nom": "Louis Blanc",
-   "lat": 48.881389,
-   "lon": 2.365153,
+   "nom": "Jaurès",
+   "lat": 48.882421,
+   "lon": 2.370741,
    "lignes": [
-    "7",
+    "2",
+    "5",
     "7B"
    ],
    "temps_chatelet_min": 13
   },
   {
+   "nom": "La Fourche",
+   "lat": 48.887529,
+   "lon": 2.325525,
+   "lignes": [
+    "13"
+   ],
+   "temps_chatelet_min": 13
+  },
+  {
+   "nom": "Les Sablons",
+   "lat": 48.880965,
+   "lon": 2.272408,
+   "lignes": [
+    "1"
+   ],
+   "temps_chatelet_min": 13
+  },
+  {
    "nom": "Mairie de Saint-Ouen",
-   "lat": 48.912453,
-   "lon": 2.334165,
+   "lat": 48.912489,
+   "lon": 2.334214,
    "lignes": [
     "13",
     "14"
@@ -1163,11 +1375,20 @@
    "temps_chatelet_min": 13
   },
   {
-   "nom": "Mouton-Duvernet",
-   "lat": 48.831276,
-   "lon": 2.329737,
+   "nom": "Malesherbes",
+   "lat": 48.882959,
+   "lon": 2.309115,
    "lignes": [
-    "4"
+    "3"
+   ],
+   "temps_chatelet_min": 13
+  },
+  {
+   "nom": "Montgallet",
+   "lat": 48.844197,
+   "lon": 2.390221,
+   "lignes": [
+    "8"
    ],
    "temps_chatelet_min": 13
   },
@@ -1186,15 +1407,6 @@
    "lon": 2.36259,
    "lignes": [
     "6"
-   ],
-   "temps_chatelet_min": 13
-  },
-  {
-   "nom": "Neuilly - Porte Maillot",
-   "lat": 48.877892,
-   "lon": 2.282726,
-   "lignes": [
-    "1"
    ],
    "temps_chatelet_min": 13
   },
@@ -1219,11 +1431,20 @@
    "temps_chatelet_min": 13
   },
   {
-   "nom": "Rue du Bac",
-   "lat": 48.855978,
-   "lon": 2.325624,
+   "nom": "Rennes",
+   "lat": 48.848612,
+   "lon": 2.328076,
    "lignes": [
     "12"
+   ],
+   "temps_chatelet_min": 13
+  },
+  {
+   "nom": "Saint-François-Xavier",
+   "lat": 48.85158,
+   "lon": 2.314271,
+   "lignes": [
+    "13"
    ],
    "temps_chatelet_min": 13
   },
@@ -1237,83 +1458,74 @@
    "temps_chatelet_min": 13
   },
   {
-   "nom": "Saint-Philippe-du-Roule",
-   "lat": 48.872582,
-   "lon": 2.31027,
+   "nom": "Saint-Mandé",
+   "lat": 48.846243,
+   "lon": 2.418658,
    "lignes": [
-    "9"
+    "1"
    ],
    "temps_chatelet_min": 13
   },
   {
-   "nom": "Simplon",
-   "lat": 48.894658,
-   "lon": 2.347071,
+   "nom": "Saint-Marcel",
+   "lat": 48.838919,
+   "lon": 2.360897,
    "lignes": [
-    "4"
+    "5"
    ],
    "temps_chatelet_min": 13
   },
   {
-   "nom": "Voltaire",
-   "lat": 48.857985,
-   "lon": 2.38,
+   "nom": "Sèvres-Lecourbe",
+   "lat": 48.845228,
+   "lon": 2.310008,
    "lignes": [
-    "9"
+    "6"
    ],
    "temps_chatelet_min": 13
   },
   {
-   "nom": "École Militaire",
-   "lat": 48.854584,
-   "lon": 2.306073,
+   "nom": "Varenne",
+   "lat": 48.856544,
+   "lon": 2.31506,
    "lignes": [
-    "8"
+    "13"
    ],
    "temps_chatelet_min": 13
   },
   {
-   "nom": "Alma - Marceau",
-   "lat": 48.864766,
-   "lon": 2.301384,
+   "nom": "Bérault",
+   "lat": 48.845475,
+   "lon": 2.428748,
    "lignes": [
-    "9"
+    "1"
    ],
    "temps_chatelet_min": 14
   },
   {
-   "nom": "Alésia",
-   "lat": 48.828101,
-   "lon": 2.32685,
-   "lignes": [
-    "4"
-   ],
-   "temps_chatelet_min": 14
-  },
-  {
-   "nom": "Charonne",
-   "lat": 48.854768,
-   "lon": 2.385184,
-   "lignes": [
-    "9"
-   ],
-   "temps_chatelet_min": 14
-  },
-  {
-   "nom": "Edgar Quinet",
-   "lat": 48.840989,
-   "lon": 2.325357,
+   "nom": "Cambronne",
+   "lat": 48.847698,
+   "lon": 2.301639,
    "lignes": [
     "6"
    ],
    "temps_chatelet_min": 14
   },
   {
-   "nom": "Falguière",
-   "lat": 48.844917,
-   "lon": 2.318238,
+   "nom": "Campo-Formio",
+   "lat": 48.835764,
+   "lon": 2.358649,
    "lignes": [
-    "12"
+    "5"
+   ],
+   "temps_chatelet_min": 14
+  },
+  {
+   "nom": "Corvisart",
+   "lat": 48.829758,
+   "lon": 2.349543,
+   "lignes": [
+    "6"
    ],
    "temps_chatelet_min": 14
   },
@@ -1328,15 +1540,6 @@
    "temps_chatelet_min": 14
   },
   {
-   "nom": "Gaîté",
-   "lat": 48.838375,
-   "lon": 2.322249,
-   "lignes": [
-    "13"
-   ],
-   "temps_chatelet_min": 14
-  },
-  {
    "nom": "Hôpital Bicêtre",
    "lat": 48.810264,
    "lon": 2.349997,
@@ -1346,59 +1549,49 @@
    "temps_chatelet_min": 14
   },
   {
-   "nom": "Jaurès",
-   "lat": 48.882421,
-   "lon": 2.370741,
+   "nom": "Iéna",
+   "lat": 48.86471,
+   "lon": 2.294129,
    "lignes": [
-    "2",
-    "5",
-    "7B"
+    "9"
    ],
    "temps_chatelet_min": 14
   },
   {
-   "nom": "La Fourche",
-   "lat": 48.887529,
-   "lon": 2.325525,
+   "nom": "La Chapelle",
+   "lat": 48.884376,
+   "lon": 2.360219,
    "lignes": [
-    "13"
+    "2"
    ],
    "temps_chatelet_min": 14
   },
   {
-   "nom": "Malesherbes",
-   "lat": 48.882959,
-   "lon": 2.309115,
-   "lignes": [
-    "3"
-   ],
-   "temps_chatelet_min": 14
-  },
-  {
-   "nom": "Montgallet",
-   "lat": 48.844197,
-   "lon": 2.390221,
-   "lignes": [
-    "8"
-   ],
-   "temps_chatelet_min": 14
-  },
-  {
-   "nom": "Notre-Dame-des-Champs",
-   "lat": 48.844855,
-   "lon": 2.328708,
-   "lignes": [
-    "12"
-   ],
-   "temps_chatelet_min": 14
-  },
-  {
-   "nom": "Pasteur",
-   "lat": 48.842648,
-   "lon": 2.312571,
+   "nom": "La Motte-Picquet - Grenelle",
+   "lat": 48.849303,
+   "lon": 2.298703,
    "lignes": [
     "6",
-    "12"
+    "8",
+    "10"
+   ],
+   "temps_chatelet_min": 14
+  },
+  {
+   "nom": "Mairie de Montrouge",
+   "lat": 48.818329,
+   "lon": 2.319872,
+   "lignes": [
+    "4"
+   ],
+   "temps_chatelet_min": 14
+  },
+  {
+   "nom": "Pernety",
+   "lat": 48.833726,
+   "lon": 2.318519,
+   "lignes": [
+    "13"
    ],
    "temps_chatelet_min": 14
   },
@@ -1431,58 +1624,48 @@
    "temps_chatelet_min": 14
   },
   {
-   "nom": "Porte de Clignancourt",
-   "lat": 48.897791,
-   "lon": 2.344791,
+   "nom": "Riquet",
+   "lat": 48.888066,
+   "lon": 2.373676,
    "lignes": [
-    "4"
+    "7"
    ],
    "temps_chatelet_min": 14
   },
   {
-   "nom": "Saint-Augustin",
-   "lat": 48.874603,
-   "lon": 2.320444,
+   "nom": "Rue des Boulets",
+   "lat": 48.852135,
+   "lon": 2.389495,
    "lignes": [
     "9"
    ],
    "temps_chatelet_min": 14
   },
   {
-   "nom": "Saint-Mandé",
-   "lat": 48.846243,
-   "lon": 2.418658,
+   "nom": "Saint-Jacques",
+   "lat": 48.832964,
+   "lon": 2.336889,
    "lignes": [
-    "1"
+    "6"
    ],
    "temps_chatelet_min": 14
   },
   {
-   "nom": "Saint-Marcel",
-   "lat": 48.838919,
-   "lon": 2.360897,
+   "nom": "Trocadéro",
+   "lat": 48.86326,
+   "lon": 2.287235,
    "lignes": [
-    "5"
+    "6",
+    "9"
    ],
    "temps_chatelet_min": 14
   },
   {
-   "nom": "Stalingrad",
-   "lat": 48.884431,
-   "lon": 2.367775,
+   "nom": "Volontaires",
+   "lat": 48.841582,
+   "lon": 2.307962,
    "lignes": [
-    "2",
-    "5",
-    "7"
-   ],
-   "temps_chatelet_min": 14
-  },
-  {
-   "nom": "Varenne",
-   "lat": 48.856544,
-   "lon": 2.31506,
-   "lignes": [
-    "13"
+    "12"
    ],
    "temps_chatelet_min": 14
   },
@@ -1496,9 +1679,9 @@
    "temps_chatelet_min": 15
   },
   {
-   "nom": "Anvers",
-   "lat": 48.882867,
-   "lon": 2.344109,
+   "nom": "Avron",
+   "lat": 48.851509,
+   "lon": 2.39838,
    "lignes": [
     "2"
    ],
@@ -1514,29 +1697,38 @@
    "temps_chatelet_min": 15
   },
   {
-   "nom": "Bérault",
-   "lat": 48.845475,
-   "lon": 2.428748,
+   "nom": "Buzenval",
+   "lat": 48.851904,
+   "lon": 2.401224,
+   "lignes": [
+    "9"
+   ],
+   "temps_chatelet_min": 15
+  },
+  {
+   "nom": "Château de Vincennes",
+   "lat": 48.844297,
+   "lon": 2.440329,
    "lignes": [
     "1"
    ],
    "temps_chatelet_min": 15
   },
   {
-   "nom": "Campo-Formio",
-   "lat": 48.835764,
-   "lon": 2.358649,
+   "nom": "Commerce",
+   "lat": 48.844602,
+   "lon": 2.293674,
    "lignes": [
-    "5"
+    "8"
    ],
    "temps_chatelet_min": 15
   },
   {
-   "nom": "Corvisart",
-   "lat": 48.829758,
-   "lon": 2.349543,
+   "nom": "Crimée",
+   "lat": 48.891006,
+   "lon": 2.377124,
    "lignes": [
-    "6"
+    "7"
    ],
    "temps_chatelet_min": 15
   },
@@ -1550,22 +1742,29 @@
    "temps_chatelet_min": 15
   },
   {
-   "nom": "Iéna",
-   "lat": 48.86471,
-   "lon": 2.294129,
+   "nom": "Jules Joffrin",
+   "lat": 48.892562,
+   "lon": 2.344653,
    "lignes": [
-    "9"
+    "12"
    ],
    "temps_chatelet_min": 15
   },
   {
-   "nom": "La Motte-Picquet - Grenelle",
-   "lat": 48.849303,
-   "lon": 2.298703,
+   "nom": "Kléber",
+   "lat": 48.871474,
+   "lon": 2.293259,
    "lignes": [
-    "6",
-    "8",
-    "10"
+    "6"
+   ],
+   "temps_chatelet_min": 15
+  },
+  {
+   "nom": "Laumière",
+   "lat": 48.884935,
+   "lon": 2.379569,
+   "lignes": [
+    "5"
    ],
    "temps_chatelet_min": 15
   },
@@ -1575,15 +1774,6 @@
    "lon": 2.362225,
    "lignes": [
     "7"
-   ],
-   "temps_chatelet_min": 15
-  },
-  {
-   "nom": "Les Sablons",
-   "lat": 48.880965,
-   "lon": 2.272408,
-   "lignes": [
-    "1"
    ],
    "temps_chatelet_min": 15
   },
@@ -1606,29 +1796,29 @@
    "temps_chatelet_min": 15
   },
   {
+   "nom": "Plaisance",
+   "lat": 48.831712,
+   "lon": 2.31399,
+   "lignes": [
+    "13"
+   ],
+   "temps_chatelet_min": 15
+  },
+  {
+   "nom": "Pont de Neuilly",
+   "lat": 48.884988,
+   "lon": 2.259635,
+   "lignes": [
+    "1"
+   ],
+   "temps_chatelet_min": 15
+  },
+  {
    "nom": "Porte de Choisy",
    "lat": 48.81984,
    "lon": 2.364577,
    "lignes": [
     "7"
-   ],
-   "temps_chatelet_min": 15
-  },
-  {
-   "nom": "Rennes",
-   "lat": 48.848612,
-   "lon": 2.328076,
-   "lignes": [
-    "12"
-   ],
-   "temps_chatelet_min": 15
-  },
-  {
-   "nom": "Rue des Boulets",
-   "lat": 48.852135,
-   "lon": 2.389495,
-   "lignes": [
-    "9"
    ],
    "temps_chatelet_min": 15
   },
@@ -1642,29 +1832,29 @@
    "temps_chatelet_min": 15
   },
   {
-   "nom": "Saint-François-Xavier",
-   "lat": 48.85158,
-   "lon": 2.314271,
-   "lignes": [
-    "13"
-   ],
-   "temps_chatelet_min": 15
-  },
-  {
-   "nom": "Sèvres-Lecourbe",
-   "lat": 48.845228,
-   "lon": 2.310008,
-   "lignes": [
-    "6"
-   ],
-   "temps_chatelet_min": 15
-  },
-  {
    "nom": "Ségur",
    "lat": 48.84717,
    "lon": 2.307198,
    "lignes": [
     "10"
+   ],
+   "temps_chatelet_min": 15
+  },
+  {
+   "nom": "Ternes",
+   "lat": 48.878205,
+   "lon": 2.298347,
+   "lignes": [
+    "2"
+   ],
+   "temps_chatelet_min": 15
+  },
+  {
+   "nom": "Victor Hugo",
+   "lat": 48.869912,
+   "lon": 2.285596,
+   "lignes": [
+    "2"
    ],
    "temps_chatelet_min": 15
   },
@@ -1678,11 +1868,29 @@
    "temps_chatelet_min": 15
   },
   {
-   "nom": "Avron",
-   "lat": 48.851509,
-   "lon": 2.39838,
+   "nom": "Barbara",
+   "lat": 48.809764,
+   "lon": 2.31759,
+   "lignes": [
+    "4"
+   ],
+   "temps_chatelet_min": 16
+  },
+  {
+   "nom": "Blanche",
+   "lat": 48.883579,
+   "lon": 2.332709,
    "lignes": [
     "2"
+   ],
+   "temps_chatelet_min": 16
+  },
+  {
+   "nom": "Boissière",
+   "lat": 48.866965,
+   "lon": 2.290062,
+   "lignes": [
+    "6"
    ],
    "temps_chatelet_min": 16
   },
@@ -1696,38 +1904,56 @@
    "temps_chatelet_min": 16
   },
   {
-   "nom": "Buzenval",
-   "lat": 48.851904,
-   "lon": 2.401224,
+   "nom": "Corentin Cariou",
+   "lat": 48.894828,
+   "lon": 2.382249,
    "lignes": [
-    "9"
+    "7"
    ],
    "temps_chatelet_min": 16
   },
   {
-   "nom": "Commerce",
-   "lat": 48.844602,
-   "lon": 2.293674,
+   "nom": "Courcelles",
+   "lat": 48.879206,
+   "lon": 2.303292,
    "lignes": [
-    "8"
+    "2"
    ],
    "temps_chatelet_min": 16
   },
   {
-   "nom": "Kléber",
-   "lat": 48.871474,
-   "lon": 2.293259,
+   "nom": "Dupleix",
+   "lat": 48.850898,
+   "lon": 2.292789,
    "lignes": [
     "6"
    ],
    "temps_chatelet_min": 16
   },
   {
-   "nom": "La Chapelle",
-   "lat": 48.884376,
-   "lon": 2.360219,
+   "nom": "Esplanade de la Défense",
+   "lat": 48.887864,
+   "lon": 2.249837,
    "lignes": [
-    "2"
+    "1"
+   ],
+   "temps_chatelet_min": 16
+  },
+  {
+   "nom": "Félix Faure",
+   "lat": 48.842873,
+   "lon": 2.29218,
+   "lignes": [
+    "8"
+   ],
+   "temps_chatelet_min": 16
+  },
+  {
+   "nom": "Glacière",
+   "lat": 48.831043,
+   "lon": 2.343578,
+   "lignes": [
+    "6"
    ],
    "temps_chatelet_min": 16
   },
@@ -1735,6 +1961,24 @@
    "nom": "Lamarck - Caulaincourt",
    "lat": 48.889649,
    "lon": 2.339205,
+   "lignes": [
+    "12"
+   ],
+   "temps_chatelet_min": 16
+  },
+  {
+   "nom": "Maraîchers",
+   "lat": 48.852648,
+   "lon": 2.405897,
+   "lignes": [
+    "9"
+   ],
+   "temps_chatelet_min": 16
+  },
+  {
+   "nom": "Marx Dormoy",
+   "lat": 48.890539,
+   "lon": 2.359771,
    "lignes": [
     "12"
    ],
@@ -1750,11 +1994,11 @@
    "temps_chatelet_min": 16
   },
   {
-   "nom": "Pernety",
-   "lat": 48.833726,
-   "lon": 2.318519,
+   "nom": "Ourcq",
+   "lat": 48.887143,
+   "lon": 2.386858,
    "lignes": [
-    "13"
+    "5"
    ],
    "temps_chatelet_min": 16
   },
@@ -1768,11 +2012,11 @@
    "temps_chatelet_min": 16
   },
   {
-   "nom": "Porte d'Orléans",
-   "lat": 48.822679,
-   "lon": 2.325315,
+   "nom": "Porte Dauphine",
+   "lat": 48.871073,
+   "lon": 2.276129,
    "lignes": [
-    "4"
+    "2"
    ],
    "temps_chatelet_min": 16
   },
@@ -1795,6 +2039,15 @@
    "temps_chatelet_min": 16
   },
   {
+   "nom": "Porte de Vanves",
+   "lat": 48.827311,
+   "lon": 2.305368,
+   "lignes": [
+    "13"
+   ],
+   "temps_chatelet_min": 16
+  },
+  {
    "nom": "Péreire Levallois",
    "lat": 48.88506,
    "lon": 2.297875,
@@ -1804,48 +2057,29 @@
    "temps_chatelet_min": 16
   },
   {
-   "nom": "Riquet",
-   "lat": 48.888066,
-   "lon": 2.373676,
+   "nom": "Rue de la Pompe",
+   "lat": 48.86429,
+   "lon": 2.278029,
    "lignes": [
-    "7"
+    "9"
    ],
    "temps_chatelet_min": 16
   },
   {
    "nom": "Serge Gainsbourg",
-   "lat": 48.881303,
-   "lon": 2.427527,
+   "lat": 48.88123,
+   "lon": 2.42715,
    "lignes": [
     "11"
    ],
    "temps_chatelet_min": 16
   },
   {
-   "nom": "Ternes",
-   "lat": 48.878205,
-   "lon": 2.298347,
+   "nom": "Vaugirard",
+   "lat": 48.839478,
+   "lon": 2.300996,
    "lignes": [
-    "2"
-   ],
-   "temps_chatelet_min": 16
-  },
-  {
-   "nom": "Trocadéro",
-   "lat": 48.86326,
-   "lon": 2.287235,
-   "lignes": [
-    "6",
-    "9"
-   ],
-   "temps_chatelet_min": 16
-  },
-  {
-   "nom": "Victor Hugo",
-   "lat": 48.869912,
-   "lon": 2.285596,
-   "lignes": [
-    "2"
+    "12"
    ],
    "temps_chatelet_min": 16
   },
@@ -1859,15 +2093,6 @@
    "temps_chatelet_min": 16
   },
   {
-   "nom": "Volontaires",
-   "lat": 48.841582,
-   "lon": 2.307962,
-   "lignes": [
-    "12"
-   ],
-   "temps_chatelet_min": 16
-  },
-  {
    "nom": "Alexandre Dumas",
    "lat": 48.856205,
    "lon": 2.394338,
@@ -1877,20 +2102,38 @@
    "temps_chatelet_min": 17
   },
   {
-   "nom": "Blanche",
-   "lat": 48.883579,
-   "lon": 2.332709,
+   "nom": "Bagneux - Lucie Aubrac",
+   "lat": 48.803868,
+   "lon": 2.317709,
    "lignes": [
-    "2"
+    "4"
    ],
    "temps_chatelet_min": 17
   },
   {
-   "nom": "Boissière",
-   "lat": 48.866965,
-   "lon": 2.290062,
+   "nom": "Bir-Hakeim",
+   "lat": 48.854108,
+   "lon": 2.289296,
    "lignes": [
     "6"
+   ],
+   "temps_chatelet_min": 17
+  },
+  {
+   "nom": "Bolivar",
+   "lat": 48.880769,
+   "lon": 2.373994,
+   "lignes": [
+    "7B"
+   ],
+   "temps_chatelet_min": 17
+  },
+  {
+   "nom": "Boucicaut",
+   "lat": 48.841024,
+   "lon": 2.287879,
+   "lignes": [
+    "8"
    ],
    "temps_chatelet_min": 17
   },
@@ -1904,38 +2147,11 @@
    "temps_chatelet_min": 17
   },
   {
-   "nom": "Cambronne",
-   "lat": 48.847698,
-   "lon": 2.301639,
+   "nom": "Convention",
+   "lat": 48.837313,
+   "lon": 2.296724,
    "lignes": [
-    "6"
-   ],
-   "temps_chatelet_min": 17
-  },
-  {
-   "nom": "Château de Vincennes",
-   "lat": 48.844297,
-   "lon": 2.440329,
-   "lignes": [
-    "1"
-   ],
-   "temps_chatelet_min": 17
-  },
-  {
-   "nom": "Courcelles",
-   "lat": 48.879206,
-   "lon": 2.303292,
-   "lignes": [
-    "2"
-   ],
-   "temps_chatelet_min": 17
-  },
-  {
-   "nom": "Crimée",
-   "lat": 48.891006,
-   "lon": 2.377124,
-   "lignes": [
-    "7"
+    "12"
    ],
    "temps_chatelet_min": 17
   },
@@ -1949,15 +2165,6 @@
    "temps_chatelet_min": 17
   },
   {
-   "nom": "Félix Faure",
-   "lat": 48.842873,
-   "lon": 2.29218,
-   "lignes": [
-    "8"
-   ],
-   "temps_chatelet_min": 17
-  },
-  {
    "nom": "Gallieni",
    "lat": 48.864991,
    "lon": 2.416786,
@@ -1967,45 +2174,18 @@
    "temps_chatelet_min": 17
   },
   {
-   "nom": "Glacière",
-   "lat": 48.831043,
-   "lon": 2.343578,
+   "nom": "La Défense",
+   "lat": 48.891585,
+   "lon": 2.239585,
    "lignes": [
-    "6"
+    "1"
    ],
    "temps_chatelet_min": 17
   },
   {
-   "nom": "Jules Joffrin",
-   "lat": 48.892562,
-   "lon": 2.344653,
-   "lignes": [
-    "12"
-   ],
-   "temps_chatelet_min": 17
-  },
-  {
-   "nom": "Laumière",
-   "lat": 48.884935,
-   "lon": 2.379569,
-   "lignes": [
-    "5"
-   ],
-   "temps_chatelet_min": 17
-  },
-  {
-   "nom": "Mairie de Montrouge",
-   "lat": 48.818329,
-   "lon": 2.319872,
-   "lignes": [
-    "4"
-   ],
-   "temps_chatelet_min": 17
-  },
-  {
-   "nom": "Maraîchers",
-   "lat": 48.852648,
-   "lon": 2.405897,
+   "nom": "La Muette",
+   "lat": 48.85818,
+   "lon": 2.27396,
    "lignes": [
     "9"
    ],
@@ -2021,20 +2201,11 @@
    "temps_chatelet_min": 17
   },
   {
-   "nom": "Plaisance",
-   "lat": 48.831712,
-   "lon": 2.31399,
+   "nom": "Porte Dorée",
+   "lat": 48.835183,
+   "lon": 2.406064,
    "lignes": [
-    "13"
-   ],
-   "temps_chatelet_min": 17
-  },
-  {
-   "nom": "Pont de Neuilly",
-   "lat": 48.884988,
-   "lon": 2.259635,
-   "lignes": [
-    "1"
+    "8"
    ],
    "temps_chatelet_min": 17
   },
@@ -2057,20 +2228,47 @@
    "temps_chatelet_min": 17
   },
   {
+   "nom": "Porte de Montreuil",
+   "lat": 48.853452,
+   "lon": 2.410814,
+   "lignes": [
+    "9"
+   ],
+   "temps_chatelet_min": 17
+  },
+  {
+   "nom": "Porte de Pantin",
+   "lat": 48.888741,
+   "lon": 2.393455,
+   "lignes": [
+    "5"
+   ],
+   "temps_chatelet_min": 17
+  },
+  {
+   "nom": "Porte de la Chapelle",
+   "lat": 48.898011,
+   "lon": 2.35913,
+   "lignes": [
+    "12"
+   ],
+   "temps_chatelet_min": 17
+  },
+  {
+   "nom": "Porte de la Villette",
+   "lat": 48.897576,
+   "lon": 2.386374,
+   "lignes": [
+    "7"
+   ],
+   "temps_chatelet_min": 17
+  },
+  {
    "nom": "Rome",
    "lat": 48.882204,
    "lon": 2.320884,
    "lignes": [
     "2"
-   ],
-   "temps_chatelet_min": 17
-  },
-  {
-   "nom": "Saint-Jacques",
-   "lat": 48.832964,
-   "lon": 2.336889,
-   "lignes": [
-    "6"
    ],
    "temps_chatelet_min": 17
   },
@@ -2089,42 +2287,6 @@
    "lon": 2.294603,
    "lignes": [
     "10"
-   ],
-   "temps_chatelet_min": 18
-  },
-  {
-   "nom": "Bolivar",
-   "lat": 48.880769,
-   "lon": 2.373994,
-   "lignes": [
-    "7B"
-   ],
-   "temps_chatelet_min": 18
-  },
-  {
-   "nom": "Boucicaut",
-   "lat": 48.841024,
-   "lon": 2.287879,
-   "lignes": [
-    "8"
-   ],
-   "temps_chatelet_min": 18
-  },
-  {
-   "nom": "Corentin Cariou",
-   "lat": 48.894828,
-   "lon": 2.382249,
-   "lignes": [
-    "7"
-   ],
-   "temps_chatelet_min": 18
-  },
-  {
-   "nom": "Esplanade de la Défense",
-   "lat": 48.887864,
-   "lon": 2.249837,
-   "lignes": [
-    "1"
    ],
    "temps_chatelet_min": 18
   },
@@ -2156,20 +2318,20 @@
    "temps_chatelet_min": 18
   },
   {
-   "nom": "Marx Dormoy",
-   "lat": 48.890539,
-   "lon": 2.359771,
+   "nom": "Malakoff - Plateau de Vanves",
+   "lat": 48.822437,
+   "lon": 2.298488,
    "lignes": [
-    "12"
+    "13"
    ],
    "temps_chatelet_min": 18
   },
   {
-   "nom": "Ourcq",
-   "lat": 48.887143,
-   "lon": 2.386858,
+   "nom": "Passy",
+   "lat": 48.857681,
+   "lon": 2.285314,
    "lignes": [
-    "5"
+    "6"
    ],
    "temps_chatelet_min": 18
   },
@@ -2183,29 +2345,11 @@
    "temps_chatelet_min": 18
   },
   {
-   "nom": "Porte Dauphine",
-   "lat": 48.871073,
-   "lon": 2.276129,
+   "nom": "Porte de Versailles",
+   "lat": 48.832479,
+   "lon": 2.287769,
    "lignes": [
-    "2"
-   ],
-   "temps_chatelet_min": 18
-  },
-  {
-   "nom": "Porte Dorée",
-   "lat": 48.835183,
-   "lon": 2.406064,
-   "lignes": [
-    "8"
-   ],
-   "temps_chatelet_min": 18
-  },
-  {
-   "nom": "Porte de Vanves",
-   "lat": 48.827311,
-   "lon": 2.305368,
-   "lignes": [
-    "13"
+    "12"
    ],
    "temps_chatelet_min": 18
   },
@@ -2219,20 +2363,20 @@
    "temps_chatelet_min": 18
   },
   {
+   "nom": "Robespierre",
+   "lat": 48.855616,
+   "lon": 2.422497,
+   "lignes": [
+    "9"
+   ],
+   "temps_chatelet_min": 18
+  },
+  {
    "nom": "Romainville - Carnot",
    "lat": 48.883595,
    "lon": 2.440735,
    "lignes": [
     "11"
-   ],
-   "temps_chatelet_min": 18
-  },
-  {
-   "nom": "Rue de la Pompe",
-   "lat": 48.86429,
-   "lon": 2.278029,
-   "lignes": [
-    "9"
    ],
    "temps_chatelet_min": 18
   },
@@ -2246,22 +2390,13 @@
    "temps_chatelet_min": 18
   },
   {
-   "nom": "Vaugirard",
-   "lat": 48.839478,
-   "lon": 2.300996,
+   "nom": "Villejuif Paul Vaillant-Couturier",
+   "lat": 48.796262,
+   "lon": 2.368001,
    "lignes": [
-    "12"
+    "7"
    ],
    "temps_chatelet_min": 18
-  },
-  {
-   "nom": "Barbara",
-   "lat": 48.809764,
-   "lon": 2.31759,
-   "lignes": [
-    "4"
-   ],
-   "temps_chatelet_min": 19
   },
   {
    "nom": "Carrefour Pleyel",
@@ -2282,20 +2417,11 @@
    "temps_chatelet_min": 19
   },
   {
-   "nom": "Convention",
-   "lat": 48.837313,
-   "lon": 2.296724,
+   "nom": "Hoche",
+   "lat": 48.891198,
+   "lon": 2.402313,
    "lignes": [
-    "12"
-   ],
-   "temps_chatelet_min": 19
-  },
-  {
-   "nom": "Dupleix",
-   "lat": 48.850898,
-   "lon": 2.292789,
-   "lignes": [
-    "6"
+    "5"
    ],
    "temps_chatelet_min": 19
   },
@@ -2345,47 +2471,11 @@
    "temps_chatelet_min": 19
   },
   {
-   "nom": "Porte de Montreuil",
-   "lat": 48.853452,
-   "lon": 2.410814,
+   "nom": "Ranelagh",
+   "lat": 48.855516,
+   "lon": 2.270182,
    "lignes": [
     "9"
-   ],
-   "temps_chatelet_min": 19
-  },
-  {
-   "nom": "Porte de Pantin",
-   "lat": 48.888741,
-   "lon": 2.393455,
-   "lignes": [
-    "5"
-   ],
-   "temps_chatelet_min": 19
-  },
-  {
-   "nom": "Porte de la Chapelle",
-   "lat": 48.897927,
-   "lon": 2.359125,
-   "lignes": [
-    "12"
-   ],
-   "temps_chatelet_min": 19
-  },
-  {
-   "nom": "Porte de la Villette",
-   "lat": 48.897576,
-   "lon": 2.386374,
-   "lignes": [
-    "7"
-   ],
-   "temps_chatelet_min": 19
-  },
-  {
-   "nom": "Villejuif Paul Vaillant-Couturier",
-   "lat": 48.796262,
-   "lon": 2.368001,
-   "lignes": [
-    "7"
    ],
    "temps_chatelet_min": 19
   },
@@ -2399,29 +2489,65 @@
    "temps_chatelet_min": 20
   },
   {
-   "nom": "Bir-Hakeim",
-   "lat": 48.854108,
-   "lon": 2.289296,
+   "nom": "Aubervilliers - Pantin - Quatre Chemins",
+   "lat": 48.903821,
+   "lon": 2.392118,
    "lignes": [
-    "6"
+    "7"
    ],
    "temps_chatelet_min": 20
   },
   {
-   "nom": "La Défense",
-   "lat": 48.89143,
-   "lon": 2.239756,
+   "nom": "Balard",
+   "lat": 48.83616,
+   "lon": 2.278095,
    "lignes": [
-    "1"
+    "8"
    ],
    "temps_chatelet_min": 20
   },
   {
-   "nom": "La Muette",
-   "lat": 48.85818,
-   "lon": 2.27396,
+   "nom": "Corentin Celton",
+   "lat": 48.827065,
+   "lon": 2.279015,
+   "lignes": [
+    "12"
+   ],
+   "temps_chatelet_min": 20
+  },
+  {
+   "nom": "Croix de Chavaux",
+   "lat": 48.858183,
+   "lon": 2.436236,
    "lignes": [
     "9"
+   ],
+   "temps_chatelet_min": 20
+  },
+  {
+   "nom": "Front Populaire",
+   "lat": 48.906657,
+   "lon": 2.365774,
+   "lignes": [
+    "12"
+   ],
+   "temps_chatelet_min": 20
+  },
+  {
+   "nom": "Jasmin",
+   "lat": 48.852377,
+   "lon": 2.268059,
+   "lignes": [
+    "9"
+   ],
+   "temps_chatelet_min": 20
+  },
+  {
+   "nom": "Javel",
+   "lat": 48.846271,
+   "lon": 2.27783,
+   "lignes": [
+    "10"
    ],
    "temps_chatelet_min": 20
   },
@@ -2435,6 +2561,15 @@
    "temps_chatelet_min": 20
   },
   {
+   "nom": "Liberté",
+   "lat": 48.826223,
+   "lon": 2.406465,
+   "lignes": [
+    "8"
+   ],
+   "temps_chatelet_min": 20
+  },
+  {
    "nom": "Mairie d'Ivry",
    "lat": 48.811066,
    "lon": 2.383995,
@@ -2444,29 +2579,11 @@
    "temps_chatelet_min": 20
   },
   {
-   "nom": "Malakoff - Plateau de Vanves",
-   "lat": 48.822437,
-   "lon": 2.298488,
+   "nom": "Malakoff - Rue Étienne Dolet",
+   "lat": 48.8149,
+   "lon": 2.296908,
    "lignes": [
     "13"
-   ],
-   "temps_chatelet_min": 20
-  },
-  {
-   "nom": "Passy",
-   "lat": 48.857681,
-   "lon": 2.285314,
-   "lignes": [
-    "6"
-   ],
-   "temps_chatelet_min": 20
-  },
-  {
-   "nom": "Robespierre",
-   "lat": 48.855616,
-   "lon": 2.422497,
-   "lignes": [
-    "9"
    ],
    "temps_chatelet_min": 20
   },
@@ -2480,38 +2597,20 @@
    "temps_chatelet_min": 20
   },
   {
+   "nom": "Église de Pantin",
+   "lat": 48.893335,
+   "lon": 2.413033,
+   "lignes": [
+    "5"
+   ],
+   "temps_chatelet_min": 20
+  },
+  {
    "nom": "Asnières - Gennevilliers - Les Courtilles",
    "lat": 48.930528,
    "lon": 2.283789,
    "lignes": [
     "13"
-   ],
-   "temps_chatelet_min": 21
-  },
-  {
-   "nom": "Aubervilliers - Pantin - Quatre Chemins",
-   "lat": 48.903821,
-   "lon": 2.392118,
-   "lignes": [
-    "7"
-   ],
-   "temps_chatelet_min": 21
-  },
-  {
-   "nom": "Bagneux - Lucie Aubrac",
-   "lat": 48.803868,
-   "lon": 2.317709,
-   "lignes": [
-    "4"
-   ],
-   "temps_chatelet_min": 21
-  },
-  {
-   "nom": "Balard",
-   "lat": 48.83616,
-   "lon": 2.278095,
-   "lignes": [
-    "8"
    ],
    "temps_chatelet_min": 21
   },
@@ -2525,20 +2624,11 @@
    "temps_chatelet_min": 21
   },
   {
-   "nom": "Hoche",
-   "lat": 48.891198,
-   "lon": 2.402313,
+   "nom": "Châtillon - Montrouge",
+   "lat": 48.810809,
+   "lon": 2.30179,
    "lignes": [
-    "5"
-   ],
-   "temps_chatelet_min": 21
-  },
-  {
-   "nom": "Javel",
-   "lat": 48.846271,
-   "lon": 2.27783,
-   "lignes": [
-    "10"
+    "13"
    ],
    "temps_chatelet_min": 21
   },
@@ -2552,11 +2642,21 @@
    "temps_chatelet_min": 21
   },
   {
-   "nom": "Liberté",
-   "lat": 48.826223,
-   "lon": 2.406465,
+   "nom": "Mairie de Montreuil",
+   "lat": 48.862277,
+   "lon": 2.441578,
    "lignes": [
-    "8"
+    "9"
+   ],
+   "temps_chatelet_min": 21
+  },
+  {
+   "nom": "Michel-Ange - Auteuil",
+   "lat": 48.847971,
+   "lon": 2.263973,
+   "lignes": [
+    "9",
+    "10"
    ],
    "temps_chatelet_min": 21
   },
@@ -2570,29 +2670,29 @@
    "temps_chatelet_min": 21
   },
   {
-   "nom": "Porte de Versailles",
-   "lat": 48.832479,
-   "lon": 2.287769,
+   "nom": "Aimé Césaire",
+   "lat": 48.908083,
+   "lon": 2.377622,
    "lignes": [
     "12"
    ],
-   "temps_chatelet_min": 21
+   "temps_chatelet_min": 22
   },
   {
-   "nom": "Ranelagh",
-   "lat": 48.855516,
-   "lon": 2.270182,
+   "nom": "Bobigny - Pantin - Raymond Queneau",
+   "lat": 48.895355,
+   "lon": 2.425985,
    "lignes": [
-    "9"
+    "5"
    ],
-   "temps_chatelet_min": 21
+   "temps_chatelet_min": 22
   },
   {
-   "nom": "Corentin Celton",
-   "lat": 48.827065,
-   "lon": 2.279015,
+   "nom": "Charenton - Écoles",
+   "lat": 48.821549,
+   "lon": 2.413805,
    "lignes": [
-    "12"
+    "8"
    ],
    "temps_chatelet_min": 22
   },
@@ -2606,38 +2706,30 @@
    "temps_chatelet_min": 22
   },
   {
-   "nom": "Croix de Chavaux",
-   "lat": 48.858183,
-   "lon": 2.436236,
+   "nom": "Fort d'Aubervilliers",
+   "lat": 48.914694,
+   "lon": 2.403962,
    "lignes": [
-    "9"
+    "7"
    ],
    "temps_chatelet_min": 22
   },
   {
-   "nom": "Front Populaire",
-   "lat": 48.906657,
-   "lon": 2.365774,
+   "nom": "Mairie d'Issy",
+   "lat": 48.824704,
+   "lon": 2.273431,
    "lignes": [
     "12"
    ],
    "temps_chatelet_min": 22
   },
   {
-   "nom": "Jasmin",
-   "lat": 48.852377,
-   "lon": 2.268059,
+   "nom": "Michel-Ange - Molitor",
+   "lat": 48.845055,
+   "lon": 2.261706,
    "lignes": [
-    "9"
-   ],
-   "temps_chatelet_min": 22
-  },
-  {
-   "nom": "Malakoff - Rue Étienne Dolet",
-   "lat": 48.8149,
-   "lon": 2.296908,
-   "lignes": [
-    "13"
+    "9",
+    "10"
    ],
    "temps_chatelet_min": 22
   },
@@ -2651,20 +2743,20 @@
    "temps_chatelet_min": 22
   },
   {
+   "nom": "Porte de Saint-Cloud",
+   "lat": 48.837967,
+   "lon": 2.256634,
+   "lignes": [
+    "9"
+   ],
+   "temps_chatelet_min": 22
+  },
+  {
    "nom": "Saint-Denis - Porte de Paris",
    "lat": 48.929767,
    "lon": 2.356557,
    "lignes": [
     "13"
-   ],
-   "temps_chatelet_min": 22
-  },
-  {
-   "nom": "Église de Pantin",
-   "lat": 48.893335,
-   "lon": 2.413033,
-   "lignes": [
-    "5"
    ],
    "temps_chatelet_min": 22
   },
@@ -2687,29 +2779,29 @@
    "temps_chatelet_min": 23
   },
   {
-   "nom": "Charenton - Écoles",
-   "lat": 48.821549,
-   "lon": 2.413805,
-   "lignes": [
-    "8"
-   ],
-   "temps_chatelet_min": 23
-  },
-  {
-   "nom": "Châtillon - Montrouge",
-   "lat": 48.810808,
-   "lon": 2.301787,
-   "lignes": [
-    "13"
-   ],
-   "temps_chatelet_min": 23
-  },
-  {
-   "nom": "Mairie de Montreuil",
-   "lat": 48.862277,
-   "lon": 2.441578,
+   "nom": "Exelmans",
+   "lat": 48.842726,
+   "lon": 2.25999,
    "lignes": [
     "9"
+   ],
+   "temps_chatelet_min": 23
+  },
+  {
+   "nom": "La Courneuve - 8 Mai 1945",
+   "lat": 48.920814,
+   "lon": 2.410645,
+   "lignes": [
+    "7"
+   ],
+   "temps_chatelet_min": 23
+  },
+  {
+   "nom": "Mairie d'Aubervilliers",
+   "lat": 48.913799,
+   "lon": 2.38058,
+   "lignes": [
+    "12"
    ],
    "temps_chatelet_min": 23
   },
@@ -2723,48 +2815,11 @@
    "temps_chatelet_min": 23
   },
   {
-   "nom": "Aimé Césaire",
-   "lat": 48.908083,
-   "lon": 2.377622,
+   "nom": "Marcel Sembat",
+   "lat": 48.833841,
+   "lon": 2.243856,
    "lignes": [
-    "12"
-   ],
-   "temps_chatelet_min": 24
-  },
-  {
-   "nom": "Bobigny - Pantin - Raymond Queneau",
-   "lat": 48.895355,
-   "lon": 2.425985,
-   "lignes": [
-    "5"
-   ],
-   "temps_chatelet_min": 24
-  },
-  {
-   "nom": "Fort d'Aubervilliers",
-   "lat": 48.914694,
-   "lon": 2.403962,
-   "lignes": [
-    "7"
-   ],
-   "temps_chatelet_min": 24
-  },
-  {
-   "nom": "Mairie d'Issy",
-   "lat": 48.824704,
-   "lon": 2.273431,
-   "lignes": [
-    "12"
-   ],
-   "temps_chatelet_min": 24
-  },
-  {
-   "nom": "Michel-Ange - Auteuil",
-   "lat": 48.847971,
-   "lon": 2.263973,
-   "lignes": [
-    "9",
-    "10"
+    "9"
    ],
    "temps_chatelet_min": 24
   },
@@ -2787,30 +2842,11 @@
    "temps_chatelet_min": 24
   },
   {
-   "nom": "La Courneuve - 8 Mai 1945",
-   "lat": 48.920814,
-   "lon": 2.410645,
+   "nom": "Maisons-Alfort - Stade",
+   "lat": 48.808975,
+   "lon": 2.434768,
    "lignes": [
-    "7"
-   ],
-   "temps_chatelet_min": 25
-  },
-  {
-   "nom": "Mairie d'Aubervilliers",
-   "lat": 48.913799,
-   "lon": 2.38058,
-   "lignes": [
-    "12"
-   ],
-   "temps_chatelet_min": 25
-  },
-  {
-   "nom": "Michel-Ange - Molitor",
-   "lat": 48.845055,
-   "lon": 2.261706,
-   "lignes": [
-    "9",
-    "10"
+    "8"
    ],
    "temps_chatelet_min": 25
   },
@@ -2833,20 +2869,20 @@
    "temps_chatelet_min": 26
   },
   {
-   "nom": "Exelmans",
-   "lat": 48.842726,
-   "lon": 2.25999,
+   "nom": "Billancourt",
+   "lat": 48.831886,
+   "lon": 2.237911,
    "lignes": [
     "9"
    ],
    "temps_chatelet_min": 26
   },
   {
-   "nom": "Maisons-Alfort - Stade",
-   "lat": 48.808975,
-   "lon": 2.434768,
+   "nom": "Bobigny - Pablo Picasso",
+   "lat": 48.906974,
+   "lon": 2.449299,
    "lignes": [
-    "8"
+    "5"
    ],
    "temps_chatelet_min": 26
   },
@@ -2857,7 +2893,16 @@
    "lignes": [
     "10"
    ],
-   "temps_chatelet_min": 27
+   "temps_chatelet_min": 26
+  },
+  {
+   "nom": "Pont de Sèvres",
+   "lat": 48.829734,
+   "lon": 2.230508,
+   "lignes": [
+    "9"
+   ],
+   "temps_chatelet_min": 26
   },
   {
    "nom": "Porte d'Auteuil",
@@ -2866,25 +2911,16 @@
    "lignes": [
     "10"
    ],
-   "temps_chatelet_min": 27
+   "temps_chatelet_min": 26
   },
   {
-   "nom": "Porte de Saint-Cloud",
-   "lat": 48.837967,
-   "lon": 2.256634,
+   "nom": "Église d'Auteuil",
+   "lat": 48.847463,
+   "lon": 2.26943,
    "lignes": [
-    "9"
+    "10"
    ],
-   "temps_chatelet_min": 27
-  },
-  {
-   "nom": "Bobigny - Pablo Picasso",
-   "lat": 48.906974,
-   "lon": 2.449299,
-   "lignes": [
-    "5"
-   ],
-   "temps_chatelet_min": 28
+   "temps_chatelet_min": 26
   },
   {
    "nom": "Maisons-Alfort - Les Juilliottes",
@@ -2893,7 +2929,7 @@
    "lignes": [
     "8"
    ],
-   "temps_chatelet_min": 28
+   "temps_chatelet_min": 27
   },
   {
    "nom": "Boulogne Pont de Saint-Cloud",
@@ -2914,49 +2950,13 @@
    "temps_chatelet_min": 29
   },
   {
-   "nom": "Marcel Sembat",
-   "lat": 48.833841,
-   "lon": 2.243856,
-   "lignes": [
-    "9"
-   ],
-   "temps_chatelet_min": 29
-  },
-  {
-   "nom": "Église d'Auteuil",
-   "lat": 48.847463,
-   "lon": 2.26943,
-   "lignes": [
-    "10"
-   ],
-   "temps_chatelet_min": 29
-  },
-  {
-   "nom": "Billancourt",
-   "lat": 48.831886,
-   "lon": 2.237911,
-   "lignes": [
-    "9"
-   ],
-   "temps_chatelet_min": 31
-  },
-  {
    "nom": "Créteil - Université",
    "lat": 48.789881,
    "lon": 2.451935,
    "lignes": [
     "8"
    ],
-   "temps_chatelet_min": 31
-  },
-  {
-   "nom": "Pont de Sèvres",
-   "lat": 48.829734,
-   "lon": 2.230508,
-   "lignes": [
-    "9"
-   ],
-   "temps_chatelet_min": 32
+   "temps_chatelet_min": 30
   },
   {
    "nom": "Créteil - Préfecture",
@@ -2965,7 +2965,7 @@
    "lignes": [
     "8"
    ],
-   "temps_chatelet_min": 33
+   "temps_chatelet_min": 32
   },
   {
    "nom": "Pointe du Lac",
@@ -2974,7 +2974,7 @@
    "lignes": [
     "8"
    ],
-   "temps_chatelet_min": 35
+   "temps_chatelet_min": 34
   }
  ]
 }
