@@ -6892,6 +6892,15 @@
    "surface": 28.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/val-de-marne-94/le-kremlin-bicetre-94270/26A7AF7IMR3U"
   },
+  "SeLoger:26A7ZHXNDLS8": {
+   "code_postal": "94700",
+   "date": "2027-01-02",
+   "loyer": 1422.0,
+   "source": "SeLoger",
+   "statut": "envoyee",
+   "surface": 62.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/val-de-marne-94/maisons-alfort-94700/26A7ZHXNDLS8"
+  },
   "SeLoger:26A8Z95EX1R5": {
    "code_postal": "94200",
    "date": "2026-12-07",
@@ -30303,6 +30312,16 @@
    "statut": "ecartee",
    "surface": 29.0,
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26RPWYFPZ58W"
+  },
+  "SeLoger:h822c55f1117d": {
+   "alias_de": "SeLoger:26A7ZHXNDLS8",
+   "code_postal": "94700",
+   "date": "2027-01-02",
+   "loyer": 1422.0,
+   "source": "SeLoger",
+   "statut": "envoyee",
+   "surface": 62.0,
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/val-de-marne-94/maisons-alfort-94700/26A7ZHXNDLS8"
   },
   "SeLoger:h8231d6a26074": {
    "alias_de": "SeLoger:26E9VX4JPFPB",
